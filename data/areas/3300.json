@@ -1,0 +1,78 @@
+{
+  "code": "3300",
+  "name": "Health & Mental Health Treatment & Prevention",
+  "short": "What helps, and how we know",
+  "line": "The study of how psychological suffering and illness are treated and prevented, and of how behavior shapes physical health.",
+  "summary": [
+    "This area studies how psychological suffering and illness are treated and prevented. Its central subject is psychotherapy: whether it works, for whom, how much, and through what. It also covers health psychology, which looks at how behavior and stress affect physical health and at how people cope with pain, chronic illness and medical treatment. Prevention sits alongside both. It includes programs meant to stop problems before they start and programs meant to catch them early.",
+    "The main method is the randomized controlled trial. People are assigned by chance to a treatment or a comparison, and outcomes are measured the same way in both groups. Hundreds of trials are then pooled in meta-analyses. Researchers also study therapy as it is delivered in ordinary clinics, track clients session by session, and code recordings to see what therapists do. The field has had to face its own biases, including the tendency for positive results to be published more readily than disappointing ones.",
+    "The findings matter for anyone deciding whether to seek help. Psychotherapy helps most people who complete it, and for common problems such as depression and anxiety its effects are broadly similar in size to those of medication. Some approaches have much stronger evidence than others for particular problems. Part of the benefit comes from things all good therapies share, such as a trusting working relationship and a believable plan. Some people do not improve and a few get worse, which is why tracking progress belongs to good care."
+  ],
+  "questions": [
+    "How much of the benefit of therapy comes from specific techniques and how much from factors every good therapy shares?",
+    "Which treatment works best for which person, and can that be predicted in advance?",
+    "Why do some people fail to improve, and how can that be noticed early?",
+    "How can effective help reach the many people who never see a therapist?",
+    "Which prevention programs reduce new cases of mental health problems, and which only look promising?",
+    "How do changes in behavior translate into changes in physical health?"
+  ],
+  "ideas": [
+    {"name": "The randomized controlled trial", "text": "Participants are assigned by chance to a treatment or to a comparison such as a waiting list, usual care or another therapy. Chance assignment makes the groups alike at the start, so a difference at the end can be credited to the treatment. What the comparison group receives matters a great deal: a therapy looks far better against a waiting list than against another active treatment."},
+    {"name": "Effect size and meta-analysis", "text": "An effect size expresses how far apart two groups end up, in standard units, so that studies using different measures can be compared. A meta-analysis combines the effect sizes of many studies into one estimate. It can also test whether results depend on study quality, and whether small studies with weak results seem to be missing."},
+    {"name": "Empirically supported treatments", "text": "Since the 1990s, professional bodies have listed treatments that have shown benefit for a specific problem in well-run trials. The lists gave clients and health systems a way to ask what the evidence is. Critics note that trials often exclude complex cases and that a therapy absent from a list may be untested, which is different from ineffective."},
+    {"name": "Common factors", "text": "Common factors are what bona fide therapies share: a relationship with a trusted helper, a setting meant for healing, an explanation for the suffering that makes sense to the client, and a set of tasks that follow from it. Saul Rosenzweig proposed in 1936 that these shared elements explain why different schools get similar results. Jerome Frank developed the idea in detail."},
+    {"name": "The therapeutic alliance", "text": "The alliance is the working partnership between client and therapist. It has three parts: agreement on goals, agreement on the tasks that will get there, and a bond of trust. It can be measured with short questionnaires after a session. Ruptures in the alliance are common, and repairing them openly is linked to better outcomes."},
+    {"name": "Specific ingredients", "text": "Specific ingredients are the techniques that belong to one approach, such as exposure to feared situations, scheduling of rewarding activity or the testing of beliefs. For some problems a specific ingredient appears to carry real weight. Exposure for phobias, panic and OCD is the clearest case."},
+    {"name": "Dose and response", "text": "Improvement in therapy tends to come fastest early and then slows. Many clients who benefit show measurable change within the first several sessions. People with more severe or long-standing problems usually need more sessions, so the right length depends on the person."},
+    {"name": "Stepped care", "text": "In stepped care, people start with the least intensive help that is likely to work, such as guided self-help or a short course, and move up to more intensive therapy if they do not improve. Progress is measured at each step. England's national Talking Therapies program is the best-known example at scale."},
+    {"name": "Levels of prevention", "text": "Universal prevention is offered to everyone, for example a school program. Selective prevention goes to groups at raised risk, such as children of depressed parents. Indicated prevention goes to people who already show early signs. Effects are usually largest for indicated programs, where there is the most to prevent."},
+    {"name": "Health behavior change", "text": "Knowing that smoking or inactivity is harmful rarely changes behavior. Health psychology studies what does: confidence that one can carry out the behavior, a specific plan for when and where, cues in the surroundings, and support from other people. The same principles are used in pain management, in adherence to medical treatment and in rehabilitation after illness."}
+  ],
+  "findings": [
+    {"claim": "Psychotherapy works", "detail": "Smith and Glass pooled nearly 400 controlled studies of psychotherapy and counseling. The average treated person ended up better off than about three quarters of untreated people.", "status": "robust", "note": "The paper answered Hans Eysenck's 1952 claim that therapy did no better than the passing of time. Later meta-analyses confirm a benefit, with somewhat smaller effects once study quality is taken into account.", "source": "Smith, M. L., & Glass, G. V. (1977). Meta-analysis of psychotherapy outcome studies. American Psychologist."},
+    {"claim": "Different bona fide therapies produce about the same results", "detail": "Wampold and colleagues gathered studies that compared two or more treatments, each intended to be fully therapeutic. The differences in outcome clustered around zero. The result is known as the dodo bird verdict, after the bird in Alice in Wonderland who declares that everyone has won.", "status": "mixed", "note": "The pattern holds reasonably well for depression. For some problems, including OCD, panic and specific phobias, exposure-based treatments appear to do better, and the debate continues.", "source": "Wampold, B. E., Mondin, G. W., Moody, M., Stich, F., Benson, K., & Ahn, H. (1997). A meta-analysis of outcome studies comparing bona fide psychotherapies: Empirically, 'all must have prizes.' Psychological Bulletin."},
+    {"claim": "A stronger working alliance goes with better outcomes", "detail": "A synthesis of about 300 studies found that clients who rate the working relationship as stronger tend to improve more. The link is modest in size and appears in every kind of therapy studied, including therapy delivered online.", "status": "robust", "note": "The correlation is well replicated. How far the alliance causes improvement, and how far early improvement strengthens the alliance, is still being worked out.", "source": "Flückiger, C., Del Re, A. C., Wampold, B. E., & Horvath, A. O. (2018). The alliance in adult psychotherapy: A meta-analytic synthesis. Psychotherapy."},
+    {"claim": "Published trials overstate the effect of therapy for depression", "detail": "An analysis of more than a hundred trials of psychological treatment for adult depression found signs that small studies with weak results were missing from the published record. After correction, the estimated effect dropped substantially and remained clearly above zero.", "status": "robust", "note": "Later work using registered grant records reached the same conclusion. The same bias affects trials of antidepressant medication.", "source": "Cuijpers, P., Smit, F., Bohlmeijer, E., Hollon, S. D., & Andersson, G. (2010). Efficacy of cognitive-behavioural therapy and other psychological treatments for adult depression: Meta-analytic study of publication bias. British Journal of Psychiatry."},
+    {"claim": "Mindfulness-based cognitive therapy lowers the risk of depressive relapse", "detail": "People who had recovered from depression were randomized to usual care or usual care plus an eight-week mindfulness-based group. Among those with three or more past episodes, the group roughly halved relapse over the following year. Those with two past episodes did not benefit.", "status": "robust", "note": "A 2016 pooled analysis of individual data from nine trials (Kuyken et al.) confirmed a lower risk of relapse, clearest for people with more remaining symptoms.", "source": "Teasdale, J. D., Segal, Z. V., Williams, J. M. G., Ridgeway, V. A., Soulsby, J. M., & Lau, M. A. (2000). Prevention of relapse/recurrence in major depression by mindfulness-based cognitive therapy. Journal of Consulting and Clinical Psychology."},
+    {"claim": "Giving therapists session-by-session progress feedback helps clients who are off track", "detail": "In these studies clients fill in a short questionnaire before each session, and the therapist sees how the scores compare with the expected course. Clients who were heading for a poor outcome tend to do better when their therapist gets this signal.", "status": "mixed", "note": "Effects are small to moderate and vary between settings. A Cochrane review judged the overall evidence uncertain.", "source": "Lambert, M. J., Whipple, J. L., & Kleinstäuber, M. (2018). Collecting and delivering progress feedback: A meta-analysis of routine outcome monitoring. Psychotherapy."},
+    {"claim": "A structured lifestyle program can prevent type 2 diabetes", "detail": "More than 3,000 adults at high risk were randomized to a lifestyle program, the drug metformin or placebo. The lifestyle program, built on coaching toward modest weight loss and regular physical activity, cut new cases of diabetes by more than half over about three years. It did better than the drug.", "status": "robust", "note": "Follow-up over more than a decade showed a lasting, though smaller, benefit.", "source": "Knowler, W. C., Barrett-Connor, E., Fowler, S. E., Hamman, R. F., Lachin, J. M., Walker, E. A., & Nathan, D. M. (2002). Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin. New England Journal of Medicine."},
+    {"claim": "Some psychological treatments can do harm", "detail": "Lilienfeld reviewed controlled studies and listed treatments that left some people worse off than no treatment. The list includes single-session debriefing soon after a traumatic event, Scared Straight programs for young offenders, and techniques aimed at recovering memories.", "status": "robust", "note": "The list is provisional. Most therapy trials still do not measure or report harm with care.", "source": "Lilienfeld, S. O. (2007). Psychological treatments that cause harm. Perspectives on Psychological Science."}
+  ],
+  "people": [
+    {"name": "Saul Rosenzweig", "years": "1907-2004", "for": "Proposed in 1936 that factors shared by all therapies explain their similar results."},
+    {"name": "Hans Eysenck", "years": "1916-1997", "for": "Challenged the field in 1952 to show that therapy beats the passing of time."},
+    {"name": "Carl Rogers", "years": "1902-1987", "for": "Recorded sessions for research and studied the relationship conditions that help clients change."},
+    {"name": "Jerome Frank", "years": "1909-2005", "for": "Described what all healing relationships share in Persuasion and Healing."},
+    {"name": "Aaron Beck", "years": "1921-2021", "for": "Developed cognitive therapy and insisted that it be tested in controlled trials."},
+    {"name": "Bruce Wampold", "years": "contemporary", "for": "Built the contextual model of therapy and the modern case for common factors."},
+    {"name": "David M. Clark", "years": "contemporary", "for": "Developed cognitive treatments for anxiety disorders and helped design England's national therapy program."},
+    {"name": "Pim Cuijpers", "years": "contemporary", "for": "Leads large meta-analyses of psychological treatment, including work on publication bias."}
+  ],
+  "methods": [
+    "Randomized controlled trials",
+    "Meta-analysis",
+    "Routine outcome monitoring in clinics",
+    "Coding of recorded therapy sessions",
+    "Dismantling studies that remove one ingredient at a time",
+    "Long-term follow-up of treated groups",
+    "Cohort studies of health behavior and illness"
+  ],
+  "use": [
+    {"title": "Check the fit early", "text": "The sense of working well with a therapist in the first sessions predicts how things go. It is reasonable to ask a therapist how they understand the problem and what the plan is. If the work does not feel right after a few sessions, saying so or changing therapist is a sound move."},
+    {"title": "Track progress", "text": "A short weekly rating of mood, sleep or the main problem shows whether things are moving. Many people who benefit from therapy notice some change within the first several sessions. No change after a couple of months is a reason to review the approach together with the therapist."},
+    {"title": "Ask what the evidence is", "text": "For some problems the type of therapy matters a good deal: exposure for phobias, panic and OCD, trauma-focused therapy for PTSD, CBT for insomnia. A therapist should be able to say why they suggest a given approach for a given problem."},
+    {"title": "Make health changes specific", "text": "Health behavior shifts more reliably with a concrete plan than with a good intention. It helps to decide when and where the new action will happen, and to arrange the surroundings so that the wanted action is the easy one."}
+  ],
+  "related": {
+    "struggles": ["low-mood", "anxiety-and-worry", "habits-and-cravings", "sleep"],
+    "practices": ["mood-check-in", "activity-plan", "if-then-plans", "fear-ladder"],
+    "therapies": ["cbt", "exposure-therapy", "mindfulness-based-cognitive-therapy", "motivational-interviewing"],
+    "grow": ["habits", "body-basics"]
+  },
+  "reading": [
+    "Wampold, B. E., & Imel, Z. E. (2015). The great psychotherapy debate (2nd ed.). Routledge.",
+    "Frank, J. D., & Frank, J. B. (1991). Persuasion and healing (3rd ed.). Johns Hopkins University Press.",
+    "Barkham, M., Lutz, W., & Castonguay, L. G. (Eds.) (2021). Bergin and Garfield's handbook of psychotherapy and behavior change (7th ed.). Wiley.",
+    "Layard, R., & Clark, D. M. (2014). Thrive: The power of evidence-based psychological therapies. Allen Lane."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "compassionate-letter",
+  "title": "Compassionate letter",
+  "minutes": 10,
+  "kind": "writing",
+  "line": "Write a letter to yourself from the point of view of a friend who knows everything about you and cares about you anyway.",
+  "why": [
+    "You can probably comfort a friend who has failed at something. Turned toward yourself, the same situation gets a colder reading: you should have known better, you always do this. You already have the words for kindness, but you are used to spending them on other people.",
+    "Writing as a caring friend borrows a point of view you already know how to take. On paper you have to form whole sentences, which slows the critical voice down and gives the kind one a turn. Paul Gilbert uses letters like this in compassion-focused therapy to help people build a warmer inner tone, especially people for whom self-criticism has become the default. Reading the letter again later, on a bad day, is part of the exercise."
+  ],
+  "steps": [
+    "Choose something about yourself or your life that you have been judging harshly.",
+    "Imagine a friend who knows all of it and cares about you without conditions.",
+    "Write to yourself from that friend, using your own name. Describe what they see and why it makes sense given what you have been through.",
+    "Let them say what they wish for you, and add one thing they might gently suggest.",
+    "Put the letter away and read it again in a day or two."
+  ],
+  "tips": [
+    "If the letter turns into a list of things to fix, go back to understanding first. Advice comes last, if at all.",
+    "If you can't imagine such a friend, write as you would to someone you love who was in your position.",
+    "It may sound false at first. Write it anyway. The tone gets more natural with a few tries.",
+    "Tears are common. If the feeling gets too strong, stop and do something steadying, and come back another day."
+  ],
+  "evidence": "In one randomized study, people who wrote a compassionate letter to themselves every day for a week reported fewer depressive symptoms three months later and more happiness six months later than a control group. That study used online volunteers and self-report, and the other studies are small. Self-compassion training more broadly has moderate support from meta-analysis.",
+  "struggles": ["shame-and-self-criticism", "perfectionism", "low-mood"],
+  "therapies": ["compassion-focused-therapy"],
+  "sources": [
+    "Gilbert, P. (2009). The Compassionate Mind. Constable.",
+    "Shapira, L. B., & Mongrain, M. (2010). The benefits of self-compassion and optimism exercises for individuals vulnerable to depression. The Journal of Positive Psychology.",
+    "Leary, M. R., Tate, E. B., Adams, C. E., Allen, A. B., & Hancock, J. (2007). Self-compassion and reactions to unpleasant self-relevant events: The implications of treating oneself kindly. Journal of Personality and Social Psychology."
+  ],
+  "widget": {
+    "type": "writing",
+    "minutes": 10,
+    "prompt": "Think of something about yourself or your life that you have been judging harshly. Now imagine a friend who knows everything about you, including this, and cares about you without conditions. Write a letter to yourself from that friend. Use your own name. Let them describe what they see, why it makes sense given what you have been through, and what they wish for you. Write for ten minutes without editing.",
+    "save": true
+  }
+}

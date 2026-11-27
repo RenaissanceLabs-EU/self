@@ -1,0 +1,76 @@
+{
+  "code": "3700",
+  "name": "Sport Psychology & Leisure",
+  "short": "Performance, exercise and play",
+  "line": "The study of the mind in sport, exercise and free time: performing under pressure, building skill, staying motivated and recovering.",
+  "summary": [
+    "Sport psychology studies what goes on in the mind when the body is asked to perform. An athlete who has made the same shot ten thousand times in training can miss it when the match depends on it. The field asks why, and what can be done. It also studies how skills are learned, what keeps people training for years, how teams work together, and how athletes cope with injury and the end of a career.",
+    "A second branch, exercise psychology, looks at ordinary people and physical activity: why so many intend to exercise and do not, and what activity does for mood, anxiety and sleep. The study of leisure asks how people use free time and what kinds of rest restore them. Methods include experiments on motor learning, studies that follow athletes through seasons, trials of mental skills training and trials of exercise as a treatment.",
+    "The findings reach beyond sport. Anyone who has to perform in front of others, whether in an exam, an interview or a concert, meets the same pressures an athlete does. Sport gives researchers clear measures of performance and repeated high-stakes moments, which makes it a good laboratory for questions about attention, confidence and practice. The research on exercise and mood is among the most practically useful in psychology."
+  ],
+  "questions": [
+    "Why do skilled performers sometimes fail at the moment that matters most?",
+    "How much of elite performance comes from practice and how much from other factors?",
+    "Which mental skills can be trained, and how large are the gains?",
+    "What keeps people physically active over years once the first enthusiasm has gone?",
+    "How large is the effect of exercise on depression and anxiety, and what dose is needed?",
+    "What kinds of leisure restore a person after effort?"
+  ],
+  "ideas": [
+    {"name": "Arousal and performance", "text": "Too little activation leaves a performer flat, and too much makes them tense and error-prone. The relation is often drawn as an inverted U, with best performance in the middle. The best level differs by task and by person: a weightlifter can use more activation than a golfer on the green. The tidy textbook curve simplifies a much messier body of evidence."},
+    {"name": "Choking under pressure", "text": "Choking is performing worse than one's skill level when the stakes are high. One well-supported account is that pressure makes experts attend to the step-by-step mechanics of a skill that normally runs on its own, which disrupts it. Another is that worry takes up working memory needed for the task. Both can happen, depending on the kind of skill."},
+    {"name": "Focus of attention", "text": "An internal focus is on one's own body movements, such as the angle of the wrist. An external focus is on the effect of the movement, such as the flight of the ball or the target. Many studies find that an external focus produces better performance and learning."},
+    {"name": "Imagery", "text": "Imagery, or mental practice, means rehearsing a skill in the mind without moving. It improves performance more than no practice and less than physical practice. Athletes use it to rehearse routines, prepare for specific situations and keep skills fresh during injury."},
+    {"name": "Pre-performance routines", "text": "A routine is a fixed sequence of thoughts and actions carried out before a skill, such as a tennis player's bounce of the ball before a serve. Routines give attention something useful to hold and make the conditions of competition more like those of practice. They are one of the more consistently supported mental techniques."},
+    {"name": "Self-efficacy", "text": "A performer's belief that they can execute a specific skill in a specific situation predicts effort, persistence and results. Past success is the strongest source of this belief. Watching similar others succeed and receiving credible encouragement also contribute."},
+    {"name": "Deliberate practice", "text": "K. Anders Ericsson argued that expert performance comes from long periods of practice designed to improve specific weaknesses, with full concentration and immediate feedback. It differs from simply playing or repeating what one can already do. Later research shows that such practice matters a great deal and leaves much of the difference between performers unexplained."},
+    {"name": "Motivation that lasts", "text": "People who train because they enjoy the activity or value what it gives them tend to keep going longer than those who train from guilt or outside pressure. Coaches affect this. Athletes do better over time with coaches who give them choices, explain reasons and notice improvement."},
+    {"name": "Flow", "text": "Mihaly Csikszentmihalyi described flow as a state of complete absorption in an activity, in which action feels effortless and time passes unnoticed. It tends to occur when the challenge of a task closely matches the person's skill and the goals are clear. Athletes often describe their best performances in these terms."},
+    {"name": "Exercise and mood", "text": "A single session of moderate activity usually lifts mood for a few hours. Regular activity is associated with lower rates of depression and anxiety. Trials of exercise as a treatment for depression show a benefit, though its size is debated."}
+  ],
+  "findings": [
+    {"claim": "The presence of others changes performance", "detail": "Triplett observed that cyclists rode faster against others than alone and then had children wind fishing reels alone or side by side. He concluded that competition releases extra energy. The paper is often called the first experiment in sport psychology and in social psychology.", "status": "mixed", "note": "A modern reanalysis of Triplett's data (Stroebe, 2012) found no reliable effect. Later research shows that an audience tends to help simple, well-learned tasks and hinder complex or new ones, with small effects.", "source": "Triplett, N. (1898). The dynamogenic factors in pacemaking and competition. American Journal of Psychology."},
+    {"claim": "Pressure harms skilled performance by drawing attention to the mechanics", "detail": "Golfers practiced putting under different conditions and were then tested under pressure. Those who had learned in the ordinary way putted worse under pressure. Those who had practiced while being made self-conscious, by being filmed, held up, which suggests that getting used to self-focus protects a skill.", "status": "robust", "note": "Supported for well-practiced movement skills. For tasks that load working memory, such as mental arithmetic, distraction by worry is the better explanation.", "source": "Beilock, S. L., & Carr, T. H. (2001). On the fragility of skilled performance: What governs choking under pressure? Journal of Experimental Psychology: General."},
+    {"claim": "Focusing on the effect of a movement beats focusing on the body", "detail": "People learning to balance or to use a ski simulator were told to attend either to their feet or to the apparatus beneath them. Those given the external focus learned better and kept the advantage on a later test.", "status": "robust", "note": "The advantage has been found in many skills and populations, though some effects are small and study quality varies.", "source": "Wulf, G., Höß, M., & Prinz, W. (1998). Instructions for motor learning: Differential effects of internal versus external focus of attention. Journal of Motor Behavior."},
+    {"claim": "Mental practice improves performance", "detail": "A meta-analysis of studies comparing mental rehearsal with no practice found a clear positive effect. The effect was smaller than that of physical practice and was larger for tasks with a strong thinking component.", "status": "robust", "source": "Driskell, J. E., Copper, C., & Moran, A. (1994). Does mental practice enhance performance? Journal of Applied Psychology."},
+    {"claim": "Expert performance is the product of deliberate practice", "detail": "Ericsson and colleagues asked violin students at a Berlin music academy to estimate their lifetime hours of solitary practice. The best students had accumulated far more hours than the less accomplished ones. The study is the origin of the popular ten-thousand-hour rule.", "status": "mixed", "note": "A 2014 meta-analysis (Macnamara, Hambrick and Oswald) found that deliberate practice explained a substantial minority of the differences in performance, which leaves room for other factors. Ericsson himself rejected the ten-thousand-hour rule as a misreading.", "source": "Ericsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. Psychological Review."},
+    {"claim": "The hot hand in basketball is an illusion", "detail": "Gilovich, Vallone and Tversky analyzed shooting records of professional players and found that a hit was no more likely after a run of hits than after a run of misses. They concluded that players and fans see streaks in random sequences.", "status": "contested", "note": "Miller and Sanjurjo (2018) showed a subtle statistical bias in the original analysis. Once corrected, the same data show a modest hot hand. People still overestimate its size.", "source": "Gilovich, T., Vallone, R., & Tversky, A. (1985). The hot hand in basketball: On the misperception of random sequences. Cognitive Psychology."},
+    {"claim": "Exercise reduces symptoms of depression", "detail": "A Cochrane review of randomized trials found that exercise was moderately more effective than no treatment or a control condition for reducing depressive symptoms. In the small number of trials comparing them, exercise did about as well as psychological therapy or medication.", "status": "mixed", "note": "When only the most rigorous trials were counted, the effect was small and no longer statistically clear. Later meta-analyses disagree about how much the higher-quality evidence supports.", "source": "Cooney, G. M., Dwan, K., Greig, C. A., Lawlor, D. A., Rimer, J., Waugh, F. R., McMurdo, M., & Mead, G. E. (2013). Exercise for depression. Cochrane Database of Systematic Reviews."}
+  ],
+  "people": [
+    {"name": "Coleman Griffith", "years": "1893-1966", "for": "Founded the first sport psychology laboratory in the United States in the 1920s."},
+    {"name": "Robert Zajonc", "years": "1923-2008", "for": "Explained why an audience helps easy tasks and hurts hard ones."},
+    {"name": "Albert Bandura", "years": "1925-2021", "for": "Developed self-efficacy theory, widely applied to athletic confidence."},
+    {"name": "Mihaly Csikszentmihalyi", "years": "1934-2021", "for": "Described flow and the conditions under which it arises."},
+    {"name": "K. Anders Ericsson", "years": "1947-2020", "for": "Studied expert performance and defined deliberate practice."},
+    {"name": "Gabriele Wulf", "years": "contemporary", "for": "Showed the benefits of an external focus of attention in motor learning."},
+    {"name": "Sian Beilock", "years": "born 1976", "for": "Studied the mechanisms of choking under pressure."}
+  ],
+  "methods": [
+    "Motor learning experiments with retention tests",
+    "Performance under staged pressure",
+    "Season-long studies of athletes and teams",
+    "Trials of mental skills training",
+    "Randomized trials of exercise programs",
+    "Analysis of competition records",
+    "Interviews with elite performers"
+  ],
+  "use": [
+    {"title": "Aim attention at the target", "text": "When performing a practiced skill, it helps to attend to the result wanted, such as where the ball should land or how the phrase should sound. Attention on the body's mechanics tends to stiffen a movement that already runs well by itself."},
+    {"title": "Build a short routine", "text": "A fixed sequence before a demanding moment, such as one slow breath, a cue word and a look at the target, steadies attention. The routine should be practiced in training so that it is familiar when pressure comes. The same works before a presentation or an exam."},
+    {"title": "Practice under mild pressure", "text": "Skills hold up better in competition if they have been practiced with something at stake. Being watched, being timed or keeping score in training all help. The aim is to make the feeling of pressure familiar."},
+    {"title": "Move for mood", "text": "A brisk walk or other moderate activity often lifts mood for some hours, and regular activity is linked to less depression. The kind of activity matters less than doing it regularly. Starting with ten minutes at a fixed time of day is a reasonable beginning."}
+  ],
+  "related": {
+    "struggles": ["anxiety-and-worry", "perfectionism", "low-mood"],
+    "practices": ["slow-breathing", "if-then-plans", "activity-plan", "muscle-relaxation"],
+    "therapies": ["behavioral-activation"],
+    "grow": ["attention-and-flow", "body-basics", "goals-and-motivation", "courage"]
+  },
+  "reading": [
+    "Weinberg, R. S., & Gould, D. (2019). Foundations of sport and exercise psychology (7th ed.). Human Kinetics.",
+    "Beilock, S. (2010). Choke: What the secrets of the brain reveal about getting it right when you have to. Free Press.",
+    "Csikszentmihalyi, M. (1990). Flow: The psychology of optimal experience. Harper & Row.",
+    "Ericsson, A., & Pool, R. (2016). Peak: Secrets from the new science of expertise. Houghton Mifflin Harcourt."
+  ]
+}

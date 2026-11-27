@@ -1,0 +1,54 @@
+{
+  "slug": "obsessions-and-compulsions",
+  "title": "Obsessions and compulsions",
+  "line": "A thought you never asked for keeps coming back, and you feel you have to do something to make it safe.",
+  "feels": [
+    "Sudden unwanted thoughts or images about harm, contamination, sex or blasphemy that horrify you",
+    "A feeling that something is not right until you have checked, washed or repeated it",
+    "Going back to the door or the stove although you know you already checked",
+    "Silent rituals such as counting, praying or reviewing events in your mind",
+    "Asking others again and again whether everything is okay",
+    "Avoiding knives, children, public toilets or anything else that sets the thoughts off",
+    "Shame, and fear of what the thoughts say about you"
+  ],
+  "sense": [
+    "Almost everyone has strange, unwanted thoughts. Stanley Rachman and Padmal de Silva asked people without any disorder and found that most reported intrusive thoughts with the same themes as clinical obsessions: pushing someone, shouting something obscene, catching a disease. The mind produces random content all the time. The thoughts tend to land on what you care about most, which is why a gentle person gets thoughts of violence and a devoted parent gets thoughts of harming a child.",
+    "Paul Salkovskis showed that the problem lies in what the thought is taken to mean. If you conclude that having the thought makes you dangerous, or that you are responsible for preventing whatever it shows, anxiety shoots up. You then do something to cancel the danger: wash, check, pray, seek reassurance, go over it in your head. The anxiety drops, and your brain records the ritual as what kept disaster away.",
+    "That relief is the trap. Each ritual strengthens the idea that the thought was a real threat, and the rituals tend to grow. Trying to push a thought away also makes it return more often, as Daniel Wegner's experiments on thought suppression showed. The care and conscience behind all this are real strengths that a false alarm has taken hold of."
+  ],
+  "loop": [
+    {"label": "Intrusive thought", "text": "An unwanted thought, image or doubt arrives, such as whether the stove is really off.", "practice": "leaves-on-a-stream"},
+    {"label": "Alarming meaning", "text": "You take the thought as a sign of real danger or of something bad in you, and feel responsible for preventing harm.", "practice": null},
+    {"label": "Anxiety", "text": "Fear, guilt or a strong sense of wrongness rises.", "practice": "name-the-feeling"},
+    {"label": "Compulsion", "text": "You check, wash, repeat, review or ask for reassurance.", "practice": "urge-surfing"},
+    {"label": "Short relief", "text": "The feeling eases for a while, and your brain learns that the ritual was necessary.", "practice": "fear-ladder"}
+  ],
+  "helps": [
+    {"title": "Learn that the thoughts are common", "text": "Read the list of intrusive thoughts that ordinary people report. Having a thought is different from wanting it or acting on it. People with these obsessions are distressed by them because the thoughts go against what they value.", "practice": null},
+    {"title": "Label it and let it be there", "text": "When the thought comes, say to yourself that this is an obsession, and leave it alone. Do not argue with it, analyze it or try to push it out. Let it sit in the background while you carry on with what you were doing.", "practice": "leaves-on-a-stream"},
+    {"title": "Delay the ritual", "text": "When the urge to check or wash comes, wait ten minutes before you do anything. Watch the urge rise and start to fall. Lengthen the delay over time. This is a first step toward the main treatment, which is facing the trigger without the ritual.", "practice": "urge-surfing"},
+    {"title": "Build a ladder of triggers", "text": "List the situations you avoid or ritualize around, from easiest to hardest. Start with an easy one, face it on purpose, and do not do the ritual afterwards. Stay with the discomfort until it comes down by itself, and repeat on several days before moving up.", "practice": "fear-ladder"},
+    {"title": "Stop asking for reassurance", "text": "Reassurance from others works like any other ritual. Tell the people close to you that you are trying to stop, and agree on a kind reply they can give, such as \"I think that is the OCD asking\".", "practice": null},
+    {"title": "Keep calming techniques out of it", "text": "Breathing or relaxation used to get rid of an obsession can turn into a new ritual. During exposure the aim is to let the anxiety be there and find out that it passes without your doing anything.", "practice": null}
+  ],
+  "someone": [
+    "The hardest part for families is that helping with rituals feels kind and makes the problem stronger. Answering the same question again, checking for them or following their rules for the house all feed the loop. Reduce this step by step, and agree on it together beforehand when things are calm.",
+    "Be warm toward the person and firm toward the OCD. Do not mock the fears or argue about whether they are logical, since they usually know. Praise each time they resist a ritual, and encourage treatment."
+  ],
+  "more_help": [
+    "See a professional if obsessions or rituals take up an hour or more of your day, cause you strong distress, or get in the way of work, study or family life. Many people wait years out of shame, especially when the thoughts are violent or sexual. Clinicians who know OCD have heard these thoughts many times and understand that they do not reflect what you want.",
+    "Exposure and response prevention, a form of cognitive behavioral therapy, is the best-supported psychological treatment. You face the triggers step by step with a therapist while holding back the rituals. Cognitive therapy that works on the meaning given to the thoughts is also effective, and acceptance and commitment therapy has support from trials. Medication exists and is a decision to take with a doctor. Look for a therapist with specific training in OCD."
+  ],
+  "therapies": ["exposure-therapy", "cbt", "act"],
+  "grow": ["courage", "self-compassion", "values-and-meaning"],
+  "areas": ["3200", "3300"],
+  "film": null,
+  "sources": [
+    "Salkovskis, P. M. (1985). Obsessional-compulsive problems: A cognitive-behavioural analysis. Behaviour Research and Therapy.",
+    "Rachman, S., & de Silva, P. (1978). Abnormal and normal obsessions. Behaviour Research and Therapy.",
+    "Rachman, S. (1997). A cognitive theory of obsessions. Behaviour Research and Therapy.",
+    "Foa, E. B., Yadin, E., & Lichner, T. K. (2012). Exposure and response (ritual) prevention for obsessive-compulsive disorder: Therapist guide (2nd ed.). Oxford University Press.",
+    "Wegner, D. M., Schneider, D. J., Carter, S. R., & White, T. L. (1987). Paradoxical effects of thought suppression. Journal of Personality and Social Psychology.",
+    "Twohig, M. P., Hayes, S. C., Plumb, J. C., et al. (2010). A randomized clinical trial of acceptance and commitment therapy versus progressive relaxation training for obsessive-compulsive disorder. Journal of Consulting and Clinical Psychology."
+  ]
+}

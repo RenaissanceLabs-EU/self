@@ -1,0 +1,89 @@
+{
+  "slug": "goals-and-motivation",
+  "title": "Goals and motivation",
+  "line": "You can choose goals that fit you and set them up so that you keep going after the first burst of enthusiasm fades.",
+  "what": [
+    "A goal is a picture of something you want to be true later, held clearly enough to guide what you do now. Motivation is the energy behind it, and it comes in different kinds. Some of it is wanting the thing for itself or because it fits who you are. Some of it is pressure, from other people or from your own guilt. Both get you started. The first kind lasts longer and feels better along the way.",
+    "Most goals fail in the middle. Deciding is the easy part. The trouble comes on an ordinary Tuesday when the goal competes with tiredness and a dozen other demands. So the useful questions are practical: whether the goal is yours, whether it is specific enough to act on, and whether you have planned for the predictable obstacles."
+  ],
+  "science": [
+    {
+      "claim": "Specific, challenging goals lead to better performance than vague ones",
+      "detail": "Decades of laboratory and workplace studies show that people perform better with a specific and difficult goal than when told to do their best, provided they accept the goal and get feedback. The effect is weaker for complex new tasks, where a goal to learn works better than a goal to hit a number.",
+      "status": "robust",
+      "source": "Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. American Psychologist."
+    },
+    {
+      "claim": "If-then plans help close the gap between intention and action",
+      "detail": "Deciding in advance when and where you will act, in the form 'if situation X arises, I will do Y', raises the chance of following through. A meta-analysis of 94 studies found a medium-to-large effect. It works by handing the start of the action over to a cue, so you do not need to decide in the moment.",
+      "status": "robust",
+      "source": "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology."
+    },
+    {
+      "claim": "Motivation lasts when three basic needs are met",
+      "detail": "Self-determination theory holds that people stay motivated and well when they experience autonomy, competence and relatedness: choice over what they do, a sense of getting better at it, and connection to others. This has support from hundreds of studies in schools, workplaces, sport and health care, across many cultures.",
+      "status": "robust",
+      "source": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist."
+    },
+    {
+      "claim": "Picturing success alone can lower effort, and adding the obstacle helps",
+      "detail": "In Gabriele Oettingen's studies, people who only fantasized about a wished-for future tended to put in less effort and achieve less. Following the positive picture with a clear look at what stands in the way, called mental contrasting, increased commitment to goals people believed they could reach. Much of this work comes from one research group, and effects in field trials are small to moderate.",
+      "status": "mixed",
+      "source": "Oettingen, G. (2012). Future thought and behaviour change. European Review of Social Psychology."
+    },
+    {
+      "claim": "Grit adds little beyond conscientiousness",
+      "detail": "Grit, defined as passion and perseverance for long-term goals, was promoted as a key to success. A meta-analysis found that it overlaps very heavily with the long-established trait of conscientiousness and predicts performance only modestly. The perseverance part does most of the predicting. Persistence matters, though the larger claims made for grit as a new discovery have not held up.",
+      "status": "contested",
+      "source": "Credé, M., Tynan, M. C., & Harms, P. D. (2017). Much ado about grit: A meta-analytic synthesis of the grit literature. Journal of Personality and Social Psychology."
+    }
+  ],
+  "do": [
+    {
+      "title": "Check whose goal it is",
+      "text": "For each goal, write down why you want it. If the honest answer is mostly to avoid guilt or to impress someone, look for a version you would choose freely, or drop it. Goals that fit your values get more effort and are easier to sustain.",
+      "practice": "values-compass"
+    },
+    {
+      "title": "Make it specific and within your control",
+      "text": "Turn 'get fit' into 'run three times a week for 30 minutes'. Set goals for what you will do, since you control your actions more than your results. Decide how you will see your progress.",
+      "practice": null
+    },
+    {
+      "title": "Picture the outcome, then the obstacle",
+      "text": "Imagine for a minute how it will be when you have reached the goal. Then name the main thing inside you that is likely to get in the way, such as tiredness after work or fear of a bad first draft. Hold both in mind.",
+      "practice": null
+    },
+    {
+      "title": "Write an if-then plan for that obstacle",
+      "text": "Decide what you will do when the obstacle shows up, and write it as one sentence: if I feel too tired after work, then I will put on my shoes and walk for ten minutes. Make the cue concrete and the action small.",
+      "practice": "if-then-plans"
+    },
+    {
+      "title": "Work on few goals at a time",
+      "text": "Every active goal competes for the same hours and attention. Choose one or two to push forward now, and park the others on a list with a date to review them.",
+      "practice": null
+    },
+    {
+      "title": "Review every week",
+      "text": "Once a week, look at what you did, what got in the way and what the next step is. Adjust the plan when it is not working. If a goal has stopped mattering to you, letting it go is a legitimate choice.",
+      "practice": "problem-solving"
+    }
+  ],
+  "watch_out": [
+    "Setting only outcome goals. A target like a certain weight or salary depends on things outside your control. Pair it with goals for your own actions.",
+    "Mistaking planning for progress. Researching and rearranging the plan can feel productive while the work itself stays untouched.",
+    "Persisting at any cost. Giving up a goal that no longer fits, or that cannot be reached, frees effort for one that can."
+  ],
+  "struggles": ["procrastination", "perfectionism", "burnout", "attention-and-focus"],
+  "areas": ["2300", "3600"],
+  "film": "future",
+  "sources": [
+    "Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. American Psychologist.",
+    "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology.",
+    "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist.",
+    "Oettingen, G. (2012). Future thought and behaviour change. European Review of Social Psychology.",
+    "Credé, M., Tynan, M. C., & Harms, P. D. (2017). Much ado about grit: A meta-analytic synthesis of the grit literature. Journal of Personality and Social Psychology.",
+    "Duckworth, A. L., Peterson, C., Matthews, M. D., & Kelly, D. R. (2007). Grit: Perseverance and passion for long-term goals. Journal of Personality and Social Psychology."
+  ]
+}

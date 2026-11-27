@@ -1,0 +1,47 @@
+{
+  "slug": "leaves-on-a-stream",
+  "title": "Leaves on a stream",
+  "minutes": 6,
+  "kind": "attention",
+  "line": "Picture a stream and place each thought on a leaf as it comes, to practice watching thoughts without being carried off by them.",
+  "why": [
+    "Some thoughts grab you. One arrives, such as I'm going to fail or nobody likes me, and within seconds you are inside it, arguing with it or obeying it. From in there it reads as a report on reality, and it starts to steer what you do.",
+    "Acceptance and commitment therapy calls this fusion, and the skill of stepping back is called defusion. In this exercise you practice watching thoughts come and go without getting on board or pushing them off. You leave the content alone. What changes is where you stand: on the bank, looking at a thought, with more freedom to choose your next move by what matters to you. The thoughts do not need to stop for this to work."
+  ],
+  "steps": [
+    "Sit comfortably and picture a slow stream with leaves floating on it.",
+    "Each time a thought appears, put it on a leaf and let it float past.",
+    "Do the same with every thought, pleasant or painful, including thoughts about the exercise.",
+    "When you notice you have been carried off by a thought, come back to the bank and start again.",
+    "After five minutes or so, let the picture fade and open your eyes."
+  ],
+  "tips": [
+    "If you don't think in pictures, skip the stream. Say to yourself: I notice the thought that, and then the thought.",
+    "If you catch yourself speeding the stream up to get rid of a thought, slow down. The practice is to let thoughts pass at their own pace.",
+    "Getting carried off again and again is normal. The moment you notice is the skill you are training.",
+    "The same thought may come back many times. Give it a new leaf each time."
+  ],
+  "evidence": "Small laboratory studies show that brief defusion exercises make negative thoughts about oneself less believable and less upsetting right afterwards. Acceptance and commitment therapy as a whole has meta-analytic support for anxiety, depression and chronic pain, and performs about as well as established treatments such as CBT. This particular exercise has not been tested alone in clinical trials.",
+  "struggles": ["rumination", "anxiety-and-worry", "shame-and-self-criticism"],
+  "therapies": ["act"],
+  "sources": [
+    "Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (2012). Acceptance and Commitment Therapy: The Process and Practice of Mindful Change (2nd ed.). Guilford Press.",
+    "Masuda, A., Hayes, S. C., Sackett, C. F., & Twohig, M. P. (2004). Cognitive defusion and self-relevant negative thoughts: Examining the impact of a ninety year old technique. Behaviour Research and Therapy.",
+    "A-Tjak, J. G. L., Davis, M. L., Morina, N., Powers, M. B., Smits, J. A. J., & Emmelkamp, P. M. G. (2015). A meta-analysis of the efficacy of acceptance and commitment therapy for clinically relevant mental and physical health problems. Psychotherapy and Psychosomatics."
+  ],
+  "widget": {
+    "type": "guided",
+    "steps": [
+      {"text": "Sit comfortably. Close your eyes or lower your gaze.", "seconds": 20},
+      {"text": "Picture a slow stream with leaves floating past on the surface. Give it whatever look you like.", "seconds": 30},
+      {"text": "Each time a thought appears, in words or as a picture, place it on a leaf and let the leaf float by.", "seconds": 45},
+      {"text": "Do this with every thought, pleasant or painful. Treat them all the same way.", "seconds": 45},
+      {"text": "Let the stream move at its own speed. There is no need to hurry the leaves along or wash any thought away.", "seconds": 40},
+      {"text": "If you think this is silly, or that you are doing it wrong, put that thought on a leaf too.", "seconds": 40},
+      {"text": "If a leaf gets stuck, let it stay until it is ready to move.", "seconds": 40},
+      {"text": "If a feeling shows up, such as boredom or impatience, name it. Put the words on a leaf: here is impatience.", "seconds": 40},
+      {"text": "At some point you will notice you have left the bank and gone off with a thought. This happens to everyone. Come back to the stream and start again.", "seconds": 45},
+      {"text": "Let the picture fade. Feel the chair under you and open your eyes.", "seconds": 15}
+    ]
+  }
+}

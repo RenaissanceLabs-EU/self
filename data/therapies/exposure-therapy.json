@@ -1,0 +1,42 @@
+{
+  "slug": "exposure-therapy",
+  "name": "Exposure therapy",
+  "abbr": null,
+  "line": "Fear fades when a person stays with what they fear, in planned steps, long enough to learn what really happens.",
+  "idea": [
+    "Fear is useful when the danger is real. In anxiety problems the alarm goes off for things that are safe or far less risky than they feel: a spider, a crowded train, a racing heart, a thought, a memory. The natural response is to get away. Escape brings quick relief, and that relief teaches the brain that leaving was what kept the person safe. The fear stays, and the list of things to avoid grows.",
+    "Exposure reverses this. The person approaches the feared thing on purpose and stays, without the usual safety moves such as escaping, checking or gripping a water bottle. They get to find out that the feared outcome does not happen, or that they can cope with the feeling itself.",
+    "Current research describes this as new learning that competes with the old fear memory. The old link is still there, which is why fear can return after a break or in a new place. Therapists plan for this by varying the practice across settings and repeating it over time."
+  ],
+  "room": [
+    "The therapist explains how avoidance keeps fear going, and both agree on what the person wants to be able to do again.",
+    "Together they build a ladder of feared situations, ranked from manageable to hardest.",
+    "The person states what they predict will happen, then enters the situation and stays, often with the therapist alongside at first. Afterward they compare the prediction with what occurred.",
+    "Exposure takes different forms depending on the fear: real situations, imagined scenes or memories, and body sensations such as dizziness brought on by spinning in a chair.",
+    "For obsessive-compulsive problems, exposure is paired with holding back the ritual. This is called exposure and response prevention.",
+    "Practice continues between sessions. The person always agrees to each step in advance, and nothing is sprung on them."
+  ],
+  "for": [
+    "Specific phobias",
+    "Panic disorder and agoraphobia",
+    "Social anxiety",
+    "Obsessive-compulsive disorder",
+    "Post-traumatic stress",
+    "Health anxiety"
+  ],
+  "evidence": [
+    "Exposure is among the best-supported methods in psychotherapy. Trials show large benefits for specific phobias, panic disorder, social anxiety, obsessive-compulsive disorder and post-traumatic stress. For some specific phobias a single long session of up to three hours can be enough.",
+    "It asks a lot. Some people decline it or stop early, and fear can come back and need a refresher. The older explanation, that fear has to drop during each session for the treatment to work, has not held up well. How much a person learns across sessions predicts outcome better than how calm they felt at the end of one."
+  ],
+  "length": "From one extended session for a specific phobia to about 8 to 20 sessions for panic, obsessive-compulsive disorder or post-traumatic stress.",
+  "origins": "It grew from Joseph Wolpe's systematic desensitization in the 1950s. Victor Meyer, Isaac Marks and Edna Foa were among those who developed the modern methods in the following decades.",
+  "struggles": ["panic", "social-anxiety", "anxiety-and-worry", "obsessions-and-compulsions", "health-anxiety", "trauma"],
+  "practices": ["fear-ladder", "urge-surfing"],
+  "areas": ["3300"],
+  "sources": [
+    "Foa, E. B., & Kozak, M. J. (1986). Emotional processing of fear: Exposure to corrective information. Psychological Bulletin.",
+    "Craske, M. G., Treanor, M., Conway, C. C., Zbozinek, T., & Vervliet, B. (2014). Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy.",
+    "Wolitzky-Taylor, K. B., Horowitz, J. D., Powers, M. B., & Telch, M. J. (2008). Psychological approaches in the treatment of specific phobias: A meta-analysis. Clinical Psychology Review.",
+    "Abramowitz, J. S., Deacon, B. J., & Whiteside, S. P. H. (2019). Exposure Therapy for Anxiety: Principles and Practice (2nd ed.). Guilford Press."
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "attention",
+  "how": [
+    "At any moment your senses deliver far more than you can process: every voice in the cafe, the hum of the fridge, the feel of your shoes. Attention is the selecting. What is selected gets processed in depth, reaches awareness and has a chance of being remembered. Everything else is handled only roughly, enough to detect that something might deserve a switch. This is why you can follow one conversation in a noisy room and still turn your head when someone across the room says your name.",
+    "Two forces decide where attention goes. One is automatic capture by sudden movement, a loud sound, a notification, or anything linked to threat or to something you want. The other is deliberate placement, where you hold attention on a chosen target because of a goal. The two compete all day. Capture is fast and costs nothing. Placement takes effort, draws on the same limited control that stops impulses, and weakens when you are tired, stressed or bored.",
+    "For demanding tasks there is in effect one channel. When you believe you are doing two such things at once, like writing an email during a call, you are switching between them. Each switch has a cost: a moment to drop one set of rules and load the other, and a trace of the first task that lingers. Say you are writing a report and glance at a message. Reading it takes ten seconds. Finding your place in the argument again takes longer, and errors slip in more easily during the gap.",
+    "Attention also drifts without any outside pull. When the task in front of you does not demand much, the mind turns to its own material: plans, memories, worries, conversations that have not happened yet. This fills a large share of waking life, and it is useful for planning and for connecting ideas. It costs you when the present task needs you, and in a low mood it tends toward unhappy subjects. Staying on a monotonous task is hard for everyone, and performance at watch-keeping starts to fall within the first half hour."
+  ],
+  "ideas": [
+    {
+      "name": "Selective attention",
+      "text": "Selection has two sides: processing of the chosen thing is boosted and processing of the rest is turned down. You experience the boost. The turning down is invisible, since by definition you are not aware of what you did not take in."
+    },
+    {
+      "name": "The cocktail party effect",
+      "text": "In a crowded room you can follow one voice among many, and the others blur into noise. They are still being monitored at a shallow level, which is why your own name can break through. What breaks through is whatever is tagged as important to you, and for a worried person that includes anything related to the worry."
+    },
+    {
+      "name": "Inattentional blindness",
+      "text": "When attention is fully occupied, you can fail to see something large and obvious right in front of your eyes. People find this hard to believe about themselves, because the experience of looking feels complete. A driver who says 'I looked and did not see the cyclist' is often describing this."
+    },
+    {
+      "name": "Switching costs",
+      "text": "Moving attention between tasks takes time and raises the error rate, even when you know the switch is coming. The cost is small per switch and adds up over a day of interruptions. Tasks that feel simultaneous, like listening while reading, are usually rapid alternation with gaps in both."
+    },
+    {
+      "name": "Threat gets priority",
+      "text": "Attention goes fastest to what might be dangerous. In anxious states this priority is stronger, and attention is slower to let go of a threat once it has landed. Attending to a sensation or a worry also makes it more vivid, which can look like confirmation that something is wrong."
+    },
+    {
+      "name": "Mind-wandering",
+      "text": "The mind leaves the present task often and without announcing it, and you usually discover it afterward, at the bottom of a page you have not read. Wandering toward plans and ideas is part of normal thinking. Wandering that keeps returning to the same worry or regret is the form that lowers mood."
+    },
+    {
+      "name": "Vigilance declines",
+      "text": "Watching for rare events over a long stretch is one of the hardest things to ask of attention. Detection falls with time on task, in radar operators, security screeners and anyone proofreading late at night. Breaks restore it, and effort alone does not."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Unattended speech is mostly lost, but your own name can get through",
+      "detail": "Listeners wearing headphones repeated aloud a message played to one ear while another message played to the other. Afterward they could report almost nothing about the ignored message. About a third noticed when their own name was spoken in the ignored ear.",
+      "status": "robust",
+      "source": "Moray, N. (1959). Attention in dichotic listening: Affective cues and the influence of instructions. Quarterly Journal of Experimental Psychology."
+    },
+    {
+      "claim": "People counting basketball passes miss a gorilla",
+      "detail": "Viewers watched a video of two teams passing basketballs and counted the passes made by one team. Partway through, a person in a gorilla suit walked through the scene and was visible for several seconds. Around half of the viewers did not see it.",
+      "status": "robust",
+      "source": "Simons, D. J., & Chabris, C. F. (1999). Gorillas in our midst: Sustained inattentional blindness for dynamic events. Perception."
+    },
+    {
+      "claim": "Talking on a phone impairs driving, hands-free or not",
+      "detail": "In a simulated driving task, people in a phone conversation missed about twice as many traffic signals and reacted more slowly to the ones they saw. Hands-free and handheld phones produced the same impairment, and listening to the radio produced none.",
+      "status": "robust",
+      "source": "Strayer, D. L., & Johnston, W. A. (2001). Driven to distraction: Dual-task studies of simulated driving and conversing on a cellular telephone. Psychological Science."
+    },
+    {
+      "claim": "Minds wander often, and people report lower mood when they do",
+      "detail": "A phone app contacted adults at random moments and asked what they were doing, whether they were thinking about something else, and how they felt. Minds were elsewhere in nearly half of the samples, and people reported being less happy at those moments than when focused on what they were doing.",
+      "status": "mixed",
+      "note": "The data are correlational. Other studies find lower rates of wandering depending on how the question is asked, and the link with mood depends on what the mind wanders to.",
+      "source": "Killingsworth, M. A., & Gilbert, D. T. (2010). A wandering mind is an unhappy mind. Science."
+    },
+    {
+      "claim": "Watch-keeping gets worse within half an hour",
+      "detail": "Norman Mackworth, studying wartime radar operators, had people watch a clock hand for two hours and report its occasional double jumps. Detection dropped clearly after the first thirty minutes and stayed lower for the rest of the session.",
+      "status": "robust",
+      "source": "Mackworth, N. H. (1948). The breakdown of vigilance during prolonged visual search. Quarterly Journal of Experimental Psychology."
+    },
+    {
+      "claim": "Brain-training games improve the games, with little transfer",
+      "detail": "A large review examined the studies cited by brain-training companies. Practice reliably improved performance on the trained tasks. Evidence that the gains carried over to untrained tasks or to everyday functioning was weak.",
+      "status": "mixed",
+      "note": "Meditation training shows small to moderate gains on some attention tests in controlled studies, many of them small and of uneven quality.",
+      "source": "Simons, D. J., Boot, W. R., Charness, N., Gathercole, S. E., Chabris, C. F., Hambrick, D. Z., & Stine-Morrow, E. A. L. (2016). Do brain-training programs work? Psychological Science in the Public Interest."
+    }
+  ],
+  "brain": [
+    "Attention is the work of networks spread across the brain. One, linking frontal and parietal areas, directs attention according to your goals. A second, more on the right side, responds to unexpected events and interrupts the first. Alertness depends on systems in the brainstem that release noradrenaline and other chemicals widely through the brain. When you attend to something, the sensory neurons that represent it respond more strongly and their neighbors respond less.",
+    "When attention turns inward, a different set of regions known as the default mode network becomes more active. None of these networks is a seat of attention, and each takes part in other functions. Sleep loss has a large and well-documented effect on the whole arrangement, most of all on the ability to stay on a dull task."
+  ],
+  "life": [
+    "A newborn's attention is captured by faces, contrast and movement, and stays where it lands. The ability to place attention on purpose and keep it there grows slowly through childhood and adolescence, along with the frontal parts of the brain. Speed peaks in young adulthood. Older adults can usually hold attention on one thing about as well as before, and find it harder to ignore distraction and to switch between tasks.",
+    "People differ a great deal in how easily they regulate attention, and much of that difference is inherited. For some it is marked and lifelong enough to be diagnosed as ADHD. For everyone, sleep, stress, mood and interest shift it from day to day, and surroundings matter: the same person concentrates well in a quiet room and poorly beside a phone that keeps lighting up."
+  ],
+  "myths": [
+    {
+      "myth": "Some people are good at multitasking.",
+      "truth": "When two tasks both need thought, almost everyone does each of them worse and more slowly. People who rate themselves as good multitaskers tend to do no better when tested. What looks like skill is usually one task that has become automatic."
+    },
+    {
+      "myth": "The human attention span has shrunk to eight seconds.",
+      "truth": "That figure has no research behind it. There is no single attention span to measure, since how long you stay with something depends on the task, your interest and your state. People who cannot get through a page will watch a film for two hours."
+    },
+    {
+      "myth": "If it were right in front of me, I would see it.",
+      "truth": "Looking and seeing are separate. With attention occupied, people miss large, unexpected objects in plain view, and they remain confident that they would not."
+    },
+    {
+      "myth": "Brain games sharpen attention in general.",
+      "truth": "Practice makes you better at the game you practice. The evidence that this carries over to work, driving or study is weak. Sleep, breaks and fewer interruptions have better support."
+    }
+  ],
+  "notice": [
+    "You reach the bottom of a page and realize you took in none of it.",
+    "Your eyes go to the phone before you have decided to check it.",
+    "Someone says your name across the room and you hear it through everything else.",
+    "You come back to a task after an interruption and cannot find your place.",
+    "Once you start watching a sensation in your body, it grows.",
+    "After a long stretch on something dull, you find you have been reading the same line."
+  ],
+  "with_others": [
+    "Attention is one of the main things people give each other, and people can tell when they are getting only part of it. A glance at a phone in the middle of someone's sentence is brief, and it registers. Children track a parent's attention closely and will act up to recover it. In a team, each interruption spends the other person's switching cost as well as your own, so batching questions is a kindness. Different people also notice different things in the same scene, which explains a share of the arguments that begin with 'how could you not have seen that'."
+  ],
+  "reading": [
+    "Chabris, C., & Simons, D. (2010). The Invisible Gorilla: And Other Ways Our Intuitions Deceive Us. Crown.",
+    "Gazzaley, A., & Rosen, L. D. (2016). The Distracted Mind: Ancient Brains in a High-Tech World. MIT Press.",
+    "Mark, G. (2023). Attention Span: A Groundbreaking Way to Restore Balance, Happiness and Productivity. Hanover Square Press."
+  ]
+}

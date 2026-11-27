@@ -1,0 +1,38 @@
+{
+  "slug": "expressive-writing",
+  "title": "Expressive writing",
+  "minutes": 15,
+  "kind": "writing",
+  "line": "Write privately for 15 minutes about something that weighs on you, putting your deepest thoughts and feelings into words.",
+  "why": [
+    "Some experiences stay unspoken. You keep them to yourself because they are painful or embarrassing, or because you don't want to burden anyone, and they come back as stray thoughts at odd hours. Holding them in takes effort, often more than you notice. Things that have never been put into words also tend to stay jumbled, which makes them hard to think through.",
+    "James Pennebaker began testing expressive writing in the 1980s. People write about their deepest thoughts and feelings on an upsetting experience for 15 to 20 minutes, on three or four days in a row. Why it helps is not settled. One explanation is that putting an experience into words organizes it into a story with a beginning and an end. Another is that facing it on the page reduces the work of avoiding it. People whose writing moves toward making sense of what happened seem to benefit more."
+  ],
+  "steps": [
+    "Find a time and place where you will not be interrupted for 15 minutes.",
+    "Choose something that weighs on you: an upsetting experience, or a conflict or worry you keep returning to.",
+    "Write without stopping about your deepest thoughts and feelings on it. Ignore spelling and grammar.",
+    "When the time is up, stop. Delete or throw away what you wrote if you like.",
+    "Repeat on three or four days, on the same subject or a different one."
+  ],
+  "tips": [
+    "Feeling sad or stirred up for an hour or two afterwards is common. Plan something quiet after writing.",
+    "Write only about what you can handle right now. If you feel yourself becoming overwhelmed, stop or change the subject. For trauma that still floods you, writing alone is the wrong place to start. Work with a therapist.",
+    "If you run out of things to say, repeat what you have already written until something new comes.",
+    "If after three or four sessions you are writing the same thing in the same way, stop. More sessions are unlikely to add anything."
+  ],
+  "evidence": "A large meta-analysis of expressive writing experiments found a small average benefit across psychological and physical health outcomes, with results that varied widely between studies. Some people and some problems show no benefit. Many people feel worse for a short time right after writing, and this usually passes.",
+  "struggles": ["rumination", "low-mood", "anxiety-and-worry", "trauma"],
+  "therapies": [],
+  "sources": [
+    "Pennebaker, J. W., & Beall, S. K. (1986). Confronting a traumatic event: Toward an understanding of inhibition and disease. Journal of Abnormal Psychology.",
+    "Pennebaker, J. W. (1997). Writing about emotional experiences as a therapeutic process. Psychological Science.",
+    "Frattaroli, J. (2006). Experimental disclosure and its moderators: A meta-analysis. Psychological Bulletin."
+  ],
+  "widget": {
+    "type": "writing",
+    "minutes": 15,
+    "prompt": "For the next 15 minutes, write about something that has been weighing on you: an upsetting experience, or a conflict or worry you keep returning to. Write your deepest thoughts and feelings about it. You might connect it to your past, to the people in your life, or to who you want to be. Keep writing without stopping, and ignore spelling and grammar. Nothing is saved and no one will read this. If it becomes too much, stop or change the subject.",
+    "save": false
+  }
+}

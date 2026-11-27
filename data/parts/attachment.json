@@ -1,0 +1,125 @@
+{
+  "slug": "attachment",
+  "how": [
+    "The attachment system has one job: to keep you close to the people you depend on when something is wrong. John Bowlby, the British psychiatrist who first described it, saw it as a control system, something like a thermostat. While you feel safe it stays quiet, and you are free to explore, work and play. Fear, pain, illness, tiredness or a sign that the person is pulling away switches it on. Then you want one particular person, and comfort from anyone else does not quite do it.",
+    "What happens next depends on what you have learned to expect. If reaching out has usually worked, you reach out, get comfort and settle. If it has worked only some of the time, the system turns the volume up: you protest, check, and find it hard to settle even when the person comes back. If reaching out has mostly met coldness or irritation, the system learns to turn the signal down, and you handle things alone and keep the need out of sight. Researchers call these patterns secure, anxious and avoidant. Each is a sensible adaptation to the care that was available.",
+    "Take an ordinary evening. You send your partner a message about a hard day and hear nothing for three hours. One person assumes a meeting ran late and carries on. Another rereads the thread, feels dread rising and sends two more messages. Someone else notices a flicker of hurt, decides it was silly to say anything, and is cool and busy when the partner finally calls. The silence was identical in each case. Each person's history supplied a different answer to what a silence means.",
+    "Bowlby called these stored expectations internal working models. One part is a model of other people: whether they will be there. The other is a model of yourself: whether you are someone worth showing up for. Both work mostly outside awareness, and they shape what you notice, so a person who expects rejection catches the sigh and misses the smile. They are also open to revision. A partner, friend or therapist who keeps responding differently from what you expect gives the model new information, and over months and years it shifts."
+  ],
+  "ideas": [
+    {
+      "name": "Safe haven and secure base",
+      "text": "An attachment figure does two things for you. They are where you go when you are hurt or frightened, and they are the base you set out from when you are not. Children explore more boldly when a trusted adult is nearby, and there is evidence that adults who feel backed at home take on more challenges outside it."
+    },
+    {
+      "name": "Internal working models",
+      "text": "From many repeated exchanges you build expectations about what happens when you need someone. They act as predictions: you read new people through them and behave in ways that tend to confirm them. Someone who expects to be left may test a partner until the partner tires."
+    },
+    {
+      "name": "Turning the signal up or down",
+      "text": "When closeness feels uncertain, there are two broad strategies. One is to amplify: protest, seek reassurance, watch for signs of distance. The other is to mute: play down the need, rely on yourself, keep feelings at arm's length. Most people use some of each, depending on the relationship and the day."
+    },
+    {
+      "name": "Two scales, with most people in the middle",
+      "text": "Research on adults measures attachment along two scales: anxiety about being abandoned, and discomfort with closeness. Low on both is what is meant by secure. The labels are shorthand for a position on those scales, and the same person can score differently with a partner, a parent and a close friend."
+    },
+    {
+      "name": "Calm on the outside",
+      "text": "Avoidance can look like not caring. Studies of infants classified as avoidant found that they showed little distress during separation while their heart rate rose much as it did in the other babies. The need is still there. What has been learned is to hide the signal."
+    },
+    {
+      "name": "When the caregiver is the source of fear",
+      "text": "A child whose caregiver is frightening or frightened is in a bind, because the person to run to is also the cause of alarm. Some of these children show contradictory behavior at reunion, such as approaching with the head turned away. Researchers call this disorganized attachment. It is more common where there has been maltreatment or unresolved loss in the parent, and it describes a child under strain in one relationship."
+    },
+    {
+      "name": "Earned security",
+      "text": "Some adults who describe hard or unloving childhoods relate to others in a secure way. They can talk about what happened coherently, with feeling and without being swamped by it. This is usually linked to at least one relationship that went differently: a grandparent, a teacher, a partner, a therapist."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Babies show distinct patterns at reunion, related to the care they have had",
+      "detail": "Mary Ainsworth observed mothers and babies at home through the first year, then watched the one-year-olds in a short lab procedure with two brief separations and reunions, the Strange Situation. How a baby behaved when the mother returned fell into consistent patterns, and these were related to how sensitively she had responded at home.",
+      "status": "robust",
+      "note": "A later meta-analysis found the link between parental sensitivity and security to be real but moderate, so sensitivity is one influence among several.",
+      "source": "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment: A Psychological Study of the Strange Situation. Erlbaum."
+    },
+    {
+      "claim": "The bond is about comfort more than food",
+      "detail": "Harry Harlow raised infant rhesus monkeys with two artificial mothers, one of bare wire that gave milk and one covered in soft cloth that gave none. The infants spent most of their time on the cloth mother and ran to it when frightened.",
+      "status": "robust",
+      "note": "The experiments caused lasting harm to the animals and would not pass ethical review today.",
+      "source": "Harlow, H. F. (1958). The nature of love. American Psychologist."
+    },
+    {
+      "claim": "Adult romantic love shows the same patterns",
+      "detail": "Cindy Hazan and Phillip Shaver asked adults to choose which of three descriptions best fit how they felt in romantic relationships. The secure, anxious and avoidant descriptions were chosen in proportions close to those seen in infants, and each went with different experiences of love and different memories of parents.",
+      "status": "robust",
+      "note": "Hundreds of later studies link the two adult scales to how relationships go. Questionnaire and interview measures of adult attachment agree only weakly with each other, so they are not interchangeable.",
+      "source": "Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Security in infancy predicts adult security only modestly",
+      "detail": "A meta-analysis of studies that measured the same people in infancy and again later found a moderate link between early and later security. Stability is higher over short spans and falls as the gap grows, and change tends to follow changes in circumstances such as loss, family breakup or a newly supportive relationship.",
+      "status": "mixed",
+      "note": "A later meta-analysis found little stability across the longest intervals. Early patterns lean on the future and do not fix it.",
+      "source": "Fraley, R. C. (2002). Attachment stability from infancy to adulthood: Meta-analysis and dynamic modeling of developmental mechanisms. Personality and Social Psychology Review."
+    },
+    {
+      "claim": "Adults can be secure after a hard start",
+      "detail": "In a study that followed people from birth into their twenties, some young adults gave coherent, balanced accounts of difficult childhoods. In their romantic relationships they did as well as adults who had been secure all along.",
+      "status": "mixed",
+      "note": "When checked against records made in their childhoods, many of these adults had in fact received good care, so memories of early life need caution. Other studies that measure people repeatedly do find movement toward security.",
+      "source": "Roisman, G. I., Padron, E., Sroufe, L. A., & Egeland, B. (2002). Earned-secure attachment status in retrospect and prospect. Child Development."
+    },
+    {
+      "claim": "A trusted hand lowers the brain's response to threat",
+      "detail": "Married women lay in a scanner expecting mild electric shocks while holding their husband's hand, a stranger's hand or no hand. Threat-related brain activity was lowest with the husband's hand, and lower still in the happiest marriages.",
+      "status": "mixed",
+      "note": "The original sample was small. Treat the brain detail as preliminary and the general point, that company reduces the stress response, as better supported.",
+      "source": "Coan, J. A., Schaefer, H. S., & Davidson, R. J. (2006). Lending a hand: Social regulation of the neural response to threat. Psychological Science."
+    }
+  ],
+  "brain": [
+    "There is no attachment center. Closeness and separation engage systems that also handle threat, reward and the regulation of the body. In animal studies the hormones oxytocin and vasopressin and the brain's own opioids take part in forming bonds and in the distress of separation. Human evidence is thinner and more indirect, and descriptions of oxytocin as a love hormone or a trust hormone go well beyond it.",
+    "The effect on the body is better established. A baby cannot calm itself, so the caregiver's holding, voice and timing regulate its arousal from outside. Adults keep some of this: a trusted person nearby tends to lower the stress response, and separation or loss raises it. That is part of why a breakup or a bereavement is felt in the chest, the stomach and the sleep, as well as in thought."
+  ],
+  "life": [
+    "Babies come to prefer particular people in the second half of the first year, and protest at separation is strongest in the second year. Through childhood the need for physical closeness gives way to knowing that the person is available. In adolescence friends and then partners take over some of the functions, and in adult life a partner or a close friend usually becomes the main figure, with parents often still on the list. In old age the circle narrows and the loss of an attachment figure becomes more common.",
+    "The sensitivity of early care matters. So do the child's temperament, stress and poverty in the family, losses, and every important relationship that comes later. Insecure patterns are common in ordinary families and are not disorders. The system stays active for life, which means it can be hurt at any age and can also be repaired at any age."
+  ],
+  "myths": [
+    {
+      "myth": "Your attachment style is set in the first years and stays for life.",
+      "truth": "Early experience has an influence, but the link between infant and adult security is modest. Patterns shift with life events and with relationships that go differently from what you learned to expect."
+    },
+    {
+      "myth": "Everyone is one of a few fixed types.",
+      "truth": "Researchers measure degrees of anxiety and avoidance, and most people sit near the middle. You can be more secure with one person than another, and more anxious in a bad month than a good one."
+    },
+    {
+      "myth": "An insecure pattern means your parents failed you.",
+      "truth": "Parental sensitivity is one contributor, with a moderate effect. Temperament, illness, money worries, losses and later relationships all play a part, and many loving parents raise children who score as insecure."
+    },
+    {
+      "myth": "Mature adults do not need anyone.",
+      "truth": "Bowlby held that attachment runs from the cradle to the grave, and the research agrees. Adults with someone reliable to turn to tend to act more independently, because they can take risks knowing there is somewhere to come back to."
+    }
+  ],
+  "notice": [
+    "You check your phone again for a reply and feel your mood riding on it.",
+    "A small distance from someone close, a short answer or a turned back, feels far bigger than it looks.",
+    "When something goes wrong, one particular person comes to mind before any plan does.",
+    "You go cool and busy at the moment you most want comfort.",
+    "You start an argument when what you are after is reassurance.",
+    "You feel steadier and bolder on days when things are good with the person closest to you."
+  ],
+  "with_others": [
+    "Two attachment systems meet in every close relationship, and they can set each other off. A common pattern in couples is that one person, feeling distance, pursues with questions and complaints, and the other, feeling criticized, goes quiet. The quiet reads as more distance, the pursuit as more criticism, and the cycle tightens. Both are trying to make the relationship safe with the strategy they learned. It helps to say the need underneath in plain words, such as 'I got scared when I did not hear from you', because a stated need is easier to answer than a protest. Parents and children, close friends and long-standing colleagues run versions of the same cycle."
+  ],
+  "reading": [
+    "Bowlby, J. (1988). A Secure Base: Parent-Child Attachment and Healthy Human Development. Basic Books.",
+    "Karen, R. (1998). Becoming Attached: First Relationships and How They Shape Our Capacity to Love. Oxford University Press.",
+    "Johnson, S. (2008). Hold Me Tight: Seven Conversations for a Lifetime of Love. Little, Brown."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "code": "4100",
+  "name": "Intelligent Systems",
+  "short": "Minds, models and machines",
+  "line": "The study of artificial intelligence and computer models of the mind from psychology's side, and of how people think and act with intelligent machines.",
+  "summary": [
+    "This area sits where psychology meets computing. It has two main lines of work. The first uses computer programs as theories of the mind. If a program can solve problems, learn language or recognize objects in a way that matches human behavior, errors included, it is a candidate explanation of how people do it. The second line studies people's dealings with intelligent machines: how they understand them, trust them, talk to them and work alongside them.",
+    "Cognitive modelers build systems and compare what they produce with human data, such as reaction times, error patterns and the order in which children learn things. The main families of model are symbolic systems that follow explicit rules, neural networks that learn from examples, and probabilistic models that treat thinking as inference under uncertainty. Researchers in human-machine interaction run experiments in which people use or team up with automated systems. A recent addition is the testing of large language models with the tasks psychologists designed for humans.",
+    "The area matters because intelligent systems now take part in everyday decisions, from navigation to medical advice. How far people rely on them, and when that reliance is warranted, are psychological questions. The area also matters for psychology's own theories. Ideas from machine learning, such as learning from prediction errors, have changed how researchers understand habits, reward and the brain. The traffic runs both ways, since many founding ideas in artificial intelligence came from the study of human thinking."
+  ],
+  "questions": [
+    "What does a successful computer model of a mental ability tell us about how people have that ability?",
+    "Do large language models understand language, and what would count as evidence either way?",
+    "How should human-like test results from a machine be interpreted when it was trained on human text?",
+    "When do people trust automated advice too much, and when too little?",
+    "What happens to human skill and judgment when a machine does most of the thinking?",
+    "How do people come to relate to machines that talk like persons?"
+  ],
+  "ideas": [
+    {"name": "The computational view of mind", "text": "The cognitive revolution of the 1950s proposed that thinking can be understood as information processing: representations of the world and operations on them. On this view a theory of a mental process can be written as a program and tested by running it. The idea gave psychology a rigorous way to talk about inner processes after decades of strict behaviorism."},
+    {"name": "Symbolic models and cognitive architectures", "text": "Symbolic models represent knowledge as explicit symbols and rules of the form if this, then do that. A cognitive architecture, such as ACT-R or Soar, is a fixed framework of memory stores and processing steps within which models of many different tasks can be built. Architectures aim to be unified theories of cognition and can predict human response times in detail."},
+    {"name": "Neural networks", "text": "A neural network is a web of simple units joined by weighted connections. It learns by adjusting the weights in response to examples, without being given rules. Knowledge ends up spread across many connections. This approach, once called connectionism, underlies modern deep learning and large language models."},
+    {"name": "Bayesian models of cognition", "text": "These models treat perception, learning and reasoning as the updating of beliefs in the light of evidence, following the rules of probability. They explain how people can learn a great deal from a few examples by bringing prior expectations to bear. Critics question whether people really compute in this way or only behave as if they did in selected tasks."},
+    {"name": "Reinforcement learning", "text": "In reinforcement learning an agent learns by trial and error which actions lead to reward. The central quantity is the prediction error: the difference between the reward expected and the reward received. The idea came from animal learning research, was formalized in computer science and then turned out to describe the firing of dopamine neurons."},
+    {"name": "The Turing test and its critics", "text": "Alan Turing proposed in 1950 to replace the question of whether machines can think with a practical test: whether a machine can hold a written conversation that a judge cannot tell apart from a human's. John Searle's Chinese room argument replied that producing the right outputs by following rules is different from understanding. The argument has gained new relevance with fluent language models."},
+    {"name": "Anthropomorphism", "text": "People readily attribute intentions, feelings and understanding to things that behave in lifelike ways. The tendency is strong with machines that use language. Joseph Weizenbaum saw it in the 1960s with a very simple chatbot, and it is sometimes called the ELIZA effect. It shapes how much people confide in and rely on conversational systems."},
+    {"name": "Trust in automation", "text": "Trust is well calibrated when it matches how reliable a system really is. Too much trust leads to complacency, where the human stops checking. Too little leads to useful systems being ignored or switched off. Clear information about what a system can and cannot do helps people set their trust at the right level."},
+    {"name": "Human and machine judgment", "text": "For many prediction tasks, statistical models are as accurate as human experts or more so. People are often reluctant to rely on them, particularly after seeing one make a mistake. In other situations people give an algorithm's advice more weight than a person's. Which reaction occurs depends on the task and on how the advice is presented."},
+    {"name": "Machine behavior as a research subject", "text": "Researchers now give language models the tests once reserved for people: reasoning problems, moral dilemmas, personality questionnaires. The results show which human-like patterns can arise from learning on text alone. Interpreting them is hard, because a model may have seen the test in its training data and may fail on small variations a person would handle easily."}
+  ],
+  "findings": [
+    {"claim": "Human problem solving can be modeled as search guided by rules of thumb", "detail": "Newell and Simon recorded people thinking aloud while solving logic problems, puzzles and chess positions, and wrote programs that reproduced the same sequences of steps. Their theory describes problem solving as a search through possible states, steered by heuristics such as reducing the difference between the current state and the goal.", "status": "robust", "note": "The framework remains a foundation of cognitive science. It fits well-defined puzzles better than open-ended, everyday problems.", "source": "Newell, A., & Simon, H. A. (1972). Human problem solving. Prentice-Hall."},
+    {"claim": "A neural network without explicit rules learns the past tense the way children do", "detail": "Rumelhart and McClelland trained a simple network on English verbs and their past-tense forms. They reported that it passed through stages resembling those of children, including errors such as goed, and argued that rule-like behavior can arise without rules.", "status": "contested", "note": "Pinker and Prince (1988) showed that the model's stages depended on how the training input was arranged and that it made errors no child makes. The exchange opened a long debate over rules and connections that continues in new forms.", "source": "Rumelhart, D. E., & McClelland, J. L. (1986). On learning the past tenses of English verbs. In Parallel distributed processing: Explorations in the microstructure of cognition, Vol. 2. MIT Press."},
+    {"claim": "Dopamine neurons signal reward prediction error", "detail": "Recordings from monkeys showed that dopamine neurons fire when a reward is better than expected, stay quiet when it is as expected and dip when an expected reward fails to arrive. The pattern matches the error signal of a learning algorithm developed in computer science.", "status": "robust", "note": "The finding is replicated in animals and supported by brain imaging in humans. Dopamine also has roles beyond this signal.", "source": "Schultz, W., Dayan, P., & Montague, P. R. (1997). A neural substrate of prediction and reward. Science."},
+    {"claim": "People respond to a very simple chatbot as if it understood them", "detail": "Weizenbaum wrote ELIZA, a program that imitated a therapist by turning the user's statements back into questions using simple pattern matching. He reported, with dismay, that people who knew how it worked still became emotionally involved and confided in it.", "status": "robust", "note": "Weizenbaum's account was an informal observation. The tendency he described has been confirmed many times since in controlled studies.", "source": "Weizenbaum, J. (1966). ELIZA: A computer program for the study of natural language communication between man and machine. Communications of the ACM."},
+    {"claim": "People apply social rules to computers", "detail": "In a series of experiments, people were more polite when rating a computer to its face than on another machine, applied gender stereotypes to computer voices and returned favors to a computer that had helped them. They did so while denying that they thought of the computer as a person.", "status": "mixed", "note": "Many of the effects have been reproduced, some have not, and they may weaken as people gain experience with technology.", "source": "Nass, C., & Moon, Y. (2000). Machines and mindlessness: Social responses to computers. Journal of Social Issues."},
+    {"claim": "People turn away from algorithms after seeing them make mistakes", "detail": "Participants chose between relying on a statistical model or a human forecaster for predictions with money at stake. Those who had watched the model perform, including its errors, were less likely to choose it, even when they had seen it outperform the human.", "status": "mixed", "note": "Other work (Logg, Minson and Moore, 2019) finds that people often prefer algorithmic advice to human advice. Aversion appears mainly after visible errors and in tasks seen as subjective.", "source": "Dietvorst, B. J., Simmons, J. P., & Massey, C. (2015). Algorithm aversion: People erroneously avoid algorithms after seeing them err. Journal of Experimental Psychology: General."},
+    {"claim": "Operators misuse automation by trusting it too much or too little", "detail": "Parasuraman and Riley reviewed laboratory studies and accident reports and described three recurring problems. People rely on automation without checking it, ignore or disable automation that is in fact reliable, and designers automate functions without regard for the effect on the human operator.", "status": "robust", "note": "The framework is standard in human factors and is supported by later studies of complacency and automation bias in aviation, medicine and driving.", "source": "Parasuraman, R., & Riley, V. (1997). Humans and automation: Use, misuse, disuse, abuse. Human Factors."},
+    {"claim": "Large language models can pass tests of theory of mind", "detail": "Kosinski gave language models false-belief tasks of the kind used to test whether children understand that others can hold mistaken beliefs. Recent models solved a large share of them, where earlier models had solved almost none.", "status": "contested", "note": "Other researchers showed that small changes to the tasks make the models fail. Whether success reflects reasoning about minds or patterns picked up from training text is unresolved.", "source": "Kosinski, M. (2024). Evaluating large language models in theory of mind tasks. Proceedings of the National Academy of Sciences."}
+  ],
+  "people": [
+    {"name": "Alan Turing", "years": "1912-1954", "for": "Defined computation and proposed the imitation game as a test of machine intelligence."},
+    {"name": "Herbert Simon", "years": "1916-2001", "for": "Co-founded artificial intelligence and cognitive science, and described bounded rationality."},
+    {"name": "Allen Newell", "years": "1927-1992", "for": "Built early thinking programs with Simon and argued for unified theories of cognition."},
+    {"name": "Joseph Weizenbaum", "years": "1923-2008", "for": "Created ELIZA and became an early critic of handing human judgment to machines."},
+    {"name": "David Rumelhart", "years": "1942-2011", "for": "Led the revival of neural network models of cognition in the 1980s."},
+    {"name": "Geoffrey Hinton", "years": "born 1947", "for": "Developed learning methods for neural networks that made deep learning possible."},
+    {"name": "John R. Anderson", "years": "born 1947", "for": "Developed the ACT-R cognitive architecture and intelligent tutoring systems."},
+    {"name": "Clifford Nass", "years": "1958-2013", "for": "Showed that people treat computers as social actors."}
+  ],
+  "methods": [
+    "Computer simulation of mental processes",
+    "Fitting models to human response times and errors",
+    "Think-aloud protocols",
+    "Experiments on people working with automated systems",
+    "Wizard of Oz studies, with a hidden human playing the machine",
+    "Giving psychological tests to AI models"
+  ],
+  "use": [
+    {"title": "Match trust to the track record", "text": "An automated system deserves as much reliance as its record in that particular task supports. It is worth checking its output closely where errors would be costly and where the system has not been tested. Fluent, confident wording is no evidence of accuracy."},
+    {"title": "Notice the pull to treat a chatbot as a person", "text": "People respond socially to anything that uses language, and this happens whether or not the system understands. Being aware of the tendency helps when deciding what to confide in a system and how much weight to give what it says."},
+    {"title": "Keep the skill you want to keep", "text": "Skills that are handed over fully to a machine fade. For abilities a person wants to retain, such as finding the way, mental arithmetic or drafting a text, doing the task unaided some of the time keeps them in working order."},
+    {"title": "Judge by overall accuracy", "text": "One visible mistake by an algorithm tends to weigh more in memory than many mistakes by a person. A fairer comparison asks which source is right more often across many cases."}
+  ],
+  "related": {
+    "struggles": ["habits-and-cravings"],
+    "practices": [],
+    "therapies": [],
+    "grow": ["learning-how-to-learn", "habits"]
+  },
+  "reading": [
+    "Simon, H. A. (1969). The sciences of the artificial. MIT Press.",
+    "Weizenbaum, J. (1976). Computer power and human reason: From judgment to calculation. W. H. Freeman.",
+    "Reeves, B., & Nass, C. (1996). The media equation: How people treat computers, television, and new media like real people and places. Cambridge University Press.",
+    "Mitchell, M. (2019). Artificial intelligence: A guide for thinking humans. Farrar, Straus and Giroux.",
+    "Russell, S., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson."
+  ]
+}

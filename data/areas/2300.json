@@ -1,0 +1,166 @@
+{
+  "code": "2300",
+  "name": "Human Experimental Psychology",
+  "short": "Perception, attention, memory, thinking",
+  "line": "Human experimental psychology uses controlled experiments to study how people perceive, attend, learn, remember, think, want and feel.",
+  "summary": [
+    "This is the laboratory core of psychology. It studies the basic workings of the mind that everyone shares: how light and sound become a perceived world, how attention selects a small part of it, how experience is stored and recalled, how people reason and decide. It also covers motivation, emotion and consciousness. The focus is on processes common to most people, and differences between individuals are left mostly to other areas.",
+    "The method is the experiment. A researcher changes one thing, such as the delay before a memory test or the number of items on a screen, and measures what happens to accuracy or response time. From patterns in these simple measures, researchers infer how the underlying process is built. The tradition began in the nineteenth century with Gustav Fechner's measurements of sensation and Hermann Ebbinghaus's studies of his own memory, and it now includes eye tracking and computer models.",
+    "The findings change how ordinary experience looks. Perception feels like a direct view of the world, and experiments show how much of it the brain fills in. Memory feels like a recording, and experiments show that it is rebuilt each time it is recalled. Knowing this helps people learn more efficiently and judge their own certainty more accurately. It is also the base that cognitive therapies and educational methods are built on."
+  ],
+  "questions": [
+    "How does the brain turn incomplete and noisy signals from the senses into a stable world?",
+    "What decides which information reaches awareness and which is lost?",
+    "Why are some memories kept for a lifetime while most fade within days?",
+    "How much of thinking runs automatically, outside awareness?",
+    "Are emotions built from a few inborn programs, or assembled from more basic ingredients?",
+    "How does conscious experience relate to the processing that goes on without it?"
+  ],
+  "ideas": [
+    {
+      "name": "Perception as construction",
+      "text": "The senses deliver partial and ambiguous signals. The brain combines them with expectations from past experience to arrive at a best guess about what is out there. Visual illusions are cases where the guess is wrong in a consistent way, which is why they are useful for studying how the guessing works."
+    },
+    {
+      "name": "Selective attention",
+      "text": "At any moment far more information arrives than a person can process in depth. Attention selects a part and the rest receives only shallow processing. This is why someone can follow one voice in a noisy room, and also why a person absorbed in a task can fail to see something in plain view."
+    },
+    {
+      "name": "Working memory",
+      "text": "Working memory is the small mental workspace that holds information while it is being used, as when keeping a phone number in mind or doing arithmetic in the head. Its capacity is limited to a few items at a time. Many errors under pressure come from this workspace being full."
+    },
+    {
+      "name": "Encoding, storage and retrieval",
+      "text": "Remembering has stages. Information must first be taken in, then kept, then found again. What looks like forgetting is often a failure at the first or the last stage: the information was never processed deeply, or it is stored but the right cue is missing."
+    },
+    {
+      "name": "Reconstructive memory",
+      "text": "A memory is rebuilt at each recall from stored fragments, general knowledge and whatever has been learned since. This makes memory flexible and also open to change. Details suggested after an event can become part of the memory, and the person cannot tell them apart from the original."
+    },
+    {
+      "name": "Conditioning and reinforcement",
+      "text": "People learn that one event predicts another, and they repeat actions that have paid off. These two simple forms of learning shape preferences, fears and habits, usually without any decision being made. They were worked out mostly in animals and apply to humans as well."
+    },
+    {
+      "name": "Heuristics and biases",
+      "text": "To judge quickly, people use mental shortcuts, such as estimating how common something is from how easily examples come to mind. The shortcuts work well most of the time and produce predictable errors in certain situations. A plane crash in the news makes flying feel more dangerous than the numbers support."
+    },
+    {
+      "name": "Fast and slow thinking",
+      "text": "Many theories distinguish quick, automatic, effortless thinking from slow, deliberate, effortful thinking. The distinction is a useful description of everyday experience. Researchers disagree about whether these are two separate systems or two ends of a single range."
+    },
+    {
+      "name": "Appraisal and emotion",
+      "text": "An emotion depends on how a situation is read. The same racing heart can be felt as fear before an exam and as excitement before a concert. Appraisal theories hold that the interpretation of what an event means for one's goals shapes which emotion arises and how strong it is."
+    },
+    {
+      "name": "Intrinsic and extrinsic motivation",
+      "text": "People do some things because the activity itself is interesting or satisfying, and other things for an outside reward or to avoid a penalty. Both kinds move behavior. Activities done for their own sake tend to be kept up longer and with more care once the rewards are gone."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Forgetting is fastest right after learning and then slows down.",
+      "detail": "Ebbinghaus memorized lists of meaningless syllables and measured how much effort it took to relearn them after different delays. Most of the loss came within the first day, and the rate of loss then flattened. He also found that spreading study over time reduced the total effort needed.",
+      "status": "robust",
+      "note": "A careful repetition of his method in 2015 produced a very similar curve.",
+      "source": "Ebbinghaus, H. (1885/1913). Memory: A contribution to experimental psychology. Teachers College, Columbia University."
+    },
+    {
+      "claim": "Short-term memory holds only a handful of items.",
+      "detail": "Miller reviewed experiments on how many digits, letters or tones people could keep in mind or tell apart, and found a limit of around seven. He also showed that grouping items into meaningful chunks lets people hold more.",
+      "status": "robust",
+      "note": "The limit is real, and later work puts it closer to four chunks when rehearsal and grouping are prevented.",
+      "source": "Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review."
+    },
+    {
+      "claim": "The wording of a question can change what a witness remembers.",
+      "detail": "Participants watched films of car accidents and were asked how fast the cars were going when they 'smashed into' or 'hit' each other. The stronger verb led to higher speed estimates. A week later, those who had heard 'smashed' were more likely to report broken glass that was never in the film.",
+      "status": "robust",
+      "source": "Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior."
+    },
+    {
+      "claim": "People who are focused on a task can miss an obvious, unexpected event.",
+      "detail": "Viewers counted basketball passes in a short video. Partway through, a person in a gorilla suit walked through the scene. About half of the viewers did not notice.",
+      "status": "robust",
+      "source": "Simons, D. J., & Chabris, C. F. (1999). Gorillas in our midst: Sustained inattentional blindness for dynamic events. Perception."
+    },
+    {
+      "claim": "Testing yourself on material strengthens memory more than rereading it.",
+      "detail": "Students read a text and then either studied it again or tried to recall it. A few minutes later the group that restudied did slightly better. After two days and after a week, the group that had practiced recall remembered clearly more.",
+      "status": "robust",
+      "source": "Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science."
+    },
+    {
+      "claim": "Judgments under uncertainty rely on shortcuts that produce systematic errors.",
+      "detail": "Tversky and Kahneman described three shortcuts: judging by resemblance, judging by ease of recall, and adjusting from a starting number. Each explained a family of consistent errors in estimates of probability and quantity.",
+      "status": "robust",
+      "note": "Anchoring and framing effects replicate well in large multi-lab tests, though some related priming effects popularized later have not held up.",
+      "source": "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science."
+    },
+    {
+      "claim": "Expected rewards can reduce interest in an activity people already enjoy.",
+      "detail": "A meta-analysis of 128 experiments found that tangible rewards promised for doing or completing an interesting task lowered later free-choice engagement with it. Unexpected rewards and verbal praise did not have this effect.",
+      "status": "mixed",
+      "note": "Other reviewers read the same literature as showing smaller and narrower effects, and results depend on the kind of reward and task.",
+      "source": "Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. Psychological Bulletin."
+    },
+    {
+      "claim": "Facial expressions feed back into how people feel.",
+      "detail": "In the original study, participants held a pen in the mouth in a way that either produced or blocked a smile, and those made to smile rated cartoons as funnier. The result became a standard textbook example.",
+      "status": "mixed",
+      "note": "A 17-lab replication in 2016 found no effect of the pen method, while a 2022 multi-lab study found a small effect on feelings when people posed or mimicked smiles.",
+      "source": "Strack, F., Martin, L. L., & Stepper, S. (1988). Inhibiting and facilitating conditions of the human smile: A nonobtrusive test of the facial feedback hypothesis. Journal of Personality and Social Psychology."
+    }
+  ],
+  "people": [
+    {"name": "Gustav Fechner", "years": "1801-1887", "for": "Founded psychophysics by measuring how physical intensity relates to felt sensation."},
+    {"name": "Hermann Ebbinghaus", "years": "1850-1909", "for": "Ran the first experiments on memory and described the forgetting curve and the spacing effect."},
+    {"name": "Frederic Bartlett", "years": "1886-1969", "for": "Showed that people reshape stories as they remember them, the origin of the reconstructive view of memory."},
+    {"name": "George Miller", "years": "1920-2012", "for": "Described the limits of short-term memory and helped start the cognitive revolution."},
+    {"name": "Endel Tulving", "years": "1927-2023", "for": "Distinguished memory for personal episodes from memory for general facts."},
+    {"name": "Alan Baddeley", "years": "born 1934", "for": "Developed, with Graham Hitch, the working memory model that replaced the idea of a single short-term store."},
+    {"name": "Elizabeth Loftus", "years": "born 1944", "for": "Demonstrated how memories can be altered and even created by suggestion."},
+    {"name": "Daniel Kahneman", "years": "1934-2024", "for": "Mapped, with Amos Tversky, the shortcuts and biases in human judgment and choice."}
+  ],
+  "methods": [
+    "Reaction-time experiments",
+    "Psychophysical threshold measurement",
+    "Recall and recognition tests",
+    "Eye tracking",
+    "Dual-task and interference designs",
+    "Signal detection analysis",
+    "Computational models of cognition"
+  ],
+  "use": [
+    {
+      "title": "Test yourself and spread it out",
+      "text": "Closing the book and trying to recall the material works better than reading it again, even though rereading feels smoother. Several short sessions spread over days beat one long session of the same total length. Both effects are among the best supported in the study of learning."
+    },
+    {
+      "title": "Do one demanding thing at a time",
+      "text": "Attention and working memory are limited, and switching between tasks carries a cost in time and errors. For work that needs thought, putting the phone out of reach and closing other windows removes competition for a small resource."
+    },
+    {
+      "title": "Treat vivid memories with some caution",
+      "text": "A memory can be detailed, confident and partly wrong. When two people remember an event differently, both may be reporting honestly. Notes made at the time are more dependable than either person's recall."
+    },
+    {
+      "title": "Slow down when a number is on the table",
+      "text": "The first figure mentioned in a negotiation or a sale tends to pull later estimates toward it. Deciding on a fair figure before hearing anyone else's gives some protection."
+    }
+  ],
+  "related": {
+    "struggles": ["attention-and-focus", "procrastination"],
+    "practices": ["if-then-plans", "name-the-feeling"],
+    "therapies": ["cbt"],
+    "grow": ["learning-how-to-learn", "attention-and-flow", "goals-and-motivation", "habits"]
+  },
+  "reading": [
+    "Kahneman, D. (2011). Thinking, fast and slow. Farrar, Straus and Giroux.",
+    "Schacter, D. L. (2001). The seven sins of memory: How the mind forgets and remembers. Houghton Mifflin.",
+    "Brown, P. C., Roediger, H. L., & McDaniel, M. A. (2014). Make it stick: The science of successful learning. Harvard University Press.",
+    "Chabris, C., & Simons, D. (2010). The invisible gorilla. Crown.",
+    "Baddeley, A. (2007). Working memory, thought, and action. Oxford University Press."
+  ]
+}

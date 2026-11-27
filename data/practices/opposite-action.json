@@ -1,0 +1,45 @@
+{
+  "slug": "opposite-action",
+  "title": "Opposite action",
+  "minutes": 5,
+  "kind": "doing",
+  "line": "When an emotion does not fit the facts, do the opposite of what it urges you to do, and watch what happens to the emotion.",
+  "why": [
+    "Every emotion comes with an urge. Fear says leave. Anger says attack. Sadness says withdraw, and shame says hide. Acting on the urge usually feeds the emotion: the more you avoid something, the more frightening it becomes. Staying in bed deepens the sadness, and hiding confirms the sense that there is something to hide.",
+    "Marsha Linehan made opposite action a core skill in dialectical behavior therapy. First you check whether the emotion, and its strength, fit the facts of the situation. If they do, the emotion is giving you useful information and the sensible move is to act on it or solve the problem. If they do not, or if acting on the urge would make things worse, you do the opposite of the urge, fully and more than once. The emotion tends to come down when your body and behavior stop backing it up."
+  ],
+  "steps": [
+    "Name the emotion and the urge that comes with it.",
+    "Check the facts. Decide whether the emotion and its strength match what is really going on.",
+    "If it fits and acting on it would help, act on it or solve the problem.",
+    "If it does not fit, work out the opposite of the urge: approach what you fear, be gentle where you want to attack, get moving where you want to withdraw.",
+    "Do the opposite action all the way, including your posture, face and tone of voice.",
+    "Repeat until the emotion comes down, and note what happened."
+  ],
+  "tips": [
+    "Half-hearted does not work. Going to the party and hiding in the kitchen keeps the fear going.",
+    "You are changing what you do and leaving the feeling alone. Let it be there while you act.",
+    "With anger, the opposite of attacking is to step back gently or do something kind. Smiling through gritted teeth does not count.",
+    "If you are afraid of someone who is hurting you, the fear fits the facts. Get to safety and get support."
+  ],
+  "evidence": "Dialectical behavior therapy as a whole has good trial evidence for borderline personality disorder and self-harm. Opposite action has been tested very little alone, apart from a small pilot study on shame. It rests on the same principle as exposure for fear and behavioral activation for depression, which are both well supported.",
+  "struggles": ["anger", "shame-and-self-criticism", "low-mood", "social-anxiety", "procrastination"],
+  "therapies": ["dbt"],
+  "sources": [
+    "Linehan, M. M. (1993). Cognitive-Behavioral Treatment of Borderline Personality Disorder. Guilford Press.",
+    "Linehan, M. M. (2015). DBT Skills Training Manual (2nd ed.). Guilford Press.",
+    "Rizvi, S. L., & Linehan, M. M. (2005). The treatment of maladaptive shame in borderline personality disorder: A pilot study of \"opposite action.\" Cognitive and Behavioral Practice."
+  ],
+  "widget": {
+    "type": "worksheet",
+    "save": true,
+    "fields": [
+      {"id": "emotion", "label": "What emotion are you feeling?", "hint": "Name it as exactly as you can.", "type": "text"},
+      {"id": "urge", "label": "What does it make you want to do?", "hint": "The urge that comes with it: hide, snap back, cancel, stay in bed.", "type": "text"},
+      {"id": "fits", "label": "Does the emotion fit the facts?", "hint": "Check whether the threat or the wrong is real, and whether the strength of the feeling is in proportion. If it fits and acting on the urge would help, do that. Otherwise go on.", "type": "choice", "options": ["Yes", "Partly", "No"]},
+      {"id": "opposite", "label": "What is the opposite action?", "hint": "Fear: approach. Anger: step back gently or do something kind. Sadness: get active. Shame with nothing to be ashamed of: stay visible. Plan to do it all the way.", "type": "textarea"},
+      {"id": "result", "label": "What happened?", "hint": "Fill this in afterwards. Note what you did and how the emotion changed.", "type": "textarea"}
+    ],
+    "closing": "Keep the record. After a few tries you will see which opposite actions work for you."
+  }
+}

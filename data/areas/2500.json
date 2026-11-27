@@ -1,0 +1,165 @@
+{
+  "code": "2500",
+  "name": "Physiological Psychology & Neuroscience",
+  "short": "Brain, body, genes and behavior",
+  "line": "This area studies how the brain, the nervous system, hormones and genes give rise to perception, memory, emotion and behavior.",
+  "summary": [
+    "Every thought and feeling has a physical side. Physiological psychology and neuroscience study that side: how nerve cells signal, how brain regions and networks support memory and emotion, how hormones prepare the body for stress and sleep, and how genes contribute to differences between people. The area runs from single cells to the whole body, and it shares its questions with biology and medicine.",
+    "Knowledge here has come from several directions. Patients with brain injuries showed which abilities can be lost separately. Recordings from single cells in animals showed how neurons respond to rewards and locations. Brain imaging made it possible to watch activity in healthy people while they think and feel. Twin studies and, more recently, genome-wide studies estimate how much of the variation in a trait is linked to genetic differences.",
+    "The findings help people understand their own bodies. Stress, sleep loss and fear have clear physiological patterns, and knowing them makes those states less mysterious. The area also needs careful reading. Brain images are persuasive, early imaging and gene studies often used samples that were too small, and popular claims about brain types or single brain chemicals usually go well beyond the evidence."
+  ],
+  "questions": [
+    "How does the activity of billions of neurons produce a single stream of experience?",
+    "How are memories stored physically, and how are they changed when recalled?",
+    "How do genes and environment combine to shape the brain over a lifetime?",
+    "What happens in the brain and body during sleep, and why is it needed?",
+    "How far can brain measurements explain or predict differences between individual people?",
+    "What does long-lasting stress do to the brain and body, and how reversible is it?"
+  ],
+  "ideas": [
+    {
+      "name": "Neurons and synapses",
+      "text": "The brain is made of nerve cells that send electrical signals along their length and pass them to other cells across tiny gaps called synapses. Each neuron connects to thousands of others. Thinking, feeling and moving are patterns of activity across these networks."
+    },
+    {
+      "name": "Neurotransmitters",
+      "text": "Signals cross a synapse by means of chemicals such as dopamine, serotonin, glutamate and GABA. Each one acts in many circuits and does many jobs, so none of them is a single-purpose mood chemical. The idea that depression is simply a shortage of serotonin is not supported by current evidence, though antidepressant medication helps some people, and whether to take it is a decision to make with a doctor."
+    },
+    {
+      "name": "Plasticity",
+      "text": "The brain changes with use. Connections between neurons that are active together grow stronger, a principle proposed by Donald Hebb in 1949 and later observed in cells as long-term potentiation. This is the physical basis of learning, and it continues through adult life, at a slower pace than in childhood."
+    },
+    {
+      "name": "Localization and networks",
+      "text": "Some functions depend heavily on particular regions: damage to specific areas of the left hemisphere disrupts speech, for example. Most mental activity, though, involves several regions working together. Popular maps that assign one function to one spot are too simple."
+    },
+    {
+      "name": "Memory systems",
+      "text": "Memory comes in several kinds, supported by different brain structures. Remembering facts and events depends on the hippocampus and nearby areas. Skills and habits rely on other circuits, which is why a person with severe amnesia can still learn a new motor skill without remembering the practice."
+    },
+    {
+      "name": "The stress response",
+      "text": "When the brain detects a threat, it sets off two systems. A fast one releases adrenaline and raises heart rate within seconds. A slower one runs from the hypothalamus through the pituitary to the adrenal glands and releases cortisol. The response is useful in short bursts and wearing when it stays switched on for months."
+    },
+    {
+      "name": "The autonomic nervous system",
+      "text": "This system runs the body's automatic functions. Its sympathetic branch prepares for action, and its parasympathetic branch supports rest and digestion. Breathing is one of the few places where a person can influence the balance directly, since slow exhalation slows the heart."
+    },
+    {
+      "name": "Sleep and circadian rhythms",
+      "text": "An internal clock of about 24 hours, set mainly by light, times sleepiness and alertness. A separate pressure to sleep builds the longer a person stays awake. During sleep the brain strengthens some of the day's memories, and lost sleep impairs attention, mood and learning."
+    },
+    {
+      "name": "Reward and dopamine",
+      "text": "Dopamine neurons respond to the difference between the reward that was expected and the reward that came. A surprise raises their activity, and a disappointment lowers it. This signal drives learning about what is worth pursuing, and it is more closely tied to wanting than to enjoying."
+    },
+    {
+      "name": "Heritability",
+      "text": "Heritability is the share of the differences between people in a given population that is linked to genetic differences. It is a statement about groups under particular conditions and says nothing about how changeable a trait is in one person. Psychological traits are influenced by very many genes, each with a tiny effect."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Forming new memories of facts and events depends on the hippocampus.",
+      "detail": "After surgery that removed parts of both temporal lobes, including most of the hippocampus, the patient known as H.M. could no longer form lasting memories of new events. His intelligence, his older memories and his ability to learn motor skills remained. The case showed that memory has separate components.",
+      "status": "robust",
+      "source": "Scoville, W. B., & Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions. Journal of Neurology, Neurosurgery, and Psychiatry."
+    },
+    {
+      "claim": "The two halves of the brain can work independently when the connection between them is cut.",
+      "detail": "In patients whose corpus callosum had been cut to treat epilepsy, information shown to one hemisphere stayed there. An object shown only to the right hemisphere could be picked out by the left hand, but the person could not name it. The work established the left hemisphere's lead in speech for most people.",
+      "status": "robust",
+      "note": "The popular idea that individuals are 'left-brained' or 'right-brained' types is not supported by imaging studies.",
+      "source": "Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. American Psychologist."
+    },
+    {
+      "claim": "Dopamine neurons signal the gap between expected and received reward.",
+      "detail": "Recordings from monkeys showed that dopamine neurons fired strongly to an unexpected reward. Once a cue reliably predicted the reward, the firing moved to the cue. When a predicted reward failed to arrive, firing dropped below its usual level.",
+      "status": "robust",
+      "source": "Schultz, W., Dayan, P., & Montague, P. R. (1997). A neural substrate of prediction and reward. Science."
+    },
+    {
+      "claim": "Intensive practice is linked to measurable change in adult brain structure.",
+      "detail": "London taxi drivers, who memorize the city's streets, had a larger rear part of the hippocampus than comparison participants, and the difference grew with years on the job. A later study followed trainees over time and found the change in those who qualified.",
+      "status": "robust",
+      "source": "Maguire, E. A., et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. Proceedings of the National Academy of Sciences."
+    },
+    {
+      "claim": "About half of the variation in human traits is associated with genetic differences.",
+      "detail": "A meta-analysis pooled fifty years of twin studies covering thousands of traits and millions of twin pairs. Averaged across all traits, heritability came out at about half, with the rest linked to environment and chance.",
+      "status": "robust",
+      "note": "The average hides large differences between traits, and twin estimates are higher than those obtained so far from measured DNA.",
+      "source": "Polderman, T. J. C., et al. (2015). Meta-analysis of the heritability of human traits based on fifty years of twin studies. Nature Genetics."
+    },
+    {
+      "claim": "Linking brain scans to psychological traits requires thousands of participants.",
+      "detail": "Using data from tens of thousands of people, the authors showed that associations between brain structure or activity and traits such as cognitive ability are small. Studies of typical size, with a few dozen participants, gave inflated results that often failed to repeat.",
+      "status": "robust",
+      "source": "Marek, S., et al. (2022). Reproducible brain-wide association studies require thousands of individuals. Nature."
+    },
+    {
+      "claim": "Brain activity leading to a movement begins before the person reports deciding to move.",
+      "detail": "Participants flexed a wrist whenever they wished and noted the clock position at the moment they felt the urge. A slow build-up of electrical activity started a few hundred milliseconds before the reported urge. The result was widely taken as evidence against free will.",
+      "status": "contested",
+      "note": "The timing result replicates, but later work suggests the build-up may reflect background fluctuation in brain activity and not an unconscious decision.",
+      "source": "Libet, B., Gleason, C. A., Wright, E. W., & Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). Brain."
+    },
+    {
+      "claim": "A variant of the serotonin transporter gene makes people more prone to depression after life stress.",
+      "detail": "In a New Zealand birth cohort, people with the short version of the gene appeared more likely to become depressed after stressful events. The paper became one of the most cited in psychiatry and inspired a large literature on single candidate genes.",
+      "status": "contested",
+      "note": "Large pooled analyses, including one in 2009 and one in 2019, found no reliable support for this or other candidate-gene effects in depression.",
+      "source": "Caspi, A., et al. (2003). Influence of life stress on depression: Moderation by a polymorphism in the 5-HTT gene. Science."
+    }
+  ],
+  "people": [
+    {"name": "Paul Broca", "years": "1824-1880", "for": "Linked loss of speech to damage in a region of the left frontal lobe."},
+    {"name": "Santiago Ramón y Cajal", "years": "1852-1934", "for": "Showed that the nervous system is made of separate cells, the neurons."},
+    {"name": "Wilder Penfield", "years": "1891-1976", "for": "Mapped the body's representation on the brain's surface during surgery on awake patients."},
+    {"name": "Donald Hebb", "years": "1904-1985", "for": "Proposed that connections between neurons strengthen when they are active together."},
+    {"name": "Hans Selye", "years": "1907-1982", "for": "Described the body's general response to prolonged stress and brought the word stress into everyday use."},
+    {"name": "Brenda Milner", "years": "born 1918", "for": "Studied the patient H.M. and showed that the brain has more than one memory system."},
+    {"name": "Roger Sperry", "years": "1913-1994", "for": "Revealed the different roles of the two hemispheres through split-brain research."},
+    {"name": "Eric Kandel", "years": "born 1929", "for": "Traced learning and memory to changes at synapses, using the sea slug Aplysia."}
+  ],
+  "methods": [
+    "Studies of patients with brain injury",
+    "Electroencephalography (EEG)",
+    "Functional and structural MRI",
+    "Brain stimulation, such as TMS",
+    "Twin studies and genome-wide association studies",
+    "Recording of heart rate, skin conductance and hormones",
+    "Cell recordings and animal models"
+  ],
+  "use": [
+    {
+      "title": "Protect sleep and morning light",
+      "text": "The body clock is set mainly by light, and it runs best on regular hours. Getting up at about the same time each day and seeing daylight early helps sleepiness arrive on schedule in the evening. Attention, mood and memory all depend on it."
+    },
+    {
+      "title": "Use the breath to slow the body",
+      "text": "A racing heart and tight chest under stress are the sympathetic system doing its job. Breathing slowly, with a longer exhale than inhale, is a direct way to engage the calming branch. It works on the body within a few minutes, though it does not remove the cause of the stress."
+    },
+    {
+      "title": "Practice builds the skill into the brain",
+      "text": "Adult brains keep changing with repeated use. Skills that feel fixed, from remembering names to staying calm in an argument, shift with regular practice over weeks and months. Progress is slow enough that it is easier to see in records than in daily impressions."
+    },
+    {
+      "title": "Read brain claims with care",
+      "text": "A product or headline that points to a brain scan or a single chemical is often leaning on small studies. Useful questions are how many people were studied and whether the result was found again by others."
+    }
+  ],
+  "related": {
+    "struggles": ["sleep", "burnout", "panic", "trauma"],
+    "practices": ["slow-breathing", "muscle-relaxation", "body-scan", "sleep-window"],
+    "therapies": ["cbt-for-insomnia"],
+    "grow": ["body-basics", "habits", "learning-how-to-learn"]
+  },
+  "reading": [
+    "Sacks, O. (1985). The man who mistook his wife for a hat. Summit Books.",
+    "Sapolsky, R. M. (2004). Why zebras don't get ulcers (3rd ed.). Holt Paperbacks.",
+    "Kandel, E. R. (2006). In search of memory: The emergence of a new science of mind. W. W. Norton.",
+    "Sapolsky, R. M. (2017). Behave: The biology of humans at our best and worst. Penguin Press.",
+    "Gazzaniga, M. S., Ivry, R. B., & Mangun, G. R. (2018). Cognitive neuroscience: The biology of the mind (5th ed.). W. W. Norton."
+  ]
+}

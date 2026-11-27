@@ -1,0 +1,122 @@
+{
+  "slug": "belonging",
+  "how": [
+    "For most of human history, being put out of the group was close to a death sentence. So the mind carries a monitor that tracks how you stand with the people around you: whether you are included, valued and respected. It reads faces, tone, who was invited and who replied. Most of the time it runs silently. When it detects a drop it produces a feeling that is hard to ignore, such as hurt, embarrassment, shame or envy. When it detects a rise you feel pride and warmth.",
+    "Mark Leary's sociometer theory holds that self-esteem is the readout of this monitor. On this view, feeling good or bad about yourself is a gauge of how acceptable you believe you are to others, much as a fuel gauge reports on the tank. That explains why praise and rejection move self-esteem so fast, and why telling yourself you are worthy does little while the gauge reads low. The gauge moves when there is evidence that actual people value you.",
+    "The monitor works by comparison. It has no absolute scale for how well you are doing, so it looks sideways at people who seem similar to you. It also overestimates how closely you are being watched. Say you trip on the stairs at work with a full cup of coffee. For the rest of the day you replay it, sure that everyone saw and that it changed how they see you. The few people who did notice forgot within minutes, each of them busy with a gauge of their own.",
+    "The settings made sense in a small band where everyone knew you and a reputation lasted a lifetime. There, one humiliation mattered, and you compared yourself with a few dozen people of mixed ability. Today the same system is shown the best moments of thousands of strangers and counts each one as a rival. It treats an awkward comment to people you will never meet again as a threat to your place. The feeling is as strong as it ever was, while the estimate of damage behind it is usually too high."
+  ],
+  "ideas": [
+    {
+      "name": "The need to belong",
+      "text": "Roy Baumeister and Mark Leary argued that people have a basic need for a few lasting relationships with regular, mostly pleasant contact and mutual care. Like hunger, it presses when unmet and quiets when met. Beyond a handful of close bonds, extra relationships add much less."
+    },
+    {
+      "name": "The sociometer",
+      "text": "Self-esteem rises and falls with signs of acceptance and rejection. Seen this way, low self-esteem is a reading that says your standing with others seems at risk. The reading can be wrong, particularly when it was calibrated by early experiences of being left out or put down."
+    },
+    {
+      "name": "Social pain",
+      "text": "Rejection hurts, and people in every language describe it in the words of physical injury. The hurt works as an alarm that draws attention to a threatened bond, in the way bodily pain draws attention to a wound. How far the two kinds of pain share brain machinery is disputed."
+    },
+    {
+      "name": "Shame and guilt",
+      "text": "June Tangney's research separates the two by their target. Guilt is about an act: I did a bad thing, and the urge is to apologize and repair. Shame is about the self: I am bad, and the urge is to hide or to hit back. Guilt tends to mend relationships, and shame tends to pull people out of them."
+    },
+    {
+      "name": "Two routes to status",
+      "text": "Standing in a group can come from dominance, where others defer because they fear you, or from prestige, where others defer freely because you are skilled or generous and they want to learn from you. Both raise rank. Prestige also earns liking, and it is open to people who have no wish to intimidate anyone."
+    },
+    {
+      "name": "Social comparison",
+      "text": "With no objective measure for most things that matter, you judge yourself against others. Looking at people who are doing better can inform and motivate, or it can sting, depending on whether their position feels reachable. The comparison is skewed when you set your whole life, known from the inside, against the selected surface of someone else's."
+    },
+    {
+      "name": "The spotlight effect",
+      "text": "You are the center of your own attention, so you assume you are closer to the center of other people's than you are. Mistakes, bad hair days and awkward remarks are noticed by fewer people, and remembered for a shorter time, than it feels."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Self-esteem drops when others choose to exclude you",
+      "detail": "Participants were told either that other group members had chosen not to work with them or that they had been left out by a random draw. Self-esteem fell after the personal exclusion and not after the random one. In related studies, how people felt about themselves closely followed how accepted they felt.",
+      "status": "robust",
+      "source": "Leary, M. R., Tambor, E. S., Terdal, S. K., & Downs, D. L. (1995). Self-esteem as an interpersonal monitor: The sociometer hypothesis. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "A few minutes of being ignored is enough to hurt",
+      "detail": "In an online ball-tossing game, players who stopped receiving the ball from two other players reported lower mood and a weaker sense of belonging, control and self-worth within minutes. Later studies found the same reaction even when people were told the other players were controlled by a computer.",
+      "status": "robust",
+      "source": "Williams, K. D., Cheung, C. K. T., & Choi, W. (2000). Cyberostracism: Effects of being ignored over the Internet. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Social rejection and physical pain overlap in the brain",
+      "detail": "People excluded from the ball-tossing game while in a scanner showed more activity in the dorsal anterior cingulate cortex, a region also active during physical pain, and the activity tracked how distressed they said they felt.",
+      "status": "contested",
+      "note": "That region responds to many kinds of important or unexpected events. A later study using finer analysis found that rejection and physical pain produce distinct patterns of activity within it.",
+      "source": "Eisenberger, N. I., Lieberman, M. D., & Williams, K. D. (2003). Does rejection hurt? An fMRI study of social exclusion. Science."
+    },
+    {
+      "claim": "People notice you less than you think",
+      "detail": "Students were asked to put on an embarrassing T-shirt and walk into a room of their peers. They estimated that roughly twice as many people had noticed the shirt as had in fact noticed it. The same overestimate appeared for their contributions to a group discussion.",
+      "status": "robust",
+      "source": "Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). The spotlight effect in social judgment: An egocentric bias in estimates of the salience of one's own actions and appearance. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Guilt goes with repair, shame with hiding and anger",
+      "detail": "Across many studies, people prone to guilt over specific acts tend to take responsibility and make amends. People prone to shame are more likely to withdraw, blame others or get angry, and shame-proneness is linked with depression and anxiety in a way that guilt without shame largely is not.",
+      "status": "robust",
+      "note": "Most of this work is correlational and from Western samples. Some researchers argue that shame also serves to protect reputation, and its role varies between cultures.",
+      "source": "Tangney, J. P., Stuewig, J., & Mashek, D. J. (2007). Moral emotions and moral behavior. Annual Review of Psychology."
+    },
+    {
+      "claim": "People with stronger social ties live longer",
+      "detail": "A meta-analysis pooled studies that had measured people's social relationships and then followed who was still alive years later. Those with stronger relationships had a clearly higher chance of survival, a difference comparable in size to well-known health risks.",
+      "status": "robust",
+      "note": "The studies are observational. Poor health can also shrink a person's social life, so the link does not show how much is cause and how much is effect.",
+      "source": "Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social relationships and mortality risk: A meta-analytic review. PLoS Medicine."
+    }
+  ],
+  "brain": [
+    "No single region handles belonging. Being excluded or judged engages areas that respond to events that matter to you, including the anterior cingulate and the anterior insula, along with the networks used for thinking about other people's minds. Because the same areas are active in physical pain, some researchers speak of a shared alarm system, and others have shown that the patterns of activity differ. The dispute concerns the mechanism. The distress is real on either account.",
+    "The body takes part as well. Laboratory tasks in which people perform while being evaluated by others are among the most reliable ways to raise the stress hormone cortisol, more so than tasks that are equally hard and unobserved. Blushing, a dropped gaze and a hunched posture are visible parts of the same response."
+  ],
+  "life": [
+    "Embarrassment, shame and pride appear in the second and third years of life, once a child has a sense of being seen by others. By school age children care a great deal about who is in and who is out. Sensitivity to peers is highest in adolescence, when exclusion hurts more and being watched weighs more than at any other age. Most adults settle somewhat, and older adults tend to keep fewer, closer ties and report fewer painful social emotions.",
+    "Experience sets the sensitivity of the monitor. Bullying, repeated rejection, harsh criticism at home or belonging to a group that is looked down on can leave it quick to detect exclusion, including in situations that are neutral. Steady acceptance, in childhood or later, makes the readings calmer."
+  ],
+  "myths": [
+    {
+      "myth": "Confident people do not care what others think.",
+      "truth": "Nearly everyone's feelings about themselves move with acceptance and rejection. In sociometer studies this held even for people who said that others' opinions had no effect on them. Secure people care too, and they recover faster."
+    },
+    {
+      "myth": "Shame is what keeps people decent.",
+      "truth": "That work is mostly done by guilt, which is tied to a specific act and pushes toward repair. Shame about who you are is more often followed by hiding, defensiveness or anger."
+    },
+    {
+      "myth": "Everyone saw, and they will remember.",
+      "truth": "Observers notice fewer of your slips than you expect, judge them less harshly and forget them sooner. Their attention is mostly on themselves."
+    },
+    {
+      "myth": "Raise your self-esteem and the rest of life will follow.",
+      "truth": "Reviews of the research found little sign that boosting self-esteem by itself improves performance or relationships. Self-esteem mostly follows from being accepted and from doing things well, so those are the places to put effort."
+    }
+  ],
+  "notice": [
+    "You replay something you said and watch for how it landed.",
+    "You see who was invited, liked or thanked, and feel a small drop.",
+    "Your face goes hot and you want to leave the room.",
+    "Someone else's good news makes your own life look smaller for a moment.",
+    "You change what you were about to say after picturing how it will make you look.",
+    "A compliment from the right person lifts your whole afternoon."
+  ],
+  "with_others": [
+    "Everyone in the room has the same monitor running, and most are too busy with their own reading to study yours. Groups go better when the cost of a slip is low. In a team where mistakes are mocked, people hide errors and stop offering ideas, and in a family where one child is always compared with another, both keep score. Small signals count for a lot here: using someone's name, giving credit in front of others, asking the quiet person what they think. Shame also passes between people. A person who feels put down often restores standing by putting someone else down, and you can decline to pass it on."
+  ],
+  "reading": [
+    "Lieberman, M. D. (2013). Social: Why Our Brains Are Wired to Connect. Crown.",
+    "Leary, M. R. (2004). The Curse of the Self: Self-Awareness, Egotism, and the Quality of Human Life. Oxford University Press.",
+    "Cacioppo, J. T., & Patrick, W. (2008). Loneliness: Human Nature and the Need for Social Connection. W. W. Norton."
+  ]
+}

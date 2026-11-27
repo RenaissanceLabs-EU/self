@@ -1,0 +1,168 @@
+{
+  "code": "3100",
+  "name": "Personality Psychology",
+  "short": "How and why people differ",
+  "line": "Personality psychology studies the lasting ways in which people differ from one another in feeling, thinking and behaving, and where those differences come from.",
+  "summary": [
+    "Some people are talkative at a party and others look for a quiet corner. Some worry easily, and some stay calm through most things. Personality psychology studies differences like these that hold across time and situations. It asks how they are best described, how they arise from genes and experience, how stable they are, and what they mean for health, work and relationships. It also studies the person as a whole, including motives, values and sense of self.",
+    "The field has several traditions. Trait researchers measure broad dimensions with questionnaires and reports from people who know the person well, then use statistics to find the underlying structure. Twin and adoption studies estimate genetic and environmental contributions. Long-term studies follow people for decades to chart stability and change. Older schools, the psychodynamic and the humanistic, contributed ideas about unconscious motives and personal growth that still inform therapy. Narrative researchers study the life stories people tell.",
+    "The main results are well supported. A handful of broad traits describe much of how people differ, these traits predict real outcomes, and they shift gradually across adult life. This gives people a more accurate vocabulary for themselves than the type tests found online. It also offers a balanced view of change: temperament sets a starting point, and habits, roles and deliberate effort move people from there."
+  ],
+  "questions": [
+    "What are the basic dimensions along which personalities differ?",
+    "How do genes and experience together produce a personality?",
+    "How much can personality change in adulthood, and what changes it?",
+    "How do traits and situations combine to produce what a person does in a given moment?",
+    "Is the structure of personality the same in all cultures?",
+    "How do traits, goals and life story fit together in one person?"
+  ],
+  "ideas": [
+    {
+      "name": "Traits",
+      "text": "A trait is a tendency to feel, think and act in a certain way across many situations. Traits are dimensions on which everyone has a position, and most people fall near the middle. They describe averages over time, so a generally calm person still has anxious days."
+    },
+    {
+      "name": "The Big Five",
+      "text": "Analyses of how people describe themselves and others repeatedly find five broad traits: openness to experience, conscientiousness, extraversion, agreeableness and neuroticism, the last being the tendency to feel negative emotions. Each covers narrower facets. The model is the most widely used map of personality, and a six-trait version that adds honesty-humility also has support."
+    },
+    {
+      "name": "Dimensions and types",
+      "text": "Popular tests sort people into types, such as introvert or extravert. The data show continuous dimensions with no natural dividing line, so a type label hides how close to the middle most people are. Type tests such as the Myers-Briggs often assign a different type on retesting and predict outcomes poorly compared with trait measures."
+    },
+    {
+      "name": "The person-situation debate",
+      "text": "In 1968 Walter Mischel pointed out that behavior varies a great deal from one situation to the next, which seemed to undermine the idea of traits. The debate ended in a synthesis. A single action is hard to predict from a trait, while a person's average behavior over many occasions is predicted well."
+    },
+    {
+      "name": "Heritability of personality",
+      "text": "Twin and adoption studies find that somewhat under half of the variation in personality traits is associated with genetic differences. Growing up in the same home makes siblings surprisingly little alike in personality. Much of the remaining influence comes from experiences that differ for each child, and from chance."
+    },
+    {
+      "name": "Stability and change",
+      "text": "Personality is fairly stable from year to year and becomes more so with age. It also changes in a typical direction: on average, people grow more conscientious, more agreeable and more emotionally stable through adulthood. Individuals differ in how much and when they change."
+    },
+    {
+      "name": "The psychodynamic view",
+      "text": "Freud and his successors held that personality is shaped by early relationships and by motives and conflicts outside awareness, managed through defenses such as denial or projection. Many of Freud's specific claims have not held up. The broader ideas, that much mental life is unconscious and that early relationships leave templates, have support and inform current therapies."
+    },
+    {
+      "name": "The humanistic view",
+      "text": "Carl Rogers and Abraham Maslow emphasized people's own experience and their tendency to grow when conditions allow. Rogers held that people thrive when they are accepted without conditions. Maslow's hierarchy of needs is widely taught, though research has not confirmed that needs are satisfied in a fixed order."
+    },
+    {
+      "name": "Self-efficacy",
+      "text": "Self-efficacy, a concept from Albert Bandura, is a person's belief that they can carry out the actions a situation requires. It is specific to a domain: someone can feel capable at work and helpless at cooking. It grows mainly from the experience of succeeding at manageable steps."
+    },
+    {
+      "name": "Three levels of personality",
+      "text": "Dan McAdams describes personality at three levels. Traits give the broad outline. Goals, values and ways of coping show what a person is trying to do. The life story, the account a person builds of who they are and how they came to be, gives it unity and meaning."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Five broad traits capture much of how people describe personality.",
+      "detail": "McCrae and Costa compared self-reports with ratings by people who knew the participants, using different questionnaires. The same five factors appeared across instruments and across observers. Work with trait words in many languages has largely found the same structure.",
+      "status": "robust",
+      "note": "The structure is less clear in some small-scale, non-industrial societies, and some researchers argue for six factors.",
+      "source": "McCrae, R. R., & Costa, P. T. (1987). Validation of the five-factor model of personality across instruments and observers. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Personality traits predict important life outcomes.",
+      "detail": "The authors reviewed long-term studies of mortality, divorce and occupational success. Traits predicted these outcomes about as well as socioeconomic status and cognitive ability did. Conscientiousness in particular was linked to longer life.",
+      "status": "robust",
+      "note": "A 2019 preregistered project retested dozens of trait-outcome links and confirmed most of them, at somewhat smaller sizes.",
+      "source": "Roberts, B. W., Kuncel, N. R., Shiner, R., Caspi, A., & Goldberg, L. R. (2007). The power of personality: The comparative validity of personality traits, socioeconomic status, and cognitive ability for predicting important life outcomes. Perspectives on Psychological Science."
+    },
+    {
+      "claim": "Personality keeps changing through adulthood, mostly toward greater maturity.",
+      "detail": "A meta-analysis of 92 long-term samples tracked average trait levels across the life course. People became more conscientious and emotionally stable, especially between twenty and forty, and more agreeable later on. Change continued into old age.",
+      "status": "robust",
+      "source": "Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level change in personality traits across the life course: A meta-analysis of longitudinal studies. Psychological Bulletin."
+    },
+    {
+      "claim": "Identical twins raised apart are about as alike in personality as those raised together.",
+      "detail": "The Minnesota study tested identical twins who had been separated early in life and raised in different families. On personality and many other traits they were strikingly similar, close to the similarity of identical twins who grew up in the same home.",
+      "status": "robust",
+      "note": "Later twin and adoption research supports substantial genetic influence, while studies of measured DNA show it is spread over very many genes of tiny effect.",
+      "source": "Bouchard, T. J., Lykken, D. T., McGue, M., Segal, N. L., & Tellegen, A. (1990). Sources of human psychological differences: The Minnesota Study of Twins Reared Apart. Science."
+    },
+    {
+      "claim": "Traits predict a single behavior in a single situation only weakly.",
+      "detail": "Mischel reviewed the evidence and found that the link between trait scores and behavior in any one situation was modest, as was consistency of behavior from one situation to another. He argued that people respond to the specifics of each setting.",
+      "status": "mixed",
+      "note": "The observation is correct, but later work showed that traits predict behavior well once it is averaged over many occasions.",
+      "source": "Mischel, W. (1968). Personality and assessment. Wiley."
+    },
+    {
+      "claim": "Psychological treatment is followed by change in personality traits.",
+      "detail": "A review of more than 200 studies measured traits before and after therapy and other interventions. Traits shifted over a matter of weeks, most of all toward greater emotional stability, and the changes appeared to last through follow-up.",
+      "status": "mixed",
+      "note": "It remains uncertain how much of this is lasting trait change and how much is recovery from a difficult period that had temporarily shifted the scores.",
+      "source": "Roberts, B. W., et al. (2017). A systematic review of personality trait change through intervention. Psychological Bulletin."
+    },
+    {
+      "claim": "Raising self-esteem does not by itself produce better performance or behavior.",
+      "detail": "A task force reviewed the research on self-esteem and life outcomes. High self-esteem went with greater happiness and persistence, but the evidence did not show that it caused better school results, job performance or relationships, or that programs to boost it delivered those gains.",
+      "status": "mixed",
+      "note": "A 2022 review of long-term studies argues that self-esteem does have real, modest benefits across several areas of life.",
+      "source": "Baumeister, R. F., Campbell, J. D., Krueger, J. I., & Vohs, K. D. (2003). Does high self-esteem cause better performance, interpersonal success, happiness, or healthier lifestyles? Psychological Science in the Public Interest."
+    },
+    {
+      "claim": "Grit predicts success beyond talent and other traits.",
+      "detail": "Duckworth and colleagues defined grit as perseverance and passion for long-term goals and reported that it predicted outcomes such as completing military training and ranking in a spelling contest. The idea spread widely in schools and business.",
+      "status": "contested",
+      "note": "A 2017 meta-analysis found that grit overlaps heavily with conscientiousness and predicts performance only modestly.",
+      "source": "Duckworth, A. L., Peterson, C., Matthews, M. D., & Kelly, D. R. (2007). Grit: Perseverance and passion for long-term goals. Journal of Personality and Social Psychology."
+    }
+  ],
+  "people": [
+    {"name": "Sigmund Freud", "years": "1856-1939", "for": "Proposed that personality is shaped by unconscious conflict and early experience."},
+    {"name": "Gordon Allport", "years": "1897-1967", "for": "Founded the study of traits and insisted on the uniqueness of the individual."},
+    {"name": "Raymond Cattell", "years": "1905-1998", "for": "Used factor analysis to reduce thousands of trait words to a small set of dimensions."},
+    {"name": "Hans Eysenck", "years": "1916-1997", "for": "Proposed biologically based dimensions including extraversion and neuroticism; some of his later papers on personality and disease have been judged unsafe."},
+    {"name": "Carl Rogers", "years": "1902-1987", "for": "Developed a theory of the self and of growth under conditions of acceptance."},
+    {"name": "Walter Mischel", "years": "1930-2018", "for": "Challenged trait theory and showed how behavior depends on the person's reading of each situation."},
+    {"name": "Albert Bandura", "years": "1925-2021", "for": "Developed social cognitive theory and the concept of self-efficacy."},
+    {"name": "Dan McAdams", "years": "born 1954", "for": "Introduced narrative identity and the three-level model of personality."}
+  ],
+  "methods": [
+    "Self-report questionnaires",
+    "Ratings by people who know the person",
+    "Factor analysis",
+    "Twin and adoption studies",
+    "Long-term studies across decades",
+    "Experience sampling in daily life",
+    "Life-story interviews"
+  ],
+  "use": [
+    {
+      "title": "Think in dimensions",
+      "text": "A label such as introvert suggests a fixed category. A position on a scale is more accurate and leaves room for variation from day to day. Type tests are fine as conversation starters and too unreliable to base a career or relationship decision on."
+    },
+    {
+      "title": "Build confidence from small successes",
+      "text": "Belief in one's ability to do something grows mostly from having done a smaller version of it. Breaking a daunting task into steps that are likely to succeed, and completing them, does more for confidence than encouragement does."
+    },
+    {
+      "title": "Practice the wanted trait",
+      "text": "Studies of people trying to change a trait find modest shifts over a few months in those who repeatedly carry out the matching behaviors, such as starting conversations or keeping a tidy plan. Wanting the change without acting on it does not have the same result."
+    },
+    {
+      "title": "Choose settings that fit",
+      "text": "Traits change slowly, and surroundings can be chosen now. Someone who is easily overstimulated can plan recovery time after social events, and someone low in orderliness can lean on reminders and routines."
+    }
+  ],
+  "related": {
+    "struggles": ["perfectionism", "shame-and-self-criticism", "social-anxiety"],
+    "practices": ["values-compass", "best-possible-self"],
+    "therapies": ["schema-therapy", "psychodynamic-therapy", "person-centered-therapy"],
+    "grow": ["strengths", "self-compassion", "values-and-meaning", "habits"]
+  },
+  "reading": [
+    "Rogers, C. R. (1961). On becoming a person. Houghton Mifflin.",
+    "Nettle, D. (2007). Personality: What makes you the way you are. Oxford University Press.",
+    "Little, B. R. (2014). Me, myself, and us: The science of personality and the art of well-being. PublicAffairs.",
+    "McAdams, D. P. (2015). The art and science of personality development. Guilford Press.",
+    "Funder, D. C. (2019). The personality puzzle (8th ed.). W. W. Norton."
+  ]
+}

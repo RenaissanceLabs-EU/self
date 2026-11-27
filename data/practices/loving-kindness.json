@@ -1,0 +1,47 @@
+{
+  "slug": "loving-kindness",
+  "title": "Loving-kindness",
+  "minutes": 8,
+  "kind": "connection",
+  "line": "Silently repeat good wishes for someone you care about, for yourself and for people further out, to practice warmth.",
+  "why": [
+    "When you are stressed or hurt, you pull in. Other people start to look like threats or demands, and you treat yourself the same way. The warm feelings you have for people get little use. You may still care about them and yet rarely feel it during an ordinary day.",
+    "Loving-kindness meditation comes from Buddhist practice and has been studied by psychologists since the 2000s. You silently repeat good wishes, first for someone easy to care about, then for yourself, then for people further out. The repetition is a rehearsal: you practice the attitude of wishing well until it comes more readily. A feeling of warmth sometimes arrives and sometimes does not, and the practice counts either way."
+  ],
+  "steps": [
+    "Sit comfortably and picture someone who is easy to care about.",
+    "Silently repeat: May you be safe. May you be happy. May you be healthy. May you live with ease.",
+    "Offer the same phrases to yourself, using I.",
+    "Offer them to someone you hardly know, then, if you feel ready, to someone you find mildly difficult.",
+    "Finish by offering them to everyone, yourself included."
+  ],
+  "tips": [
+    "Tradition starts with yourself. Many people find that the hardest part, which is why this version starts with someone easy.",
+    "For the difficult person, choose someone mildly irritating. Leave out anyone who has harmed you badly.",
+    "Feeling nothing, or feeling fake, is common in the first weeks. Keep the phrases simple and keep going.",
+    "Sadness sometimes comes up, especially when you turn the wishes toward yourself. Slow down, or return to the first person."
+  ],
+  "evidence": "Meta-analyses of randomized trials find that kindness-based meditation increases positive emotions and self-compassion and gives small to moderate reductions in depressive symptoms. Many of the studies are small, compare against waiting lists and have methodological weaknesses, so the size of the effect is uncertain.",
+  "struggles": ["shame-and-self-criticism", "loneliness", "anger", "envy-and-comparison"],
+  "therapies": ["compassion-focused-therapy"],
+  "sources": [
+    "Fredrickson, B. L., Cohn, M. A., Coffey, K. A., Pek, J., & Finkel, S. M. (2008). Open hearts build lives: Positive emotions, induced through loving-kindness meditation, build consequential personal resources. Journal of Personality and Social Psychology.",
+    "Galante, J., Galante, I., Bekkers, M.-J., & Gallacher, J. (2014). Effect of kindness-based meditation on health and well-being: A systematic review and meta-analysis. Journal of Consulting and Clinical Psychology.",
+    "Hofmann, S. G., Grossman, P., & Hinton, D. E. (2011). Loving-kindness and compassion meditation: Potential for psychological interventions. Clinical Psychology Review."
+  ],
+  "widget": {
+    "type": "guided",
+    "steps": [
+      {"text": "Sit comfortably and let your breathing settle.", "seconds": 30},
+      {"text": "Bring to mind someone who is easy to care about: a friend, a grandparent, a child, a pet. Picture them as clearly as you can.", "seconds": 40},
+      {"text": "Silently offer them these wishes: May you be safe. May you be happy. May you be healthy. May you live with ease.", "seconds": 50},
+      {"text": "Repeat the phrases at your own pace, keeping the person in mind.", "seconds": 40},
+      {"text": "Now picture yourself as you are today. Offer yourself the same wishes: May I be safe. May I be happy. May I be healthy. May I live with ease.", "seconds": 60},
+      {"text": "If this feels awkward or flat, that is common. Keep saying the words and let the feeling be whatever it is.", "seconds": 40},
+      {"text": "Bring to mind someone you see often but hardly know, such as a neighbor or a person at a shop. They also want to be happy. Offer them the phrases.", "seconds": 60},
+      {"text": "If you feel ready, think of someone you find mildly difficult. Offer them the same wishes. If it is too much today, go back to the first person.", "seconds": 60},
+      {"text": "Widen the circle to everyone on your street, then to people everywhere: May we all be safe. May we all be happy. May we all be healthy. May we all live with ease.", "seconds": 60},
+      {"text": "Let the phrases go. Sit for a few breaths and notice how you feel.", "seconds": 30}
+    ]
+  }
+}

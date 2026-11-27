@@ -1,0 +1,54 @@
+{
+  "slug": "relationships-and-attachment",
+  "title": "Relationships and attachment",
+  "line": "You want to be close, and closeness keeps setting off the same fear, the same fight or the same retreat.",
+  "feels": [
+    "Checking your phone and feeling your stomach drop when there is no reply",
+    "Needing reassurance and feeling ashamed of needing it",
+    "Feeling crowded when someone gets close, and wanting space",
+    "Having the same argument again and again with different words",
+    "Going cold or silent in a conflict while your heart races",
+    "Choosing partners who are hard to reach",
+    "Expecting to be left, even when things are going well"
+  ],
+  "sense": [
+    "John Bowlby proposed that humans are born with an attachment system: a drive to stay close to a few people who protect and comfort us. For a child, losing that closeness is dangerous, so the system reacts strongly to any sign of it. It stays active through adult life. Cindy Hazan and Phillip Shaver showed that romantic partners serve many of the same functions, as a safe haven in distress and a secure base to go out from.",
+    "From early experience we form expectations about whether others will be there and whether we are worth caring for. When care was reliable, people tend to find closeness easy. When care was unpredictable, many learn to turn the alarm up, with protest and clinging and constant checking, because that was what got a response. When reaching out was met with coldness, many learn to turn it down and rely on themselves. Researchers call these patterns attachment anxiety and attachment avoidance.",
+    "Each pattern was a good solution to the situation in which it was learned. They sit on a scale and most people have some of both. They are also open to change: studies following people over time find that attachment security can grow through a steady relationship, a good friendship or therapy. Early experience sets a starting point and does not fix the outcome."
+  ],
+  "loop": [
+    {"label": "Signal of distance", "text": "Your partner is quiet, late, distracted or critical.", "practice": null},
+    {"label": "Alarm", "text": "Fear of being left or of being swallowed up rises fast, often as a feeling in your chest or stomach.", "practice": "name-the-feeling"},
+    {"label": "Protective move", "text": "You pursue with questions and accusations, or you shut down and pull away.", "practice": "breathing-space"},
+    {"label": "The other reacts", "text": "Pursuit makes the other withdraw, and withdrawal makes the other pursue.", "practice": "opposite-action"},
+    {"label": "Fear confirmed", "text": "You both end up further apart, which seems to prove what you feared.", "practice": null}
+  ],
+  "helps": [
+    {"title": "Map your pattern", "text": "Think of your last three conflicts and write down what set off the alarm and what you did next. Look for the repeating move, such as pursuing or shutting down. Seeing it as a pattern makes it easier to catch while it is happening.", "practice": null},
+    {"title": "Name the fear under the reaction", "text": "Below the anger or the coldness there is usually a softer feeling, such as fear of not mattering or of failing the other person. Find the word for it before you speak.", "practice": "name-the-feeling"},
+    {"title": "Pause before the protective move", "text": "When the alarm goes off, take three minutes to notice what you feel, follow your breath and widen your attention to your whole body. Sending the message or leaving the room can wait until after.", "practice": "breathing-space"},
+    {"title": "Say the need plainly", "text": "Turn the protest into a request. \"You never text back\" becomes \"I get anxious when I do not hear from you, and a short message would help.\" If you tend to withdraw, try \"I need half an hour, and then I want to talk about this.\"", "practice": "opposite-action"},
+    {"title": "Answer small bids", "text": "Closeness is built in small moments more than in big talks. When your partner or friend comments on something, shows you something or sighs, turn toward them and respond. Do this a few times today.", "practice": null},
+    {"title": "Build more than one safe person", "text": "Putting every need on one relationship strains it. Reach out to a friend or relative this week and share something real. Several good bonds make each one steadier.", "practice": "reaching-out"}
+  ],
+  "someone": [
+    "If your partner tends toward anxiety, clear and reliable signals help: say when you will be back, answer when you can, and tell them what you feel. If they tend to pull away, give room without punishing it and make it safe to return. In both cases, try to respond to the fear under the behavior and not only to the behavior.",
+    "You cannot be someone's whole cure, and you are allowed to have limits. Say what you can offer and what you need in turn. If the same cycle keeps repeating, suggest seeing a couple therapist together."
+  ],
+  "more_help": [
+    "It is worth seeing a professional if the same painful pattern follows you from one relationship to the next, if fear of being left or of closeness is running your choices, or if you and your partner cannot get out of a cycle on your own. If you are afraid of your partner, or if there are threats, control or violence, this is a question of safety. Contact a domestic violence service or someone you trust.",
+    "For couples, emotionally focused therapy is built on attachment theory and has good evidence for reducing relationship distress. For individuals, schema therapy, psychodynamic therapy and interpersonal therapy all work with long-standing relationship patterns, and the relationship with the therapist is part of how change happens. Family and systemic therapy helps when the pattern involves the whole family."
+  ],
+  "therapies": ["emotionally-focused-therapy", "schema-therapy", "psychodynamic-therapy", "interpersonal-therapy", "family-and-systemic-therapy"],
+  "grow": ["secure-relationships", "emotional-skill", "self-compassion", "courage"],
+  "areas": ["2800", "3000", "3300"],
+  "film": "attachment-heal",
+  "sources": [
+    "Bowlby, J. (1988). A secure base: Parent-child attachment and healthy human development. Basic Books.",
+    "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of attachment: A psychological study of the strange situation. Erlbaum.",
+    "Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. Journal of Personality and Social Psychology.",
+    "Mikulincer, M., & Shaver, P. R. (2016). Attachment in adulthood: Structure, dynamics, and change (2nd ed.). Guilford Press.",
+    "Johnson, S. M. (2004). The practice of emotionally focused couple therapy: Creating connection (2nd ed.). Brunner-Routledge.",
+    "Gottman, J. M., & Silver, N. (1999). The seven principles for making marriage work. Crown."
+  ]
+}

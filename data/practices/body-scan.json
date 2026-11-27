@@ -1,0 +1,50 @@
+{
+  "slug": "body-scan",
+  "title": "Body scan",
+  "minutes": 10,
+  "kind": "attention",
+  "line": "Move your attention slowly through your body from feet to head, noticing what is there without trying to change it.",
+  "why": [
+    "Much of the day is spent in your head, planning and replaying. The body gets attention only when it hurts. Some people find they barely feel anything below the neck unless something is wrong. So tension and the first signs of an emotion build up unnoticed, and you find out when you are already snappy or worn out.",
+    "In a body scan you move your attention through the body one region at a time and notice what is there without trying to fix it. It trains two things: placing attention where you choose, and bringing it back when it drifts. It also gives you practice in staying next to an unpleasant sensation for a moment before reacting. Many people feel calmer afterwards, though the exercise is about noticing and works even when you stay restless."
+  ],
+  "steps": [
+    "Lie on your back or sit with your feet on the floor.",
+    "Start with a few breaths, feeling them in your belly.",
+    "Bring your attention to your feet, then move slowly upward: legs, hips, back, belly, chest, hands, arms, shoulders, neck, face.",
+    "At each place, notice what you feel, including when you feel nothing. Leave it as it is.",
+    "When you find your mind has wandered, return to the last place you remember.",
+    "End by sensing the whole body at once for a few breaths."
+  ],
+  "tips": [
+    "If you keep falling asleep, sit up and keep your eyes open.",
+    "Restlessness and boredom are common. Notice where in the body you feel them and carry on.",
+    "Feeling nothing in a region is a finding too. Stay there for a breath and move on.",
+    "After trauma, attention to the body can bring up strong distress. If that happens, open your eyes, look around the room and stop. A shorter practice with eyes open, or practice together with a therapist, is a better option."
+  ],
+  "evidence": "The body scan is a core part of mindfulness-based stress reduction and mindfulness-based cognitive therapy. Those eight-week programs have good trial evidence for stress, anxiety and preventing relapse into depression. The body scan has rarely been tested alone, so it is unclear how much of the benefit comes from it.",
+  "struggles": ["anxiety-and-worry", "rumination", "burnout", "sleep"],
+  "therapies": ["mindfulness-based-cognitive-therapy"],
+  "sources": [
+    "Kabat-Zinn, J. (1990). Full Catastrophe Living: Using the Wisdom of Your Body and Mind to Face Stress, Pain, and Illness. Delacorte Press.",
+    "Segal, Z. V., Williams, J. M. G., & Teasdale, J. D. (2013). Mindfulness-Based Cognitive Therapy for Depression (2nd ed.). Guilford Press.",
+    "Goldberg, S. B., Tucker, R. P., Greene, P. A., Davidson, R. J., Wampold, B. E., Kearney, D. J., & Simpson, T. L. (2018). Mindfulness-based interventions for psychiatric disorders: A systematic review and meta-analysis. Clinical Psychology Review."
+  ],
+  "widget": {
+    "type": "guided",
+    "steps": [
+      {"text": "Lie on your back or sit with your feet on the floor. Close your eyes, or rest them on one spot. Feel where your body touches what is under it.", "seconds": 40},
+      {"text": "Bring your attention to your breathing, low in the belly. Leave the breath as it is.", "seconds": 40},
+      {"text": "Move your attention down to your toes and the soles of both feet. Notice what is there: warmth, pressure, tingling, or nothing much.", "seconds": 50},
+      {"text": "Move up into your ankles and lower legs. You don't need to change anything you find.", "seconds": 50},
+      {"text": "Knees and thighs. Feel the weight of your legs.", "seconds": 50},
+      {"text": "Hips and pelvis, then the lower back. If there is discomfort, see whether you can feel its edges.", "seconds": 50},
+      {"text": "Belly and chest. Feel them rise and fall with each breath.", "seconds": 50},
+      {"text": "Upper back and shoulders. Many people hold tension here. Notice it first, before you do anything about it.", "seconds": 50},
+      {"text": "Both hands, then up through the arms to the shoulders.", "seconds": 50},
+      {"text": "Neck and throat, then the jaw, the mouth, the eyes, the forehead.", "seconds": 50},
+      {"text": "Widen your attention to take in your whole body at once, resting here and breathing.", "seconds": 60},
+      {"text": "If your mind wandered along the way, that is expected, and each return was part of the practice. Open your eyes and move gently.", "seconds": 30}
+    ]
+  }
+}

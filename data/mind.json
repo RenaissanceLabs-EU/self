@@ -1,0 +1,1268 @@
+{
+ "layers": [
+  {
+   "id": "words",
+   "hue": "g2",
+   "name": "Words and thought",
+   "sub": "The newest layer, and the one you hear. It explains, plans and talks, mostly to yourself."
+  },
+  {
+   "id": "self",
+   "hue": "g4",
+   "name": "Self and direction",
+   "sub": "What steers: who you take yourself to be, what you care about, and what you do about it."
+  },
+  {
+   "id": "others",
+   "hue": "g5",
+   "name": "Other people",
+   "sub": "A human mind is built to be used with other minds. Much of it only makes sense in company."
+  },
+  {
+   "id": "knowing",
+   "hue": "g6",
+   "name": "Knowing",
+   "sub": "How the world gets in and stays: what you notice, what you keep, what becomes automatic."
+  },
+  {
+   "id": "feeling",
+   "hue": "g1",
+   "name": "Feeling",
+   "sub": "Older systems that decide what matters before you have words for it."
+  },
+  {
+   "id": "body",
+   "hue": "g3",
+   "name": "Body",
+   "sub": "The ground floor. Everything above runs on what happens here."
+  }
+ ],
+ "parts": [
+  {
+   "slug": "language",
+   "layer": "words",
+   "name": "Language",
+   "short": "Turning experience into words",
+   "does": [
+    "Language lets you put what is inside you into a form another person can receive. It also works in the other direction: once a feeling or a situation has a name, you can hold it, compare it and think about it.",
+    "Most of what people ask for help with arrives as a sentence. The sentence is a compressed version of something larger, and a good part of understanding yourself is learning to unpack your own sentences."
+   ],
+   "sounds": [
+    "I don't know how to say this.",
+    "There isn't a word for what I feel."
+   ],
+   "needs": "To be understood, by someone else or by yourself.",
+   "stuck": [
+    "social-anxiety",
+    "loneliness"
+   ],
+   "practices": [
+    "name-the-feeling",
+    "expressive-writing",
+    "reaching-out"
+   ],
+   "grow": [
+    "emotional-skill"
+   ],
+   "science": [
+    "2700",
+    "2300"
+   ],
+   "q": {
+    "state": "I can find words for what I feel when I need to.",
+    "action": "In the past few weeks, how often did you tell someone in plain words how you were really doing?"
+   }
+  },
+  {
+   "slug": "inner-voice",
+   "layer": "words",
+   "name": "The inner voice",
+   "short": "The running commentary",
+   "does": [
+    "Most people talk to themselves in words much of the day. The inner voice rehearses, reminds, comments and judges. It is language pointed inward, and it learned its tone from the voices you grew up around.",
+    "It is useful for planning and for holding yourself together under pressure. It becomes a problem when it loops on the same material or speaks to you in a way you would never speak to a friend."
+   ],
+   "sounds": [
+    "Why did I say that?",
+    "You always do this."
+   ],
+   "needs": "A kinder tone, and something to do other than repeat itself.",
+   "stuck": [
+    "rumination",
+    "shame-and-self-criticism",
+    "perfectionism"
+   ],
+   "practices": [
+    "leaves-on-a-stream",
+    "self-compassion-break",
+    "compassionate-letter",
+    "thought-record"
+   ],
+   "grow": [
+    "self-compassion"
+   ],
+   "science": [
+    "2300",
+    "2700"
+   ],
+   "q": {
+    "state": "The voice in my head is mostly on my side.",
+    "action": "In the past few weeks, how often did you catch a harsh thought and answer it the way you would answer a friend?"
+   }
+  },
+  {
+   "slug": "thinking",
+   "layer": "words",
+   "name": "Thinking",
+   "short": "Working things out",
+   "does": [
+    "Thinking is what you do when the answer is not already there: weighing options, following an argument, solving a problem. It is slow, it takes effort and it can only hold a few things at once.",
+    "Most of the time a faster process answers first, from habit and feeling, and thinking arrives afterward to explain. Both are needed. Trouble comes from treating a fast answer as if it had been thought through."
+   ],
+   "sounds": [
+    "Let me think about it.",
+    "It just seems obvious."
+   ],
+   "needs": "Time, a clear head and a problem small enough to hold.",
+   "stuck": [
+    "anxiety-and-worry",
+    "health-anxiety"
+   ],
+   "practices": [
+    "thought-record",
+    "problem-solving",
+    "worry-time"
+   ],
+   "grow": [
+    "learning-how-to-learn",
+    "perspective-and-wisdom"
+   ],
+   "science": [
+    "2300",
+    "4100"
+   ],
+   "q": {
+    "state": "I can change my mind without feeling smaller.",
+    "action": "In the past few weeks, how often did you check a first reaction against the facts before acting on it?"
+   }
+  },
+  {
+   "slug": "imagination",
+   "layer": "words",
+   "name": "Imagination",
+   "short": "Running the future in advance",
+   "does": [
+    "The mind builds scenes that are not happening: tomorrow's meeting, a different past, a life you might have. It uses the same machinery as memory, which is why imagined futures are assembled from pieces of what you have already lived.",
+    "This is how you plan and how you hope. It is also how you worry, since the body reacts to an imagined scene with some of the response it would give the real one."
+   ],
+   "sounds": [
+    "What if it goes wrong?",
+    "I can already see how this ends."
+   ],
+   "needs": "To be used for rehearsal and hope more than for alarm.",
+   "stuck": [
+    "anxiety-and-worry",
+    "panic",
+    "health-anxiety"
+   ],
+   "practices": [
+    "best-possible-self",
+    "worry-time",
+    "if-then-plans"
+   ],
+   "grow": [
+    "goals-and-motivation",
+    "creativity"
+   ],
+   "science": [
+    "2300",
+    "2500"
+   ],
+   "q": {
+    "state": "When I picture the future, I mostly see things I can handle.",
+    "action": "In the past few weeks, how often did you picture something going well, in detail, and not only what could go wrong?"
+   }
+  },
+  {
+   "slug": "self-story",
+   "layer": "self",
+   "name": "The story of you",
+   "short": "Who you take yourself to be",
+   "does": [
+    "You carry an account of who you are: what kind of person, where you came from, what tends to happen to you. It is built from memory and from what others have said about you, and it is edited every time you tell it.",
+    "The story gives you continuity. It can also become a cage, when a line written early on, such as being the difficult one or the one who copes, keeps deciding what you try."
+   ],
+   "sounds": [
+    "I'm just not that kind of person.",
+    "This always happens to me."
+   ],
+   "needs": "To be coherent, and open to revision.",
+   "stuck": [
+    "shame-and-self-criticism",
+    "low-mood",
+    "trauma"
+   ],
+   "practices": [
+    "expressive-writing",
+    "best-possible-self",
+    "compassionate-letter"
+   ],
+   "grow": [
+    "perspective-and-wisdom",
+    "strengths"
+   ],
+   "science": [
+    "3100",
+    "2800"
+   ],
+   "q": {
+    "state": "The story I tell about my life has room to change.",
+    "action": "In the past few weeks, how often did you do something that did not fit how you usually describe yourself?"
+   }
+  },
+  {
+   "slug": "values",
+   "layer": "self",
+   "name": "Values",
+   "short": "What matters to you",
+   "does": [
+    "Values are the directions you would choose if nothing were in the way: how you want to treat people, what you want your days to be about. They are different from goals. A goal can be finished and a value cannot.",
+    "When what you do each week lines up with what you care about, effort feels worth it. When the two drift apart, the usual result is a flat, restless feeling that is easy to mistake for tiredness."
+   ],
+   "sounds": [
+    "I don't know what I want.",
+    "Is this it?"
+   ],
+   "needs": "To be named, and then acted on in small ways.",
+   "stuck": [
+    "low-mood",
+    "burnout",
+    "envy-and-comparison"
+   ],
+   "practices": [
+    "values-compass",
+    "activity-plan",
+    "if-then-plans"
+   ],
+   "grow": [
+    "values-and-meaning",
+    "goals-and-motivation"
+   ],
+   "science": [
+    "3100",
+    "2600"
+   ],
+   "q": {
+    "state": "I know what matters most to me.",
+    "action": "In the past few weeks, how often did you spend time on something only because it matters to you?"
+   }
+  },
+  {
+   "slug": "control",
+   "layer": "self",
+   "name": "The chooser",
+   "short": "Stopping, starting and switching",
+   "does": [
+    "This is the part that holds a plan in mind, stops an impulse and starts something you would prefer to put off. Researchers call it executive function. It matures late, into the mid-twenties, and it is the first thing to weaken when you are tired or under stress.",
+    "It is a small part asked to do a large job. People who seem to have a lot of self-control mostly arrange their lives so that they need less of it."
+   ],
+   "sounds": [
+    "I know what I should do. I just don't do it.",
+    "I'll start tomorrow."
+   ],
+   "needs": "Fewer decisions, a rested body and a first step small enough to begin.",
+   "stuck": [
+    "procrastination",
+    "attention-and-focus",
+    "habits-and-cravings"
+   ],
+   "practices": [
+    "if-then-plans",
+    "activity-plan",
+    "urge-surfing",
+    "opposite-action"
+   ],
+   "grow": [
+    "habits",
+    "goals-and-motivation"
+   ],
+   "science": [
+    "2300",
+    "2500"
+   ],
+   "q": {
+    "state": "I can stop myself when I am about to do something I will regret.",
+    "action": "In the past few weeks, how often did you start something you were putting off, even for five minutes?"
+   }
+  },
+  {
+   "slug": "temperament",
+   "layer": "self",
+   "name": "Temperament",
+   "short": "The settings you came with",
+   "does": [
+    "People differ from birth in how strongly they react, how much stimulation they like and how quickly they calm. These differences are partly inherited and fairly stable, and in adults they show up as personality traits such as how outgoing or how easily worried a person is.",
+    "Temperament sets the starting point and the range. It does not decide what you do with it. Knowing your own settings helps you stop comparing your insides with people who were built differently."
+   ],
+   "sounds": [
+    "I've always been like this.",
+    "Why is this so easy for everyone else?"
+   ],
+   "needs": "A life that fits it, more than a plan to replace it.",
+   "stuck": [
+    "social-anxiety",
+    "perfectionism",
+    "anxiety-and-worry"
+   ],
+   "practices": [
+    "mood-check-in",
+    "values-compass"
+   ],
+   "grow": [
+    "strengths"
+   ],
+   "science": [
+    "3100",
+    "2500",
+    "2800"
+   ],
+   "q": {
+    "state": "I understand how I am wired: what drains me and what restores me.",
+    "action": "In the past few weeks, how often did you arrange your day around that, with quiet, company, rest or movement?"
+   }
+  },
+  {
+   "slug": "attachment",
+   "layer": "others",
+   "name": "Bonds",
+   "short": "Who you turn to",
+   "does": [
+    "From the first months of life, a system keeps track of whether the people you depend on are close and responsive. When they are, you can explore. When they seem far or unreliable, the system sounds, and you protest, cling or shut down.",
+    "The pattern you learned as a child is carried into adult love and friendship as a set of expectations about what happens when you need someone. Those expectations can be updated by relationships that go differently."
+   ],
+   "sounds": [
+    "Why haven't they texted back?",
+    "I don't need anyone."
+   ],
+   "needs": "Someone who is there when it counts, and to be that for someone.",
+   "stuck": [
+    "relationships-and-attachment",
+    "loneliness",
+    "grief"
+   ],
+   "practices": [
+    "reaching-out",
+    "loving-kindness",
+    "name-the-feeling"
+   ],
+   "grow": [
+    "secure-relationships"
+   ],
+   "science": [
+    "2800",
+    "3000"
+   ],
+   "q": {
+    "state": "When I need someone, I believe they will come.",
+    "action": "In the past few weeks, how often did you ask someone for support before you were at your limit?"
+   }
+  },
+  {
+   "slug": "other-minds",
+   "layer": "others",
+   "name": "Reading other minds",
+   "short": "Guessing what others think and feel",
+   "does": [
+    "You cannot see into another person, so you build a model of them: what they know, what they want, how they see you. It runs constantly and mostly without effort, and it is what makes conversation, teaching and kindness possible.",
+    "The model is a guess. Under stress it fills the gaps with your own fears, and you end up reacting to a version of the other person that lives in your head."
+   ],
+   "sounds": [
+    "I know exactly what she thinks of me.",
+    "They must have noticed."
+   ],
+   "needs": "To be checked against the real person by asking.",
+   "stuck": [
+    "social-anxiety",
+    "relationships-and-attachment",
+    "anger"
+   ],
+   "practices": [
+    "thought-record",
+    "reaching-out",
+    "loving-kindness"
+   ],
+   "grow": [
+    "secure-relationships",
+    "perspective-and-wisdom"
+   ],
+   "science": [
+    "3000",
+    "2800"
+   ],
+   "q": {
+    "state": "When someone's reaction puzzles me, I can usually picture what is going on for them.",
+    "action": "In the past few weeks, how often did you ask someone what they meant, instead of assuming?"
+   }
+  },
+  {
+   "slug": "belonging",
+   "layer": "others",
+   "name": "Standing",
+   "short": "Your place in the group",
+   "does": [
+    "Humans survived in groups, and a part of the mind still tracks your place in one: whether you are accepted, respected and pulling your weight. Shame, embarrassment, pride and envy are its signals.",
+    "It was tuned for a group of a few dozen people who knew you. Pointed at hundreds of strangers on a screen, it gives readings that are louder and less accurate than the situation deserves."
+   ],
+   "sounds": [
+    "Everyone else is doing better than me.",
+    "I made a fool of myself."
+   ],
+   "needs": "A few people among whom you matter.",
+   "stuck": [
+    "shame-and-self-criticism",
+    "envy-and-comparison",
+    "social-anxiety",
+    "loneliness"
+   ],
+   "practices": [
+    "self-compassion-break",
+    "fear-ladder",
+    "reaching-out"
+   ],
+   "grow": [
+    "courage",
+    "self-compassion"
+   ],
+   "science": [
+    "3000",
+    "2900"
+   ],
+   "q": {
+    "state": "There are people for whom I matter.",
+    "action": "In the past few weeks, how often did you spend time with people just to be together, with no purpose?"
+   }
+  },
+  {
+   "slug": "attention",
+   "layer": "knowing",
+   "name": "Attention",
+   "short": "What gets through",
+   "does": [
+    "Far more reaches your senses than you can process, so the mind selects. What you attend to becomes your experience of the moment, and the rest might as well not have happened.",
+    "Attention is pulled by anything new, moving or threatening, and it can also be placed on purpose. Placing it is a skill that improves with practice, and it tires."
+   ],
+   "sounds": [
+    "I read the page and took in nothing.",
+    "I can't stop checking."
+   ],
+   "needs": "One thing at a time, and regular rest.",
+   "stuck": [
+    "attention-and-focus",
+    "rumination",
+    "health-anxiety"
+   ],
+   "practices": [
+    "breathing-space",
+    "body-scan",
+    "grounding-54321"
+   ],
+   "grow": [
+    "attention-and-flow"
+   ],
+   "science": [
+    "2300",
+    "2500"
+   ],
+   "q": {
+    "state": "I can choose where to put my attention.",
+    "action": "In the past few weeks, how often did you do one thing at a time, with your phone out of reach?"
+   }
+  },
+  {
+   "slug": "perception",
+   "layer": "knowing",
+   "name": "Perception",
+   "short": "Building the world you see",
+   "does": [
+    "What you see and hear is a construction. The brain combines the signal from the senses with what it expects, and hands you the result as if it were a plain view of the world.",
+    "Usually the construction is good. It also means that mood, fear and expectation change what you perceive, and two people in the same room can sincerely report different events."
+   ],
+   "sounds": [
+    "I know what I saw.",
+    "It felt like everyone was staring."
+   ],
+   "needs": "A second look when the stakes are high.",
+   "stuck": [
+    "panic",
+    "health-anxiety",
+    "trauma"
+   ],
+   "practices": [
+    "grounding-54321",
+    "thought-record"
+   ],
+   "grow": [
+    "perspective-and-wisdom"
+   ],
+   "science": [
+    "2300",
+    "2500"
+   ],
+   "q": {
+    "state": "I know that things look different to me when I am tired or afraid.",
+    "action": "In the past few weeks, how often did you wait before judging something that upset you?"
+   }
+  },
+  {
+   "slug": "memory",
+   "layer": "knowing",
+   "name": "Memory",
+   "short": "What you keep, rebuilt each time",
+   "does": [
+    "Memory is several systems: facts you know, events you lived, skills in your hands. Remembering an event is closer to rebuilding it than to playing a recording, and each rebuild is colored by what you know and feel now.",
+    "That makes memory less reliable as a record than it feels. It also means the past is not fixed in the way it seems: what an old event means to you can change."
+   ],
+   "sounds": [
+    "I remember it like it was yesterday.",
+    "I keep going back to that day."
+   ],
+   "needs": "To be revisited from a safe place, when it hurts.",
+   "stuck": [
+    "trauma",
+    "grief",
+    "rumination"
+   ],
+   "practices": [
+    "expressive-writing",
+    "three-good-things"
+   ],
+   "grow": [
+    "learning-how-to-learn",
+    "gratitude-and-savoring"
+   ],
+   "science": [
+    "2300",
+    "2500",
+    "4200"
+   ],
+   "q": {
+    "state": "I can think about hard moments from my past without being pulled under.",
+    "action": "In the past few weeks, how often did you talk or write about something from your past?"
+   }
+  },
+  {
+   "slug": "learning",
+   "layer": "knowing",
+   "name": "Habit and learning",
+   "short": "What becomes automatic",
+   "does": [
+    "Whatever you repeat in the same setting gets handed over to a system that runs it without asking you. That covers tying shoes, and it also covers what you reach for when you are bored and how you react when criticized.",
+    "The same system learns what to fear and what to want from what followed last time. It learns from experience and is slow to learn from being told, which is why insight alone seldom changes a habit."
+   ],
+   "sounds": [
+    "I did it before I noticed.",
+    "I know it's irrational."
+   ],
+   "needs": "New experiences, repeated, more than new arguments.",
+   "stuck": [
+    "habits-and-cravings",
+    "obsessions-and-compulsions",
+    "procrastination"
+   ],
+   "practices": [
+    "fear-ladder",
+    "urge-surfing",
+    "if-then-plans"
+   ],
+   "grow": [
+    "habits",
+    "learning-how-to-learn"
+   ],
+   "science": [
+    "2400",
+    "2300",
+    "3500"
+   ],
+   "q": {
+    "state": "I can change a habit if I set it up well.",
+    "action": "In the past few weeks, how often did you keep to a routine you chose for yourself?"
+   }
+  },
+  {
+   "slug": "alarm",
+   "layer": "feeling",
+   "name": "The alarm",
+   "short": "Detecting threat",
+   "does": [
+    "A fast system scans for danger and, when it finds some, readies the body to fight, flee or freeze before you have had time to think. It is built to give false alarms, since missing a real threat once costs more than a hundred needless scares.",
+    "It cannot tell a predator from an exam, a silence or a thought. It learns what is safe mainly by staying in the situation and finding that nothing happened."
+   ],
+   "sounds": [
+    "Something is wrong.",
+    "I have to get out of here."
+   ],
+   "needs": "To be thanked, and then shown that it is safe.",
+   "stuck": [
+    "anxiety-and-worry",
+    "panic",
+    "social-anxiety",
+    "trauma",
+    "obsessions-and-compulsions"
+   ],
+   "practices": [
+    "slow-breathing",
+    "fear-ladder",
+    "grounding-54321"
+   ],
+   "grow": [
+    "courage"
+   ],
+   "science": [
+    "2500",
+    "2300",
+    "3200"
+   ],
+   "q": {
+    "state": "My fear is usually in proportion to what is actually happening.",
+    "action": "In the past few weeks, how often did you do something you were afraid of?"
+   }
+  },
+  {
+   "slug": "drive",
+   "layer": "feeling",
+   "name": "The drive",
+   "short": "Wanting and going after",
+   "does": [
+    "This system makes things feel worth pursuing. It produces interest, appetite and the pull toward a goal, and it responds more to the chance of a reward than to having one.",
+    "When it is low, nothing seems worth the effort, which is the center of depression. When it is captured by something that pays out quickly and unpredictably, you get craving. It restarts through action more reliably than through waiting to feel like it."
+   ],
+   "sounds": [
+    "I can't be bothered.",
+    "Just one more."
+   ],
+   "needs": "Rewards that are real, and a start before the feeling arrives.",
+   "stuck": [
+    "low-mood",
+    "habits-and-cravings",
+    "procrastination",
+    "burnout"
+   ],
+   "practices": [
+    "activity-plan",
+    "urge-surfing",
+    "values-compass"
+   ],
+   "grow": [
+    "goals-and-motivation",
+    "attention-and-flow"
+   ],
+   "science": [
+    "2500",
+    "2300"
+   ],
+   "q": {
+    "state": "I look forward to things.",
+    "action": "In the past few weeks, how often did you do something because you wanted to, and not because you had to?"
+   }
+  },
+  {
+   "slug": "soothing",
+   "layer": "feeling",
+   "name": "The calm",
+   "short": "Settling, safeness and care",
+   "does": [
+    "A third system, tied to closeness and care, brings the body down and produces the feeling of being safe and content. In infancy it is switched on from outside, by being held and spoken to gently.",
+    "Adults can switch it on for each other, and with practice for themselves, through warmth in the voice, slow breathing and kindness. In people who received little soothing it is often underused, and the alarm runs without a counterweight."
+   ],
+   "sounds": [
+    "It's okay. I'm here.",
+    "I can't relax even when nothing is wrong."
+   ],
+   "needs": "Warmth, from others and from yourself.",
+   "stuck": [
+    "shame-and-self-criticism",
+    "burnout",
+    "sleep"
+   ],
+   "practices": [
+    "slow-breathing",
+    "self-compassion-break",
+    "loving-kindness",
+    "muscle-relaxation"
+   ],
+   "grow": [
+    "self-compassion",
+    "gratitude-and-savoring"
+   ],
+   "science": [
+    "2500",
+    "3300"
+   ],
+   "q": {
+    "state": "I can calm myself down when I am upset.",
+    "action": "In the past few weeks, how often did you do something on purpose to settle your body, such as slow breathing, a walk, warmth or a bath?"
+   }
+  },
+  {
+   "slug": "emotions",
+   "layer": "feeling",
+   "name": "Emotions",
+   "short": "Signals about what matters",
+   "does": [
+    "An emotion is a fast summary of how a situation bears on something you care about, delivered as a feeling, a change in the body and an urge to act. Anger says a line was crossed, sadness says something was lost, guilt says you did harm.",
+    "The signal is information. It can be accurate, or it can fit an older situation better than this one. The skill is to read it, name it precisely and then decide whether to follow the urge."
+   ],
+   "sounds": [
+    "I just snapped.",
+    "I don't know why I'm crying."
+   ],
+   "needs": "To be felt and named before being acted on.",
+   "stuck": [
+    "anger",
+    "grief",
+    "low-mood",
+    "envy-and-comparison"
+   ],
+   "practices": [
+    "name-the-feeling",
+    "opposite-action",
+    "mood-check-in"
+   ],
+   "grow": [
+    "emotional-skill"
+   ],
+   "science": [
+    "2300",
+    "2500",
+    "3000"
+   ],
+   "q": {
+    "state": "My feelings tell me something useful.",
+    "action": "In the past few weeks, how often did you name a feeling before you acted on it?"
+   }
+  },
+  {
+   "slug": "energy",
+   "layer": "body",
+   "name": "Energy",
+   "short": "The body's budget",
+   "does": [
+    "The brain's first job is to run the body: to predict what it will need and spend accordingly. Mood is partly a readout of that budget. Low reserves from illness, poor sleep, hunger or long strain show up as low mood, short temper and a darker view of everything.",
+    "This is why a problem that looks unsolvable at night can look ordinary after sleep and breakfast. It is also why recovery from exhaustion takes rest and time, and cannot be argued into happening."
+   ],
+   "sounds": [
+    "I'm tired all the time.",
+    "Everything feels like too much."
+   ],
+   "needs": "Rest, food, movement and daylight.",
+   "stuck": [
+    "burnout",
+    "low-mood",
+    "anger"
+   ],
+   "practices": [
+    "activity-plan",
+    "mood-check-in",
+    "muscle-relaxation"
+   ],
+   "grow": [
+    "body-basics"
+   ],
+   "science": [
+    "2500",
+    "3300"
+   ],
+   "q": {
+    "state": "I have enough energy for the life I want.",
+    "action": "In the past few weeks, how often did you stop and rest when your body asked, before you were spent?"
+   }
+  },
+  {
+   "slug": "sleep",
+   "layer": "body",
+   "name": "Sleep",
+   "short": "The nightly repair",
+   "does": [
+    "Sleep is driven by two things: pressure that builds the longer you are awake, and a clock set by light. During sleep the brain strengthens memories and takes some of the emotional charge off the day.",
+    "After a short night the alarm reacts more strongly and the chooser works less well. Sleep cannot be forced, and trying hard to sleep keeps you awake. It comes when pressure is high, the clock agrees and the bed means sleep."
+   ],
+   "sounds": [
+    "I'm exhausted but I can't switch off.",
+    "I'll be useless tomorrow."
+   ],
+   "needs": "A regular rising time, morning light and a bed used for sleeping.",
+   "stuck": [
+    "sleep",
+    "burnout",
+    "anxiety-and-worry"
+   ],
+   "practices": [
+    "sleep-window",
+    "muscle-relaxation",
+    "worry-time"
+   ],
+   "grow": [
+    "body-basics"
+   ],
+   "science": [
+    "2500",
+    "3300"
+   ],
+   "q": {
+    "state": "I sleep well enough.",
+    "action": "In the past few weeks, how often did you go to bed and get up at about the same times?"
+   }
+  },
+  {
+   "slug": "body-sense",
+   "layer": "body",
+   "name": "Body sense",
+   "short": "Feeling yourself from inside",
+   "does": [
+    "You have a sense for the inside of your body: heartbeat, breath, tension, hunger, the state of your gut. It runs in the background and supplies the raw material that emotions are made from.",
+    "People differ in how much of it they notice and how they read it. Reading a racing heart as danger feeds panic. Noticing tight shoulders early can tell you about a feeling before you have a word for it."
+   ],
+   "sounds": [
+    "My chest feels tight.",
+    "I feel it in my stomach."
+   ],
+   "needs": "Curious attention, without jumping to conclusions.",
+   "stuck": [
+    "panic",
+    "health-anxiety",
+    "trauma"
+   ],
+   "practices": [
+    "body-scan",
+    "slow-breathing",
+    "muscle-relaxation",
+    "grounding-54321"
+   ],
+   "grow": [
+    "body-basics",
+    "emotional-skill"
+   ],
+   "science": [
+    "2500",
+    "2300"
+   ],
+   "q": {
+    "state": "I trust what my body is telling me.",
+    "action": "In the past few weeks, how often did you check in with your body during the day, for hunger, tension or breath?"
+   }
+  }
+ ],
+ "needs": [
+  {
+   "slug": "safety",
+   "name": "Safety",
+   "line": "To know that you and the people you love are not in danger.",
+   "parts": [
+    "alarm",
+    "body-sense",
+    "imagination",
+    "perception"
+   ],
+   "q": "I feel safe: I am not in danger, and neither are the people I love."
+  },
+  {
+   "slug": "rest",
+   "name": "Rest",
+   "line": "To recover what the day has used up.",
+   "parts": [
+    "energy",
+    "sleep",
+    "soothing"
+   ],
+   "q": "I get enough real rest to recover from what my days use up."
+  },
+  {
+   "slug": "closeness",
+   "name": "Closeness",
+   "line": "To have someone who is there for you, and to be there for someone.",
+   "parts": [
+    "attachment",
+    "soothing",
+    "other-minds",
+    "language"
+   ],
+   "q": "I have someone who is there for me, and I am there for someone."
+  },
+  {
+   "slug": "belonging",
+   "name": "Belonging",
+   "line": "To have a place among people, and to matter to them.",
+   "parts": [
+    "belonging",
+    "other-minds",
+    "self-story"
+   ],
+   "q": "I have a place among people, and I matter to them."
+  },
+  {
+   "slug": "capability",
+   "name": "Capability",
+   "line": "To be able to do things and see that they have an effect.",
+   "parts": [
+    "control",
+    "learning",
+    "drive",
+    "attention",
+    "thinking"
+   ],
+   "q": "I can do things, and I see that what I do has an effect."
+  },
+  {
+   "slug": "freedom",
+   "name": "Freedom",
+   "line": "To choose for yourself, and to act as the person you are.",
+   "parts": [
+    "values",
+    "temperament",
+    "control",
+    "emotions"
+   ],
+   "q": "I get to choose for myself and act as who I am."
+  },
+  {
+   "slug": "meaning",
+   "name": "Meaning",
+   "line": "To understand what has happened to you and what your days are for.",
+   "parts": [
+    "self-story",
+    "values",
+    "memory",
+    "inner-voice",
+    "language"
+   ],
+   "q": "I understand what has happened to me and what my days are for."
+  }
+ ],
+ "traces": [
+  {
+   "say": "I can't stop thinking about what I said.",
+   "think": "They think less of me now.",
+   "feel": "Shame, and a tight stomach.",
+   "need": "belonging",
+   "parts": [
+    "inner-voice",
+    "belonging",
+    "alarm"
+   ],
+   "go": "/heal/rumination/"
+  },
+  {
+   "say": "What if something goes wrong?",
+   "think": "I would not be able to cope.",
+   "feel": "Fear, and a body ready to run.",
+   "need": "safety",
+   "parts": [
+    "imagination",
+    "alarm",
+    "body-sense"
+   ],
+   "go": "/heal/anxiety-and-worry/"
+  },
+  {
+   "say": "I'm tired all the time.",
+   "think": "I can't keep this up, and I can't stop either.",
+   "feel": "Empty. Irritable over small things.",
+   "need": "rest",
+   "parts": [
+    "energy",
+    "sleep",
+    "drive"
+   ],
+   "go": "/heal/burnout/"
+  },
+  {
+   "say": "Why haven't they texted back?",
+   "think": "I did something wrong. They are pulling away.",
+   "feel": "An anxious ache that keeps you checking.",
+   "need": "closeness",
+   "parts": [
+    "attachment",
+    "other-minds",
+    "alarm"
+   ],
+   "go": "/heal/relationships-and-attachment/"
+  },
+  {
+   "say": "I know what I should do. I just don't do it.",
+   "think": "It has to be good, and it won't be.",
+   "feel": "Dread, then relief when you put it off.",
+   "need": "capability",
+   "parts": [
+    "control",
+    "alarm",
+    "drive"
+   ],
+   "go": "/heal/procrastination/"
+  },
+  {
+   "say": "I don't know what I want.",
+   "think": "Other people seem to have a direction.",
+   "feel": "Flat and restless at once.",
+   "need": "meaning",
+   "parts": [
+    "values",
+    "drive",
+    "self-story"
+   ],
+   "go": "/grow/values-and-meaning/"
+  },
+  {
+   "say": "I just snapped.",
+   "think": "This isn't fair. Nobody listens.",
+   "feel": "Anger, then regret.",
+   "need": "freedom",
+   "parts": [
+    "emotions",
+    "energy",
+    "control"
+   ],
+   "go": "/heal/anger/"
+  },
+  {
+   "say": "Everyone else is doing better than me.",
+   "think": "I'm behind, and it shows.",
+   "feel": "Envy, with shame close behind.",
+   "need": "belonging",
+   "parts": [
+    "belonging",
+    "values",
+    "self-story"
+   ],
+   "go": "/heal/envy-and-comparison/"
+  },
+  {
+   "say": "Can you help me write this message?",
+   "think": "If I say it wrong, I'll make it worse.",
+   "feel": "Nervous, and careful with every word.",
+   "need": "closeness",
+   "parts": [
+    "language",
+    "other-minds",
+    "attachment"
+   ],
+   "go": "/grow/secure-relationships/"
+  },
+  {
+   "say": "Nobody really knows me.",
+   "think": "If they did, they might not stay.",
+   "feel": "Lonely, even in company.",
+   "need": "closeness",
+   "parts": [
+    "attachment",
+    "self-story",
+    "soothing"
+   ],
+   "go": "/heal/loneliness/"
+  },
+  {
+   "say": "I can't switch off at night.",
+   "think": "If I stop now, everything I have not done will catch up with me.",
+   "feel": "Wired and tired at once.",
+   "need": "rest",
+   "parts": [
+    "imagination",
+    "alarm",
+    "sleep"
+   ],
+   "go": "/heal/sleep/"
+  },
+  {
+   "say": "I can't concentrate on anything.",
+   "think": "Something is wrong with me.",
+   "feel": "Restless, and then flat.",
+   "need": "capability",
+   "parts": [
+    "attention",
+    "drive",
+    "energy"
+   ],
+   "go": "/heal/attention-and-focus/"
+  },
+  {
+   "say": "I keep going back to that day.",
+   "think": "If I had done something different, it would not have happened.",
+   "feel": "A drop in the stomach, as if it were happening now.",
+   "need": "meaning",
+   "parts": [
+    "memory",
+    "self-story",
+    "alarm"
+   ],
+   "go": "/heal/trauma/"
+  },
+  {
+   "say": "I have no energy for the things I used to like.",
+   "think": "Nothing is going to feel good anyway.",
+   "feel": "Heavy, and far away from everything.",
+   "need": "meaning",
+   "parts": [
+    "drive",
+    "energy",
+    "values"
+   ],
+   "go": "/heal/low-mood/"
+  },
+  {
+   "say": "I know it's irrational, but I can't stop.",
+   "think": "If I don't do it, something bad will happen.",
+   "feel": "Dread that only drops while I do it.",
+   "need": "safety",
+   "parts": [
+    "alarm",
+    "learning",
+    "imagination"
+   ],
+   "go": "/heal/obsessions-and-compulsions/"
+  },
+  {
+   "say": "I can't say no.",
+   "think": "They will be upset, and it will be my fault.",
+   "feel": "A tight chest, then resentment.",
+   "need": "freedom",
+   "parts": [
+    "other-minds",
+    "belonging",
+    "values"
+   ],
+   "go": "/grow/secure-relationships/"
+  },
+  {
+   "say": "It's just how I am.",
+   "think": "People like me do not change.",
+   "feel": "Tired of trying, and a little relieved.",
+   "need": "freedom",
+   "parts": [
+    "temperament",
+    "self-story",
+    "learning"
+   ],
+   "go": "/grow/strengths/"
+  }
+ ],
+ "loops": [
+  {
+   "struggle": "anxiety-and-worry",
+   "parts": [
+    "perception",
+    "imagination",
+    "inner-voice",
+    "body-sense",
+    "learning"
+   ]
+  },
+  {
+   "struggle": "panic",
+   "parts": [
+    "body-sense",
+    "thinking",
+    "alarm",
+    "perception",
+    "learning"
+   ]
+  },
+  {
+   "struggle": "low-mood",
+   "parts": [
+    "energy",
+    "control",
+    "drive",
+    "self-story"
+   ]
+  },
+  {
+   "struggle": "rumination",
+   "parts": [
+    "attention",
+    "inner-voice",
+    "thinking",
+    "emotions",
+    "drive"
+   ]
+  },
+  {
+   "struggle": "procrastination",
+   "parts": [
+    "control",
+    "alarm",
+    "drive",
+    "learning",
+    "inner-voice"
+   ]
+  },
+  {
+   "struggle": "shame-and-self-criticism",
+   "parts": [
+    "other-minds",
+    "emotions",
+    "inner-voice",
+    "belonging",
+    "self-story"
+   ]
+  },
+  {
+   "struggle": "sleep",
+   "parts": [
+    "sleep",
+    "imagination",
+    "energy",
+    "learning",
+    "alarm"
+   ]
+  },
+  {
+   "struggle": "loneliness",
+   "parts": [
+    "attachment",
+    "alarm",
+    "other-minds",
+    "control",
+    "belonging"
+   ]
+  },
+  {
+   "struggle": "burnout",
+   "parts": [
+    "energy",
+    "drive",
+    "soothing",
+    "values",
+    "self-story"
+   ]
+  },
+  {
+   "struggle": "perfectionism",
+   "parts": [
+    "self-story",
+    "thinking",
+    "control",
+    "perception",
+    "inner-voice"
+   ]
+  },
+  {
+   "struggle": "social-anxiety",
+   "parts": [
+    "belonging",
+    "other-minds",
+    "attention",
+    "learning",
+    "memory"
+   ]
+  },
+  {
+   "struggle": "anger",
+   "parts": [
+    "perception",
+    "other-minds",
+    "body-sense",
+    "control",
+    "emotions"
+   ]
+  }
+ ]
+}

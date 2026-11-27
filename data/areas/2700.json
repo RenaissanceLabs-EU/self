@@ -1,0 +1,166 @@
+{
+  "code": "2700",
+  "name": "Communication Systems",
+  "short": "Language, speech, conversation, media",
+  "line": "This area studies how people learn, produce and understand language, how they communicate with and without words, and how media affect them.",
+  "summary": [
+    "A child goes from babbling to full sentences in a few years with no formal teaching. Adults speak at two or three words a second and are understood. This area studies how that is possible. It covers the structure of language, how it is learned, how speech is produced and understood, and how reading works. It also covers communication beyond words, in gesture, tone and conversation, and communication at scale through television, games and social media.",
+    "Researchers record children's speech over years and analyze large collections of text. They test infants by measuring how long they listen to different sounds. They track readers' eye movements to the millisecond and study people who have lost language after a stroke. Media researchers use surveys that follow people over time, experiments, and increasingly the logged data from phones and platforms.",
+    "Language is the main channel through which people think together, teach children and repair relationships, so the findings reach into daily life. The area also includes some of the most heated public debates in psychology, about screens, video games and children's early language environment. In several of these the evidence is weaker or more mixed than the headlines suggest, and the entries below say where."
+  ],
+  "questions": [
+    "How much of language is built into the human brain, and how much is learned from experience?",
+    "Is there a window in childhood after which a language cannot be fully learned?",
+    "Does the language a person speaks shape how they think?",
+    "How do listeners work out what a speaker means beyond the literal words?",
+    "What does heavy use of social media do to well-being, and for whom?",
+    "How do people come to believe and pass on false information?"
+  ],
+  "ideas": [
+    {
+      "name": "Levels of language",
+      "text": "Language has several layers working at once: the sounds, the words and their parts, the grammar that orders them, the meaning, and the use of all this in context. A listener processes every layer within a fraction of a second. Difficulties can arise at one layer while the others work well, as in dyslexia or after a stroke."
+    },
+    {
+      "name": "Language acquisition",
+      "text": "Children learn their first language from ordinary interaction, in a similar order across cultures. Noam Chomsky argued that this requires inborn knowledge of grammar. Usage-based theorists hold that general learning abilities, together with a drive to share attention with others, are enough. The debate continues, with most researchers now somewhere between the poles."
+    },
+    {
+      "name": "Sensitive periods",
+      "text": "Languages are learned most completely when exposure starts early. Children who begin a second language young usually end up with native-like grammar and accent, and adults rarely do, though adults learn fast at first. Whether this reflects a biological window or changes in time, motivation and practice is debated."
+    },
+    {
+      "name": "Statistical learning",
+      "text": "Speech has no pauses between words. Infants find word boundaries partly by tracking which sounds tend to follow which. This ability to pick up patterns from exposure, without instruction or awareness, also operates in adults and in other domains such as music."
+    },
+    {
+      "name": "Speech perception",
+      "text": "The same word sounds physically different each time, depending on the speaker, speed and surrounding sounds. Listeners sort this variety into the sound categories of their own language. Newborns can tell apart the sounds of all languages, and during the first year their hearing tunes to the ones around them."
+    },
+    {
+      "name": "Pragmatics and common ground",
+      "text": "What a speaker means usually goes beyond what the words say. Listeners fill the gap by assuming the speaker is being relevant and cooperative, an idea from the philosopher Paul Grice. Conversation works because the partners keep track of what they both already know."
+    },
+    {
+      "name": "Linguistic relativity",
+      "text": "This is the idea that the language someone speaks influences how they think. The strong version, that language sets the limits of thought, is not supported. Weaker effects are documented: languages that mark certain distinctions make their speakers slightly quicker at noticing them."
+    },
+    {
+      "name": "Nonverbal communication",
+      "text": "Tone of voice, facial expression, gaze and gesture carry information about feeling and intention, and gestures help speakers think as well as listeners understand. The often-quoted figure that 93 percent of communication is nonverbal is a misreading of two small experiments about conflicting messages. Words carry most of the content."
+    },
+    {
+      "name": "Media effects",
+      "text": "Media can shape what people think about, what they take to be normal, and how they see the world. Cultivation theory, from George Gerbner, holds that heavy television viewing gradually shifts beliefs toward the world shown on screen. Most measured effects on individuals are small, and they depend on content and on the viewer."
+    },
+    {
+      "name": "Parasocial relationships",
+      "text": "People form one-sided bonds with media figures such as presenters, characters and online personalities. The feelings are real, though the other party does not know the viewer exists. The concept dates from 1956 and has become more relevant with streaming and social media."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Infants tune in to the sounds of their own language during the first year.",
+      "detail": "Babies from English-speaking homes could tell apart consonant sounds from Hindi and from a Native Canadian language at six to eight months. By ten to twelve months most could no longer do so, while babies raised with those languages still could.",
+      "status": "robust",
+      "source": "Werker, J. F., & Tees, R. C. (1984). Cross-language speech perception: Evidence for perceptual reorganization during the first year of life. Infant Behavior and Development."
+    },
+    {
+      "claim": "Infants pick up patterns in speech from mere exposure.",
+      "detail": "Eight-month-olds listened for two minutes to a continuous stream of made-up syllables in which certain syllables always followed each other. Afterward they listened differently to those 'words' than to syllable sequences that crossed word boundaries, showing they had tracked the pattern.",
+      "status": "robust",
+      "source": "Saffran, J. R., Aslin, R. N., & Newport, E. L. (1996). Statistical learning by 8-month-old infants. Science."
+    },
+    {
+      "claim": "People who start a second language earlier end up with better command of its grammar.",
+      "detail": "Among Chinese and Korean speakers who had moved to the United States at different ages, those who arrived as young children scored like native speakers on a grammar test, and scores fell with later arrival. A much larger online study in 2018 found that the ability to learn grammar stays high through the teens before it declines.",
+      "status": "mixed",
+      "note": "The age effect is well established, but whether there is a sharp biological cutoff, and at what age, is disputed.",
+      "source": "Johnson, J. S., & Newport, E. L. (1989). Critical period effects in second language learning: The influence of maturational state on the acquisition of English as a second language. Cognitive Psychology."
+    },
+    {
+      "claim": "Language categories slightly affect perception.",
+      "detail": "Russian has separate basic words for lighter and darker blue. Russian speakers were faster at telling two blues apart when they fell on opposite sides of that boundary, and English speakers showed no such difference. The advantage disappeared when the Russian speakers were kept busy with a verbal task.",
+      "status": "mixed",
+      "note": "Effects of this kind are small and tied to specific tasks, and they do not support the claim that language determines thought.",
+      "source": "Winawer, J., et al. (2007). Russian blues reveal effects of language on color discrimination. Proceedings of the National Academy of Sciences."
+    },
+    {
+      "claim": "Children in poorer families hear tens of millions fewer words in their early years.",
+      "detail": "Researchers recorded an hour a month of home life in 42 American families for more than two years. Children of professional parents heard far more speech directed to them than children in families on welfare, and the authors extrapolated a gap of about 30 million words.",
+      "status": "contested",
+      "note": "The sample was small, later studies found smaller gaps and large variation within income groups, and a 2019 study that counted overheard speech found no consistent gap.",
+      "source": "Hart, B., & Risley, T. R. (1995). Meaningful differences in the everyday experience of young American children. Paul H. Brookes."
+    },
+    {
+      "claim": "Bilingual people have better executive control.",
+      "detail": "In the original study, bilingual adults were faster than monolinguals on a task that requires ignoring misleading information, and the difference was larger in older participants. The proposed reason was lifelong practice at managing two languages.",
+      "status": "contested",
+      "note": "Many later studies found no advantage, and a 2018 meta-analysis found that the effect disappears after correcting for publication bias.",
+      "source": "Bialystok, E., Craik, F. I. M., Klein, R., & Viswanathan, M. (2004). Bilingualism, aging, and cognitive control: Evidence from the Simon task. Psychology and Aging."
+    },
+    {
+      "claim": "Playing violent video games increases aggression.",
+      "detail": "A large meta-analysis pooled short-term experiments and studies that followed players over time. It concluded that violent games raise aggressive thoughts, feelings and behavior and lower empathy.",
+      "status": "contested",
+      "note": "A reanalysis found signs that the experimental effects were overstated by publication bias, the laboratory measures of aggression are disputed, and no clear link to real-world violence has been shown.",
+      "source": "Anderson, C. A., et al. (2010). Violent video game effects on aggression, empathy, and prosocial behavior in Eastern and Western countries: A meta-analytic review. Psychological Bulletin."
+    },
+    {
+      "claim": "Across adolescents in general, more screen time goes with only slightly lower well-being.",
+      "detail": "The authors analyzed three large surveys of adolescents and ran thousands of reasonable versions of the analysis. Technology use was negatively related to well-being, and it accounted for well under one percent of the variation between adolescents.",
+      "status": "contested",
+      "note": "Other researchers argue that the link is larger for social media and for girls, and the question of cause is unresolved.",
+      "source": "Orben, A., & Przybylski, A. K. (2019). The association between adolescent well-being and digital technology use. Nature Human Behaviour."
+    }
+  ],
+  "people": [
+    {"name": "Carl Wernicke", "years": "1848-1905", "for": "Identified a brain region where damage disrupts the understanding of speech."},
+    {"name": "Benjamin Lee Whorf", "years": "1897-1941", "for": "Proposed that the structure of a language shapes its speakers' habits of thought."},
+    {"name": "Paul Grice", "years": "1913-1988", "for": "Explained how listeners infer what a speaker means from shared rules of conversation."},
+    {"name": "Eric Lenneberg", "years": "1921-1975", "for": "Proposed a biologically based critical period for acquiring language."},
+    {"name": "Noam Chomsky", "years": "born 1928", "for": "Argued that humans are born with a capacity for grammar and changed the study of language."},
+    {"name": "George Gerbner", "years": "1919-2005", "for": "Developed cultivation theory about the long-term effects of television."},
+    {"name": "Elizabeth Bates", "years": "1947-2003", "for": "Showed how language emerges from general learning and social abilities in early childhood."},
+    {"name": "Michael Tomasello", "years": "born 1950", "for": "Traced language learning to shared attention and the understanding of others' intentions."}
+  ],
+  "methods": [
+    "Recordings and transcripts of natural speech",
+    "Analysis of large text collections",
+    "Listening-time and looking-time studies with infants",
+    "Eye tracking during reading and listening",
+    "Studies of language loss after brain injury",
+    "Content analysis of media",
+    "Surveys over time and logged media use"
+  ],
+  "use": [
+    {
+      "title": "Talk with children, back and forth",
+      "text": "Young children learn language in conversation, when an adult follows what the child is looking at and responds to what the child says. Turn-taking over a picture book or a meal gives this naturally. It needs no special materials."
+    },
+    {
+      "title": "Check what was understood",
+      "text": "Speakers tend to assume more shared background than exists. Saying back in one's own words what the other person seems to mean, and asking whether that is right, catches misunderstandings early. It is most useful in arguments and when giving instructions."
+    },
+    {
+      "title": "Move hard conversations off text",
+      "text": "Written messages carry no tone of voice, and studies of email show that writers overestimate how clearly their tone comes across. For anything delicate, a call or a meeting gives the listener much more to go on."
+    },
+    {
+      "title": "Judge media by its aftereffect",
+      "text": "Hours of screen time say little by themselves. What a person does online and how they feel afterward are better guides: contact with friends tends to feel different from scrolling past strangers' highlights."
+    }
+  ],
+  "related": {
+    "struggles": ["loneliness", "relationships-and-attachment", "envy-and-comparison"],
+    "practices": ["name-the-feeling", "reaching-out", "expressive-writing"],
+    "therapies": ["interpersonal-therapy"],
+    "grow": ["secure-relationships", "emotional-skill"]
+  },
+  "reading": [
+    "Pinker, S. (1994). The language instinct. William Morrow.",
+    "Clark, H. H. (1996). Using language. Cambridge University Press.",
+    "Tomasello, M. (2003). Constructing a language: A usage-based theory of language acquisition. Harvard University Press.",
+    "Harley, T. A. (2014). The psychology of language: From data to theory (4th ed.). Psychology Press."
+  ]
+}

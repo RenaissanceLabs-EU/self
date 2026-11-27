@@ -1,0 +1,164 @@
+{
+  "code": "2200",
+  "name": "Psychometrics & Statistics & Methodology",
+  "short": "Measurement, statistics, research design",
+  "line": "This area studies how to measure things that cannot be seen directly, such as ability, mood or personality, and how to draw sound conclusions from data.",
+  "summary": [
+    "Nobody can put a ruler against anxiety or intelligence. Psychometrics is the craft of measuring such qualities through what people say and do: answers on a questionnaire, performance on a test, ratings by an observer. It asks whether a measure gives the same answer twice and whether it measures what it claims to. Statistics and methodology cover the rest of the research process, from how a study is designed to how its numbers are read.",
+    "The work is mathematical and practical at once. Test developers write items, try them on large groups, and use statistical models to see which items hang together. Methodologists compare study designs to learn which ones allow a claim about cause. Statisticians work out how much a result could be due to chance and how large an effect is likely to be. Much of this area's progress comes from finding the ways earlier methods misled people.",
+    "Every other part of psychology depends on this one. A therapy trial is only as good as its outcome measure, and a school test is only fair if it works the same way for different groups of children. For a reader outside the field, a little of this knowledge goes far. It explains why a single test score comes with a margin of error and why a correlation cannot show what caused what."
+  ],
+  "questions": [
+    "What does it mean to measure something that cannot be observed directly?",
+    "Does a test measure the same thing in different groups, languages and cultures?",
+    "When can a claim about cause be drawn from data without an experiment?",
+    "How well do findings about group averages describe any single person?",
+    "Which statistical habits produce results that last, and which produce false alarms?"
+  ],
+  "ideas": [
+    {
+      "name": "Reliability",
+      "text": "A reliable measure gives consistent results. If a person takes a test twice in a week and nothing has changed, the scores should be close. Reliability is never perfect, so every score contains some error, and good tests report how much."
+    },
+    {
+      "name": "Validity",
+      "text": "A valid measure captures what it is meant to capture. A scale can be highly consistent and still measure the wrong thing, as a bathroom scale that always reads two kilos heavy is consistent and wrong. Validity is shown by evidence gathered over time: the measure relates to things it should relate to and predicts what it should predict."
+    },
+    {
+      "name": "Latent variables and factor analysis",
+      "text": "A latent variable is a quality that is inferred from several observed answers, such as extraversion inferred from many questionnaire items. Factor analysis is a statistical method that finds which items rise and fall together and so may reflect a common source. It shows structure in the answers, and what that structure means still has to be argued."
+    },
+    {
+      "name": "Norms and standard scores",
+      "text": "A raw test score means little alone. Test makers give the test to a large reference group and express each person's score relative to that group, as with IQ, where 100 is set as the average. A score is therefore always a comparison with a particular population at a particular time."
+    },
+    {
+      "name": "Correlation and causation",
+      "text": "A correlation says that two things vary together. It does not say which one causes the other, and both may be driven by a third factor. Children who read more have larger vocabularies, and that pattern alone cannot show whether reading builds vocabulary or strong vocabulary makes reading attractive."
+    },
+    {
+      "name": "Random assignment",
+      "text": "In an experiment, chance decides who gets which condition. With enough participants this makes the groups alike in everything except the treatment, including in ways nobody thought to measure. That is why randomized experiments give the strongest grounds for saying that one thing caused another."
+    },
+    {
+      "name": "Statistical significance",
+      "text": "A p-value is the probability of seeing a result at least this large if there were in truth no effect. A small p-value means the data would be surprising under that assumption. It does not give the probability that the finding is true, and it says nothing about whether the effect is large enough to matter."
+    },
+    {
+      "name": "Effect size and power",
+      "text": "An effect size says how big a difference or relationship is, which is usually what a reader wants to know. Power is the chance that a study will detect an effect of a given size if it exists. Small studies have low power, so they miss real effects and, when they do find something, tend to exaggerate it."
+    },
+    {
+      "name": "Meta-analysis",
+      "text": "A meta-analysis combines the results of many studies on one question into a single estimate. It is more informative than any one study, as long as the studies going in are sound and the unpublished ones are not missing. When negative results stay in the drawer, a meta-analysis inherits the bias."
+    },
+    {
+      "name": "Regression to the mean",
+      "text": "Extreme scores are partly luck, so a second measurement tends to land closer to average. The worst week is usually followed by a better one whatever is done in between. Without a comparison group, this natural drift is easily mistaken for the effect of a treatment."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "People who do well on one kind of mental test tend to do well on others.",
+      "detail": "Spearman compared children's school marks and test results across different subjects and found that the scores were positively related. He proposed a general factor, g, behind them. The pattern of positive correlations among mental tests has been found in a great many data sets since.",
+      "status": "robust",
+      "note": "The pattern is solid, while what g is, one ability or the sum of many interacting ones, is still debated.",
+      "source": "Spearman, C. (1904). \"General intelligence,\" objectively determined and measured. American Journal of Psychology."
+    },
+    {
+      "claim": "Simple statistical rules predict outcomes as well as or better than expert judgment.",
+      "detail": "Meehl gathered the studies that compared clinicians' predictions with predictions from a formula using the same information. The formula matched or beat the experts in nearly every comparison. A meta-analysis of more than a hundred studies half a century later reached the same conclusion.",
+      "status": "robust",
+      "source": "Meehl, P. E. (1954). Clinical versus statistical prediction: A theoretical analysis and a review of the evidence. University of Minnesota Press."
+    },
+    {
+      "claim": "Typical psychology studies have been too small to detect the effects they look for.",
+      "detail": "Cohen worked out the statistical power of the studies in one year of a major journal. For effects of medium size, the average study had roughly an even chance of finding them. A review more than two decades later found no improvement.",
+      "status": "robust",
+      "source": "Cohen, J. (1962). The statistical power of abnormal-social psychological research: A review. Journal of Abnormal and Social Psychology."
+    },
+    {
+      "claim": "Unpublished null results distort the published record.",
+      "detail": "Rosenthal described the file drawer problem: studies that find no effect tend to stay unpublished, so the journals show a selected sample. He proposed a way to estimate how many hidden null results it would take to cancel a published effect. Later methods for detecting this bias build on the same concern.",
+      "status": "robust",
+      "source": "Rosenthal, R. (1979). The file drawer problem and tolerance for null results. Psychological Bulletin."
+    },
+    {
+      "claim": "Average scores on IQ tests rose through much of the twentieth century.",
+      "detail": "Flynn collected test data from 14 countries and found large gains from one generation to the next, strongest on tests of abstract reasoning. Because IQ is scored against norms, tests have to be re-normed regularly or scores drift upward.",
+      "status": "robust",
+      "note": "The causes are debated, and in several countries, Norway among them, the rise has stopped or reversed in recent cohorts.",
+      "source": "Flynn, J. R. (1987). Massive IQ gains in 14 nations: What IQ tests really measure. Psychological Bulletin."
+    },
+    {
+      "claim": "Different analysts can reach different conclusions from the same data.",
+      "detail": "Twenty-nine research teams were given one data set and one question: whether soccer referees give more red cards to players with darker skin. Their analysis choices varied widely. About two thirds of the teams found a significant effect and the rest did not.",
+      "status": "robust",
+      "source": "Silberzahn, R., et al. (2018). Many analysts, one data set: Making transparent how variations in analytic choices affect results. Advances in Methods and Practices in Psychological Science."
+    },
+    {
+      "claim": "Many scales used in research are reported with thin evidence that they measure what they claim.",
+      "detail": "The authors examined the scales used in a sample of articles from a leading journal. For many scales the only evidence offered was a single reliability figure, and a good number were made up for the study with no validation reported.",
+      "status": "robust",
+      "note": "The review covered one journal and one year, so the exact proportions should not be generalized.",
+      "source": "Flake, J. K., Pek, J., & Hehman, E. (2017). Construct validation in social and personality research: Current practice and recommendations. Social Psychological and Personality Science."
+    },
+    {
+      "claim": "Patterns found across a group can describe the individuals in it poorly.",
+      "detail": "Using six data sets in which people were measured many times, the authors compared variation between people with variation within each person over time. Individuals varied considerably more than the group-level results implied.",
+      "status": "mixed",
+      "note": "How much this limits group research depends on the topic and is still being worked out.",
+      "source": "Fisher, A. J., Medaglia, J. D., & Jeronimus, B. F. (2018). Lack of group-to-individual generalizability is a threat to human subjects research. Proceedings of the National Academy of Sciences."
+    }
+  ],
+  "people": [
+    {"name": "Francis Galton", "years": "1822-1911", "for": "Introduced correlation and the systematic measurement of individual differences, and also founded eugenics, a movement that did great harm."},
+    {"name": "Alfred Binet", "years": "1857-1911", "for": "Built, with Théodore Simon, the first practical intelligence test, meant to find schoolchildren who needed extra help."},
+    {"name": "Charles Spearman", "years": "1863-1945", "for": "Proposed general intelligence and laid the groundwork for factor analysis and reliability theory."},
+    {"name": "L. L. Thurstone", "years": "1887-1955", "for": "Developed multiple-factor analysis and methods for scaling attitudes."},
+    {"name": "Ronald Fisher", "years": "1890-1962", "for": "Created randomized experimental design and the analysis of variance used across the sciences."},
+    {"name": "Lee Cronbach", "years": "1916-2001", "for": "Gave the field coefficient alpha and, with Paul Meehl, the concept of construct validity."},
+    {"name": "Paul Meehl", "years": "1920-2003", "for": "Showed the strength of statistical prediction and criticized weak theory testing in psychology decades before the replication debate."},
+    {"name": "Jacob Cohen", "years": "1923-1998", "for": "Made power analysis and effect sizes part of everyday research practice."}
+  ],
+  "methods": [
+    "Randomized controlled experiments",
+    "Longitudinal and cross-sectional designs",
+    "Factor analysis and structural equation modeling",
+    "Item response theory",
+    "Multilevel models for repeated measurements",
+    "Meta-analysis and bias detection",
+    "Simulation studies"
+  ],
+  "use": [
+    {
+      "title": "Read a test score as a range",
+      "text": "Any score on a psychological test is an estimate with error around it. A result a few points above or below a cutoff could easily have landed on the other side on a different day. Good reports give a range, and it is reasonable to ask for one."
+    },
+    {
+      "title": "Expect extremes to drift back",
+      "text": "People tend to try a new remedy when things are at their worst, and the worst is usually followed by something milder anyway. Some of the improvement after any change is this natural drift. Judging a new habit over several weeks gives a fairer picture than judging it by the first good day."
+    },
+    {
+      "title": "Look for the comparison group",
+      "text": "A claim that something works needs to say compared with what. If the people who got the treatment were not compared with similar people who did not, the improvement may have come from time, attention or expectation."
+    },
+    {
+      "title": "Keep simple records",
+      "text": "Memory for how the last weeks have felt is colored by the present mood. A brief daily rating of mood or sleep gives a steadier picture and shows patterns that are hard to see from the inside."
+    }
+  ],
+  "related": {
+    "struggles": [],
+    "practices": ["mood-check-in"],
+    "therapies": [],
+    "grow": ["learning-how-to-learn"]
+  },
+  "reading": [
+    "Cohen, J. (1994). The earth is round (p < .05). American Psychologist.",
+    "Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin.",
+    "Borsboom, D. (2005). Measuring the mind: Conceptual issues in contemporary psychometrics. Cambridge University Press.",
+    "Cumming, G. (2012). Understanding the new statistics: Effect sizes, confidence intervals, and meta-analysis. Routledge.",
+    "Huff, D. (1954). How to lie with statistics. W. W. Norton."
+  ]
+}

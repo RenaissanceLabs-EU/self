@@ -1,0 +1,159 @@
+{
+  "code": "2400",
+  "name": "Animal Experimental & Comparative Psychology",
+  "short": "Learning and behavior across species",
+  "line": "This area studies how animals learn, behave and think, both to understand other species and to find principles that also hold for humans.",
+  "summary": [
+    "Much of what psychology knows about learning was first found in dogs, cats, rats and pigeons. Animal experimental psychology studies behavior under controlled conditions, where an animal's history and surroundings can be arranged precisely. Comparative psychology looks across species and asks which abilities are shared, which are special to one kind of animal, and how they evolved. Together they cover learning, motivation, social behavior and the question of what animals know.",
+    "Two traditions meet here. Laboratory researchers, starting with Ivan Pavlov and Edward Thorndike, used simple tasks to find general laws of learning. Ethologists such as Konrad Lorenz and Nikolaas Tinbergen watched animals in their natural settings and stressed behavior that each species is born prepared for. Modern work combines the two and adds careful tests of memory, planning and social understanding in apes, crows, dogs and many other animals.",
+    "The practical reach is wide. The principles of conditioning are the basis of exposure therapy for fears and of many methods for changing habits. Studies of infant monkeys changed how hospitals and orphanages care for children. Animal research also raises serious ethical questions, since some classic experiments caused real suffering, and findings in one species do not always carry over to another."
+  ],
+  "questions": [
+    "Which principles of learning hold across species, and where do they break down?",
+    "What do other animals understand about the minds of others?",
+    "How should researchers interpret animal behavior without reading human thoughts into it?",
+    "Do animals have culture, in the sense of traditions passed on by learning?",
+    "How well do findings from animal models carry over to human conditions?",
+    "What do humans owe the animals used in research?"
+  ],
+  "ideas": [
+    {
+      "name": "Classical conditioning",
+      "text": "When a neutral signal reliably comes before something important, the signal starts to trigger a response by itself. Pavlov's dogs salivated at a sound that had come before food. The same process ties places, smells and times of day to hunger, craving, calm or fear."
+    },
+    {
+      "name": "Operant conditioning",
+      "text": "Behavior that is followed by a good outcome becomes more frequent, and behavior that is followed by a bad outcome or by nothing becomes less frequent. Reinforcement works best when it comes soon after the action. Complex behavior can be built by rewarding small steps toward it, a method called shaping."
+    },
+    {
+      "name": "Schedules of reinforcement",
+      "text": "How often a reward comes matters as much as the reward itself. Behavior rewarded every time is learned fast and fades fast when rewards stop. Behavior rewarded unpredictably is very persistent, which helps explain the pull of slot machines and of checking a phone."
+    },
+    {
+      "name": "Extinction",
+      "text": "When a signal stops being followed by what it used to predict, the learned response weakens. The old learning is suppressed by new learning and stays in memory. This is why a fear or craving that has faded can come back after a break, in a new place, or under stress."
+    },
+    {
+      "name": "Prediction error",
+      "text": "Animals learn when what happens differs from what they expected. A fully predicted reward teaches nothing new, and a surprise teaches a lot. This idea, formalized by Robert Rescorla and Allan Wagner in 1972, links learning theory to later findings about dopamine."
+    },
+    {
+      "name": "Prepared learning",
+      "text": "Animals do not learn all associations with equal ease. Evolution has made some links easy to form, such as taste with nausea, and others hard. Each species comes ready to learn what mattered for its ancestors' survival."
+    },
+    {
+      "name": "Imprinting and sensitive periods",
+      "text": "Newly hatched geese follow and attach to the first moving object they see, normally the mother. This happens only within a short window after hatching. The finding introduced the idea that some learning depends on timing in development."
+    },
+    {
+      "name": "Tinbergen's four questions",
+      "text": "Any behavior can be explained in four ways: what triggers it now, how it developed in the individual, what it does for survival and reproduction, and how it evolved. The answers do not compete. Keeping them apart prevents many confused arguments about why animals, and people, do what they do."
+    },
+    {
+      "name": "Morgan's canon",
+      "text": "This rule, from 1894, says not to explain an animal's behavior by a complex mental ability if a simpler process would account for it. It guards against reading human thoughts into animals. Researchers now also warn against the opposite error of denying abilities that the evidence supports."
+    },
+    {
+      "name": "Social learning and animal culture",
+      "text": "Many animals learn by watching others. When a learned behavior spreads through a group and is passed down, different groups of the same species come to have different habits. Researchers call these traditions culture, and they have been documented in apes, whales and birds."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "A neutral signal that predicts food comes to trigger the response to food.",
+      "detail": "Pavlov measured salivation in dogs and found that a sound or light presented shortly before food came to produce salivation without it. He mapped how the response is acquired, how it fades when the food stops coming, and how it can return.",
+      "status": "robust",
+      "source": "Pavlov, I. P. (1927). Conditioned reflexes: An investigation of the physiological activity of the cerebral cortex. Oxford University Press."
+    },
+    {
+      "claim": "Actions followed by satisfying results are repeated (the law of effect).",
+      "detail": "Thorndike placed cats in boxes that opened when the animal pressed a lever or pulled a loop. Escape was slow and accidental at first and became quicker over repeated trials. He concluded that consequences gradually strengthen the actions that produce them.",
+      "status": "robust",
+      "source": "Thorndike, E. L. (1898). Animal intelligence: An experimental study of the associative processes in animals. Psychological Review Monograph Supplements."
+    },
+    {
+      "claim": "Some associations are learned far more easily than others.",
+      "detail": "Rats drank flavored water accompanied by lights and clicks, and were then either made ill or given a shock. Rats that became ill avoided the taste and ignored the lights and noise. Rats that were shocked avoided the lights and noise and kept drinking the flavor.",
+      "status": "robust",
+      "source": "Garcia, J., & Koelling, R. A. (1966). Relation of cue to consequence in avoidance learning. Psychonomic Science."
+    },
+    {
+      "claim": "Infant monkeys need comforting contact, beyond being fed.",
+      "detail": "Harlow raised infant rhesus monkeys with two artificial mothers, one of bare wire and one covered in soft cloth. The infants spent most of their time clinging to the cloth mother and ran to it when frightened, even when only the wire mother gave milk.",
+      "status": "robust",
+      "note": "The studies caused lasting distress to the animals and are central to debates about research ethics.",
+      "source": "Harlow, H. F. (1958). The nature of love. American Psychologist."
+    },
+    {
+      "claim": "Animals exposed to shocks they cannot control later fail to escape shocks they could avoid.",
+      "detail": "Dogs that had received unavoidable shocks were placed in a box where jumping a low barrier ended the shock. Many did not try. Dogs that had earlier been able to stop the shocks learned to escape quickly.",
+      "status": "mixed",
+      "note": "The effect is reliable, but its authors revised the explanation in 2016: passivity appears to be the default reaction to prolonged stress, and what is learned is the experience of control.",
+      "source": "Seligman, M. E. P., & Maier, S. F. (1967). Failure to escape traumatic shock. Journal of Experimental Psychology."
+    },
+    {
+      "claim": "Rats form mental maps of a place without being rewarded for it.",
+      "detail": "Rats allowed to wander a maze with no food showed little sign of learning. Once food was placed at the end, they ran the maze almost as well as rats rewarded from the start. They also chose sensible shortcuts when a familiar route was blocked.",
+      "status": "robust",
+      "source": "Tolman, E. C. (1948). Cognitive maps in rats and men. Psychological Review."
+    },
+    {
+      "claim": "Chimpanzees understand something of what others see and intend.",
+      "detail": "Premack and Woodruff showed a chimpanzee films of a person facing a problem, and she picked photographs showing the solution, which suggested she grasped the person's goal. Decades of later experiments indicate that apes track what others can see and are trying to do.",
+      "status": "mixed",
+      "note": "Whether apes understand that another individual can hold a false belief is still disputed, with eye-tracking studies since 2016 suggesting they may.",
+      "source": "Premack, D., & Woodruff, G. (1978). Does the chimpanzee have a theory of mind? Behavioral and Brain Sciences."
+    },
+    {
+      "claim": "Wild chimpanzee communities have distinct learned traditions.",
+      "detail": "Researchers pooled decades of field observations from long-term study sites across Africa. They identified dozens of behaviors, including ways of using tools and grooming, that were customary in some communities and absent in others, with no ecological reason for the difference.",
+      "status": "robust",
+      "source": "Whiten, A., et al. (1999). Cultures in chimpanzees. Nature."
+    }
+  ],
+  "people": [
+    {"name": "Ivan Pavlov", "years": "1849-1936", "for": "Discovered classical conditioning while studying digestion in dogs."},
+    {"name": "Edward Thorndike", "years": "1874-1949", "for": "Formulated the law of effect from his puzzle-box experiments with cats."},
+    {"name": "Edward Tolman", "years": "1886-1959", "for": "Showed that rats learn maps and expectations, bringing cognition into the study of animal learning."},
+    {"name": "B. F. Skinner", "years": "1904-1990", "for": "Worked out operant conditioning and schedules of reinforcement in rats and pigeons."},
+    {"name": "Konrad Lorenz", "years": "1903-1989", "for": "Described imprinting and helped found ethology, the study of animal behavior in natural settings."},
+    {"name": "Nikolaas Tinbergen", "years": "1907-1988", "for": "Set out the four questions that organize the study of behavior."},
+    {"name": "Harry Harlow", "years": "1905-1981", "for": "Demonstrated the need for contact comfort in infant monkeys."},
+    {"name": "Jane Goodall", "years": "1934-2025", "for": "Documented tool use and social life in wild chimpanzees over decades at Gombe."}
+  ],
+  "methods": [
+    "Conditioning experiments in operant chambers",
+    "Maze and spatial learning tasks",
+    "Field observation with systematic behavior records",
+    "Comparison of the same task across species",
+    "Animal models of human conditions",
+    "Looking-time and eye-tracking tests of animal cognition"
+  ],
+  "use": [
+    {
+      "title": "Reward the behavior soon and in small steps",
+      "text": "Consequences shape behavior best when they follow it closely. A new habit is easier to build by starting with a version small enough to succeed and marking each success right away, then raising the bar gradually."
+    },
+    {
+      "title": "Let fears fade through safe contact",
+      "text": "A learned fear weakens when the feared thing is met repeatedly and the expected harm does not come. Avoidance prevents this new learning. Because the old fear is suppressed and not erased, a return after a break is normal and responds to more practice."
+    },
+    {
+      "title": "Change the signals",
+      "text": "Cravings and routines are tied to cues such as a place, a time or a mood. Rearranging the surroundings so the cue is absent, or pairing the cue with a different action, is often easier than resisting once the urge has started."
+    }
+  ],
+  "related": {
+    "struggles": ["habits-and-cravings", "anxiety-and-worry", "panic"],
+    "practices": ["fear-ladder", "urge-surfing", "activity-plan"],
+    "therapies": ["exposure-therapy", "behavioral-activation", "cbt"],
+    "grow": ["habits", "courage"]
+  },
+  "reading": [
+    "Skinner, B. F. (1953). Science and human behavior. Macmillan.",
+    "Tinbergen, N. (1951). The study of instinct. Oxford University Press.",
+    "Goodall, J. (1971). In the shadow of man. Houghton Mifflin.",
+    "Shettleworth, S. J. (2010). Cognition, evolution, and behavior (2nd ed.). Oxford University Press.",
+    "de Waal, F. (2016). Are we smart enough to know how smart animals are? W. W. Norton."
+  ]
+}

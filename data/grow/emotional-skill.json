@@ -1,0 +1,84 @@
+{
+  "slug": "emotional-skill",
+  "title": "Emotional skill",
+  "line": "You can get better at knowing what you feel, letting it inform you, and choosing what to do with it.",
+  "what": [
+    "Emotions are fast signals about what matters to you. Fear says something may be a threat, anger says a line has been crossed, sadness says something is lost. Each comes with changes in the body and an urge to act. Emotional skill is being able to notice the signal, name it accurately, work out whether it fits the facts, and then decide how to respond. Getting rid of feelings is not the aim.",
+    "People differ a lot in this, and it can be learned at any age. The payoff shows up everywhere. You recover from upsets sooner, you make fewer decisions you regret, and people around you find you easier to be close to. Much of it comes down to a short pause between the feeling and the action."
+  ],
+  "science": [
+    {
+      "claim": "Rethinking a situation works better than holding the feeling in",
+      "detail": "People who habitually reinterpret upsetting situations report more positive emotion and closer relationships than people who habitually hide what they feel. In experiments, hiding emotion leaves the feeling in place and raises bodily strain. Reinterpreting is not always best, though. It helps less when emotion is very intense or when the situation can and should be changed.",
+      "status": "robust",
+      "source": "Gross, J. J., & John, O. P. (2003). Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Putting a feeling into words turns it down a little",
+      "detail": "In brain imaging and laboratory studies, naming the emotion shown in an upsetting image reduced activity in the amygdala and lowered reported distress compared with other tasks. The effect is reliable in the laboratory and modest in size. How much it helps in daily life has been studied less.",
+      "status": "mixed",
+      "source": "Lieberman, M. D., Eisenberger, N. I., Crockett, M. J., Tom, S. M., Pfeifer, J. H., & Way, B. M. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science."
+    },
+    {
+      "claim": "People who make finer distinctions between feelings cope better",
+      "detail": "People who describe their negative feelings in specific terms, telling apart irritated, disappointed and ashamed, tend to drink less when stressed, lash out less and show fewer symptoms than people who just feel bad. The evidence is mostly correlational, so it is not yet clear that training this skill causes the benefits.",
+      "status": "mixed",
+      "source": "Kashdan, T. B., Barrett, L. F., & McKnight, P. E. (2015). Unpacking emotion differentiation: Transforming unpleasant experience by perceiving distinctions in negativity. Current Directions in Psychological Science."
+    },
+    {
+      "claim": "Venting anger does not release it",
+      "detail": "In an experiment, angered participants who hit a punching bag while thinking about the person who had provoked them ended up angrier and more aggressive than those who sat quietly. The idea that anger must be let out physically has not been supported. Calming the body works better.",
+      "status": "robust",
+      "source": "Bushman, B. J. (2002). Does venting anger feed or extinguish the flame? Catharsis, rumination, distraction, anger, and aggressive responding. Personality and Social Psychology Bulletin."
+    },
+    {
+      "claim": "No single strategy is best, and flexibility matters",
+      "detail": "Researchers increasingly find that well-adjusted people use different strategies depending on the situation and switch when one is not working. Distraction can be the right choice in a crisis and a poor one as a daily habit. This is a newer line of work with less evidence than the older findings.",
+      "status": "mixed",
+      "source": "Bonanno, G. A., & Burton, C. L. (2013). Regulatory flexibility: An individual differences perspective on coping and emotion regulation. Perspectives on Psychological Science."
+    }
+  ],
+  "do": [
+    {
+      "title": "Name it precisely",
+      "text": "When you notice a shift in mood, look for the exact word. Go past bad or stressed to something like let down, embarrassed, jealous or overwhelmed. Naming it in a full sentence, even silently, gives you a little distance.",
+      "practice": "name-the-feeling"
+    },
+    {
+      "title": "Find it in your body",
+      "text": "Emotions show up as sensations before they become thoughts. Notice your jaw, chest, stomach and hands a few times a day. With practice you will catch feelings earlier, while they are still small.",
+      "practice": "mood-check-in"
+    },
+    {
+      "title": "Ask whether it fits the facts",
+      "text": "Write down what happened in plain terms, then what you told yourself about it. Check whether another reading is at least as likely. If the feeling fits the facts, treat it as information and act on the problem.",
+      "practice": "thought-record"
+    },
+    {
+      "title": "Lower the heat before you decide",
+      "text": "When emotion is very strong, thinking clearly is hard. Slow your breathing with a longer out-breath for a few minutes, or step outside. Come back to the decision when your body has settled.",
+      "practice": "slow-breathing"
+    },
+    {
+      "title": "Do the opposite when the urge is unhelpful",
+      "text": "Each emotion pushes toward an action. If acting on it would make things worse, deliberately do the reverse. Approach what you want to avoid when the fear is unfounded, or speak gently when you want to attack.",
+      "practice": "opposite-action"
+    }
+  ],
+  "watch_out": [
+    "Treating regulation as suppression. If you are aiming never to feel angry or sad, you are working against the signals you need.",
+    "Analyzing a feeling for hours. Going over and over why you feel something is rumination and tends to keep the mood going. Name it, check it, then act or let it pass.",
+    "Trying to reason while flooded. When your body is at full alarm, calm the body first and think afterward."
+  ],
+  "struggles": ["anger", "rumination", "anxiety-and-worry", "shame-and-self-criticism", "relationships-and-attachment"],
+  "areas": ["2300", "3100"],
+  "film": "emotion-regulation",
+  "sources": [
+    "Gross, J. J., & John, O. P. (2003). Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being. Journal of Personality and Social Psychology.",
+    "Lieberman, M. D., Eisenberger, N. I., Crockett, M. J., Tom, S. M., Pfeifer, J. H., & Way, B. M. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science.",
+    "Kashdan, T. B., Barrett, L. F., & McKnight, P. E. (2015). Unpacking emotion differentiation: Transforming unpleasant experience by perceiving distinctions in negativity. Current Directions in Psychological Science.",
+    "Bushman, B. J. (2002). Does venting anger feed or extinguish the flame? Catharsis, rumination, distraction, anger, and aggressive responding. Personality and Social Psychology Bulletin.",
+    "Bonanno, G. A., & Burton, C. L. (2013). Regulatory flexibility: An individual differences perspective on coping and emotion regulation. Perspectives on Psychological Science.",
+    "Linehan, M. M. (2015). DBT Skills Training Manual (2nd ed.). Guilford Press."
+  ]
+}

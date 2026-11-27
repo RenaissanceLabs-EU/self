@@ -1,0 +1,42 @@
+{
+  "slug": "cbt-for-insomnia",
+  "name": "Cognitive behavioral therapy for insomnia",
+  "abbr": "CBT-I",
+  "line": "Chronic insomnia is kept going by the things people do to cope with it, and changing those habits lets sleep recover.",
+  "idea": [
+    "A stretch of bad sleep usually has a trigger, such as stress, illness or a new baby. In most people sleep returns when the trigger passes. Chronic insomnia develops when the ways of coping take over as the cause. The person goes to bed early to catch up, lies in late and naps. Each of these lowers the body's built-up need for sleep, so the next night is lighter and more broken.",
+    "Meanwhile the bed changes meaning. After many nights of lying awake, bed becomes a place of frustration and clock-watching. Some people feel sleepy on the sofa and wide awake the moment they lie down. Worry about not sleeping, and about how tomorrow will go, adds alertness at exactly the wrong time.",
+    "CBT-I works on each of these. It squeezes sleep into a shorter and steadier window so that sleep pressure builds, and it rebuilds the link between bed and sleep. It also takes the fear out of a bad night. Things often get a little harder in the first week or two before they get better."
+  ],
+  "room": [
+    "The person keeps a sleep diary throughout. Each session starts by working out from it how much of the time in bed was spent asleep.",
+    "A sleep window is set, close to the hours the person is sleeping at present, with a fixed rising time every day. As sleep fills the window, the window is lengthened step by step.",
+    "Stimulus control rules rebuild the bed-sleep link: go to bed only when sleepy, get up and leave the bedroom when unable to sleep, and keep the bed for sleep and sex.",
+    "Beliefs that feed the problem are examined, such as needing eight hours to function, or that one bad night will wreck the next day.",
+    "A wind-down routine and relaxation methods help lower arousal in the evening. Worry is given a set time earlier in the day.",
+    "The last session covers how to respond to a future bad patch so it does not grow into a new round of insomnia."
+  ],
+  "for": [
+    "Chronic insomnia: trouble falling asleep, staying asleep, or waking too early",
+    "Insomnia alongside depression or anxiety",
+    "Insomnia alongside chronic pain or other illness",
+    "Insomnia in later life",
+    "People who want to rely less on sleeping pills, together with their doctor"
+  ],
+  "evidence": [
+    "The evidence is strong. Meta-analyses of randomized trials show that people fall asleep faster, spend less time awake in the night and rate their sleep as better, and the gains last after treatment ends. The American College of Physicians and European sleep societies recommend it as the first treatment for chronic insomnia. Digital and group versions also work, with somewhat smaller effects than face-to-face treatment.",
+    "The time-in-bed restriction and the stimulus control rules appear to do most of the work. Sleep hygiene advice on its own has little effect. Restricting time in bed causes daytime sleepiness at first, so it needs care in people who drive for a living, and it is adjusted for people with bipolar disorder or epilepsy. Access to trained therapists is limited in many places."
+  ],
+  "length": "Usually 4 to 8 sessions, weekly or every other week.",
+  "origins": "Richard Bootzin introduced stimulus control in 1972 and Arthur Spielman introduced sleep restriction in 1987. Charles Morin and others combined the parts into one treatment.",
+  "struggles": ["sleep", "anxiety-and-worry", "rumination", "low-mood"],
+  "practices": ["sleep-window", "muscle-relaxation", "worry-time", "body-scan"],
+  "areas": ["3300"],
+  "sources": [
+    "Bootzin, R. R. (1972). Stimulus control treatment for insomnia. Proceedings of the American Psychological Association.",
+    "Spielman, A. J., Saskin, P., & Thorpy, M. J. (1987). Treatment of chronic insomnia by restriction of time in bed. Sleep.",
+    "Trauer, J. M., Qian, M. Y., Doyle, J. S., Rajaratnam, S. M. W., & Cunnington, D. (2015). Cognitive behavioral therapy for chronic insomnia: A systematic review and meta-analysis. Annals of Internal Medicine.",
+    "Qaseem, A., Kansagara, D., Forciea, M. A., Cooke, M., & Denberg, T. D. (2016). Management of chronic insomnia disorder in adults: A clinical practice guideline from the American College of Physicians. Annals of Internal Medicine.",
+    "Morin, C. M., & Espie, C. A. (2003). Insomnia: A Clinical Guide to Assessment and Treatment. Springer."
+  ]
+}

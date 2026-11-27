@@ -1,0 +1,51 @@
+{
+  "slug": "social-anxiety",
+  "title": "Social anxiety",
+  "line": "Around other people you feel watched and judged, and afterwards you replay everything you said.",
+  "feels": [
+    "Dreading a meeting or a party for days beforehand",
+    "Blushing, sweating, shaking or a blank mind when attention turns to you",
+    "Watching yourself from the outside while you are talking",
+    "Rehearsing sentences before saying them, or staying quiet",
+    "Going over the conversation afterwards and finding every flaw",
+    "Turning down invitations and feeling both relief and regret"
+  ],
+  "sense": [
+    "Humans survive in groups, so the mind treats the risk of being judged or excluded as a real threat. Some nervousness before speaking up or meeting new people is nearly universal, and it shows that belonging matters to you. In social anxiety this alarm is set too sensitively. Ordinary situations are read as tests that you are about to fail in front of everyone.",
+    "David Clark and Adrian Wells described what happens next. When you enter a feared situation, your attention turns inward. You monitor your voice, your face and your hands, and you build a picture of how you must look from how you feel. Because you feel anxious, the picture is of someone visibly anxious and awkward. You take that inner image as fact, and you miss the friendly or neutral faces in front of you.",
+    "To prevent the feared outcome you use safety behaviors, such as avoiding eye contact, gripping a glass, speaking little or planning every sentence. They are meant to help. They also keep your attention on yourself, can make you seem distant, and stop you from finding out that things would have gone fine without them. Afterwards the mind reviews the event through the same harsh lens and files it as another failure."
+  ],
+  "loop": [
+    {"label": "Social situation", "text": "You are about to speak in a meeting, join a group or eat in front of others.", "practice": null},
+    {"label": "Prediction", "text": "Your mind tells you that you will blush, go blank or say something stupid, and that people will think less of you.", "practice": "thought-record"},
+    {"label": "Attention turns inward", "text": "You watch your own body and voice and picture how bad you must look.", "practice": null},
+    {"label": "Safety behaviors", "text": "You avoid eye contact, rehearse, stay quiet or leave early.", "practice": "fear-ladder"},
+    {"label": "Harsh review", "text": "Afterwards you replay the worst moments and conclude that it went badly.", "practice": "self-compassion-break"}
+  ],
+  "helps": [
+    {"title": "Turn your attention outward", "text": "In your next conversation, put your attention on the other person: the color of their eyes, the exact words they use, what they seem to feel. Each time attention slides back to yourself, move it out again. Most people find that anxiety drops and the conversation gets easier.", "practice": null},
+    {"title": "Write the prediction and check it", "text": "Before a situation, write down exactly what you fear will happen and how likely it seems. Afterwards, write what did happen, using only what you saw and heard. Over several rounds the gap between prediction and outcome becomes hard to ignore.", "practice": "thought-record"},
+    {"title": "Drop one safety behavior", "text": "Pick one thing you do to hide anxiety, such as holding your cup with both hands or planning each sentence. Go without it in one easy situation and see what changes. People often come across as warmer without these habits.", "practice": "fear-ladder"},
+    {"title": "Build a ladder", "text": "List social situations from mildly to very uncomfortable. Start near the bottom, for example by asking a shop assistant a question, and repeat each step until it gets easier before you move up.", "practice": "fear-ladder"},
+    {"title": "Cut the review short", "text": "When the replay starts after an event, notice it and name it as the post-mortem. Write down two things that went acceptably, then move to another activity. Going over it longer adds no new information.", "practice": "self-compassion-break"},
+    {"title": "Remember how little others notice", "text": "Research on the spotlight effect shows that people overestimate how much others notice their appearance and slips. Most people in the room are busy with their own concerns.", "practice": null}
+  ],
+  "someone": [
+    "Do not push them into the spotlight or point out that they are blushing or quiet. Invite them along, make it easy to say yes, and stay near at the start. Small gatherings and activities with a shared task are easier than open-ended mingling.",
+    "Avoid speaking for them or helping them dodge everything they fear, since that keeps the problem in place. Notice the steps they take and say so, without making a show of it."
+  ],
+  "more_help": [
+    "See a professional if fear of being judged keeps you from studying, working, dating or making friends, or if you rely on alcohol to get through social events. Social anxiety usually starts in the teenage years and tends to last without treatment, so it is worth seeking help even if it feels like part of your personality.",
+    "Individual cognitive behavioral therapy based on the Clark and Wells model has the strongest evidence. It includes experiments with dropping safety behaviors, shifting attention outward, and video feedback that lets you compare your inner image with how you really come across. Exposure-based therapy and acceptance and commitment therapy are also supported. Medication exists and is a decision to take with a doctor."
+  ],
+  "therapies": ["cbt", "exposure-therapy", "act", "compassion-focused-therapy"],
+  "grow": ["courage", "secure-relationships", "self-compassion"],
+  "areas": ["3200", "3000", "3300"],
+  "film": "fool",
+  "sources": [
+    "Clark, D. M., & Wells, A. (1995). A cognitive model of social phobia. In R. G. Heimberg, M. R. Liebowitz, D. A. Hope, & F. R. Schneier (Eds.), Social phobia: Diagnosis, assessment, and treatment. Guilford Press.",
+    "Rapee, R. M., & Heimberg, R. G. (1997). A cognitive-behavioral model of anxiety in social phobia. Behaviour Research and Therapy.",
+    "Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). The spotlight effect in social judgment: An egocentric bias in estimates of the salience of one's own actions and appearance. Journal of Personality and Social Psychology.",
+    "Mayo-Wilson, E., Dias, S., Mavranezouli, I., et al. (2014). Psychological and pharmacological interventions for social anxiety disorder in adults: A systematic review and network meta-analysis. The Lancet Psychiatry."
+  ]
+}

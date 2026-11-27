@@ -1,0 +1,119 @@
+{
+  "slug": "other-minds",
+  "how": [
+    "You never observe another person's thoughts. You see a face, hear a tone, read a message, and from that your mind builds a working picture of what they know, want and feel. Psychologists call this theory of mind, or mentalizing. It runs fast and mostly without effort. It is how you tell a joke from an insult, how you explain something to a beginner, and how you know that a friend's 'I'm fine' means the opposite.",
+    "The picture is built from two sources. One is evidence about the other person: their expression, their words, what you know of their history. The other is yourself. Where the evidence runs out, you start from what you would think or feel in their place and adjust from there, and the adjustment is usually too small. So you assume that others know what you know, notice what you notice and can see what you feel, more than they do.",
+    "Say you give a short presentation and your voice shakes at the start. Afterward you are sure the whole room saw how nervous you were. In fact your racing heart was available only to you, and most of the audience was thinking about the content or about their own turn to speak. The colleague who looked stern was concentrating. You read your own inner state into their faces and took the result for an observation.",
+    "Mentalizing also depends on the state you are in. When you are calm you can hold your picture of someone as a guess and stay curious about what is going on for them. When you are frightened, angry or ashamed, that flexibility drops. The guess hardens into certainty, usually in the direction of the fear: they despise me, they did it on purpose. Peter Fonagy and his colleagues, who built a therapy around this, describe mentalizing as a capacity that goes offline under high arousal, most easily with the people you are closest to."
+  ],
+  "ideas": [
+    {
+      "name": "Theory of mind",
+      "text": "This is the understanding that other people have beliefs, wishes and knowledge of their own, which can differ from yours and from the facts. It lets you predict what someone will do from what they think is true. Teaching, lying, joking and keeping a surprise all depend on it."
+    },
+    {
+      "name": "Two parts of empathy",
+      "text": "Feeling something of what another person feels is affective empathy. Working out what they feel and why is cognitive empathy. The two can come apart: you can understand someone without being moved, or be flooded by their distress without understanding it. Being flooded tends to make people turn away, so warm concern helps the other person more than matching their pain does."
+    },
+    {
+      "name": "Starting from yourself",
+      "text": "The default method for guessing another mind is to consult your own and correct for the differences. The correction takes effort and stops early, especially when you are rushed or tired. The result is a steady lean toward assuming others see things as you do."
+    },
+    {
+      "name": "The illusion of transparency",
+      "text": "Your own feelings are so loud to you that it seems they must show. People consistently overestimate how visible their nervousness, lies and private reactions are to others. Most of what you feel stays inside unless you say it."
+    },
+    {
+      "name": "The curse of knowledge",
+      "text": "Once you know something, it is hard to imagine not knowing it. In a well-known demonstration, people who tapped out the rhythm of a familiar song expected listeners to name it far more often than listeners could, because the tappers heard the tune in their heads. The same thing makes experts poor explainers and makes your own hints seem obvious."
+    },
+    {
+      "name": "Mentalizing under stress",
+      "text": "Holding another person's mind in mind takes a settled state. With rising arousal you fall back on fast, fixed readings, and the other person becomes simply hostile or simply uncaring. The capacity comes back when you calm down, which is why a pause is often worth more than another sentence."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Around age four, children grasp that someone can hold a false belief",
+      "detail": "Children watch a character put chocolate in one place and leave, and the chocolate is moved while he is away. Asked where he will look for it, most three-year-olds point to where it now is, and most five-year-olds point to where he left it. A later meta-analysis of many such studies across countries confirmed the shift during the preschool years.",
+      "status": "robust",
+      "source": "Wellman, H. M., Cross, D., & Watson, J. (2001). Meta-analysis of theory-of-mind development: The truth about false belief. Child Development."
+    },
+    {
+      "claim": "Infants may track false beliefs long before they can answer questions",
+      "detail": "Fifteen-month-olds watched an adult who had not seen a toy being moved. They looked longer when she reached to where the toy really was than when she reached to where she had last seen it, as if they expected her to act on her outdated belief.",
+      "status": "contested",
+      "note": "Several later attempts to reproduce infant results of this kind have failed or found weaker effects, and researchers disagree about whether the looking patterns show an understanding of beliefs or something simpler.",
+      "source": "Onishi, K. H., & Baillargeon, R. (2005). Do 15-month-old infants understand false beliefs? Science."
+    },
+    {
+      "claim": "People overestimate how much their inner states show",
+      "detail": "Participants told lies, or tasted an unpleasant drink while keeping a straight face, and then estimated how many observers could tell. They reliably guessed that more observers had seen through them than was the case.",
+      "status": "robust",
+      "source": "Gilovich, T., Savitsky, K., & Medvec, V. H. (1998). The illusion of transparency: Biased assessments of others' ability to read one's emotional states. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Imagining someone's view does not make you more accurate, and asking does",
+      "detail": "Across a long series of experiments, people who were told to take another person's perspective before predicting their feelings or preferences were no more accurate than people given no instruction. Accuracy rose when they were allowed to ask the person.",
+      "status": "mixed",
+      "note": "This comes from one large set of experiments by one research group, and independent replication is still limited.",
+      "source": "Eyal, T., Steffel, M., & Epley, N. (2018). Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Watching a loved one in pain engages part of your own pain response",
+      "detail": "Women were scanned while they received a painful stimulus to the hand, and while a signal showed that their partner, sitting beside them, was receiving it. Regions tied to the unpleasantness of pain were active in both cases. Regions that register the bodily sensation were active only when they were hurt themselves.",
+      "status": "robust",
+      "note": "Overlap in a brain scan does not show that the two experiences are the same process.",
+      "source": "Singer, T., Seymour, B., O'Doherty, J., Kaube, H., Dolan, R. J., & Frith, C. D. (2004). Empathy for pain involves the affective but not sensory components of pain. Science."
+    },
+    {
+      "claim": "Mirror neurons exist in monkeys, and their role in human empathy is unproven",
+      "detail": "Cells in the premotor cortex of macaque monkeys fire both when the monkey grasps an object and when it watches someone else grasp it. That recording result is solid. It was then widely proposed that such cells explain human empathy, imitation, language and autism.",
+      "status": "contested",
+      "note": "The broad claims rest on thin evidence. Direct recordings in humans are few, and people with damage to the relevant motor areas can still understand the actions of others.",
+      "source": "Rizzolatti, G., & Craighero, L. (2004). The mirror-neuron system. Annual Review of Neuroscience."
+    }
+  ],
+  "brain": [
+    "Thinking about what another person believes reliably engages a group of regions that includes the junction of the temporal and parietal lobes and the middle surface of the prefrontal cortex. Sharing another person's feeling engages partly different areas, among them the anterior insula and the anterior cingulate. That fits the everyday observation that understanding someone and feeling with them are separate abilities. These regions work as networks and each takes part in other functions too, so none of them is a mind-reading module.",
+    "Strong stress shifts the brain toward fast, habitual responses and weakens the slower prefrontal processes that flexible thinking relies on. This is consistent with the loss of mentalizing when you are upset, though the details in people are still being worked out."
+  ],
+  "life": [
+    "Before their first birthday babies follow another person's gaze and point to share interest. Around four, most children pass false-belief tests, and children whose families talk a lot about feelings and reasons tend to get there earlier. Development continues for years after that: sarcasm, white lies and what one person thinks about what another person thinks keep improving into adolescence. In later life, scores on demanding laboratory tests drop somewhat, while reading familiar people in everyday situations often holds up well.",
+    "People differ in this ability throughout life. Autistic people often do less well on standard theory-of-mind tests, a finding that goes back to the 1980s. More recent work adds that non-autistic people are also poor at reading autistic people, which suggests that part of the difficulty lies in the mismatch between two kinds of mind and belongs to both sides."
+  ],
+  "myths": [
+    {
+      "myth": "I can tell what people think of me.",
+      "truth": "Accuracy at reading thoughts is modest, even between partners of many years. In studies of couples, confidence in reading the other person grows with time together much more than accuracy does."
+    },
+    {
+      "myth": "People can see how nervous I am.",
+      "truth": "Observers pick up far less of your inner state than you expect. What feels like a pounding, visible panic usually shows as a slight tension, if it shows at all."
+    },
+    {
+      "myth": "Mirror neurons are why we have empathy.",
+      "truth": "Mirror neurons were found in monkeys performing and watching hand actions. The step from there to human empathy was a hypothesis that became popular before it was tested, and the evidence for it remains weak."
+    },
+    {
+      "myth": "Empathy means feeling exactly what the other person feels.",
+      "truth": "Empathy has a feeling part and an understanding part, and you can be good at one without the other. Taking on someone's distress in full tends to make you want to escape it. Staying steady and concerned is more use to them."
+    }
+  ],
+  "notice": [
+    "You are sure what someone thinks of you, and you have not asked.",
+    "You explain something and feel irritated that the other person does not see what seems obvious.",
+    "You reread a short message, searching for the tone behind it.",
+    "You assume your nervousness, boredom or hurt is plain on your face.",
+    "In an argument you can think of only one reason the other person could have acted as they did.",
+    "You wince when someone near you stubs a toe."
+  ],
+  "with_others": [
+    "When two people talk, two models are running: your picture of them and their picture of you, each containing a guess about what the other thinks. Many misunderstandings in couples, families and teams are two guesses passing each other unchecked. He goes quiet because he is tired, she reads the quiet as anger and goes quiet too, and he takes her silence as proof that something is wrong. It helps to say your guess out loud as a guess and ask whether it is right. People who feel accurately understood tend to calm down, and once calmer they are better able to think about your mind in return."
+  ],
+  "reading": [
+    "Epley, N. (2014). Mindwise: How We Understand What Others Think, Believe, Feel, and Want. Knopf.",
+    "Zaki, J. (2019). The War for Kindness: Building Empathy in a Fractured World. Crown.",
+    "Hickok, G. (2014). The Myth of Mirror Neurons: The Real Neuroscience of Communication and Cognition. W. W. Norton."
+  ]
+}

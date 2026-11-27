@@ -1,0 +1,41 @@
+{
+  "slug": "motivational-interviewing",
+  "name": "Motivational interviewing",
+  "abbr": "MI",
+  "line": "People are more likely to change when they hear their own reasons for it spoken aloud than when someone else argues the case.",
+  "idea": [
+    "Most people who drink too much, smoke, or skip their medication already know the arguments for changing. They also have reasons to stay as they are. Motivational interviewing treats this mixed state, ambivalence, as a normal part of change. It is not read as denial or weakness.",
+    "When a helper pushes one side of the ambivalence, the person tends to defend the other. Told 'you really must cut down', they answer 'it is not that bad'. The more they say this out loud, the more they believe it. Miller and Rollnick call the helper's urge to correct and persuade the righting reflex. It usually backfires.",
+    "MI turns this around. The practitioner asks and listens in a way that draws out the person's own reasons, hopes and confidence, and reflects them back. Research on session recordings shows that the more a person voices arguments for change, the more likely change becomes. The decision stays with the person throughout."
+  ],
+  "room": [
+    "The practitioner asks open questions and listens far more than they talk. Advice is given only with permission.",
+    "Much of what the practitioner says is reflection: saying back the meaning of what the person said, often a little more clearly than they put it.",
+    "The practitioner listens for statements that lean toward change, such as wishes or worries about the current path, and asks the person to say more about them.",
+    "Reasons for staying the same are heard and acknowledged without argument.",
+    "Simple scaling questions are common, for example how important a change is from 0 to 10, followed by why the number is not lower.",
+    "When the person is ready, the conversation moves to a concrete plan that they design themselves, with small first steps."
+  ],
+  "for": [
+    "Alcohol and drug problems",
+    "Smoking",
+    "Health behaviors such as medication use, diet and physical activity",
+    "Gambling",
+    "Preparing someone for another treatment they feel unsure about"
+  ],
+  "evidence": [
+    "MI has been tested in hundreds of trials. Meta-analyses find small to moderate benefits compared with no treatment or simple advice, most clearly for alcohol and drug use. Compared with other active treatments it does about equally well, often in fewer sessions.",
+    "Results vary a good deal between studies and between practitioners, and effects can fade over time. MI is hard to do well, and a short workshop without feedback on real sessions rarely produces skilled practice. It is a way of starting change and is often combined with other treatment."
+  ],
+  "length": "Often one to four sessions, or used as a conversational style within a longer treatment.",
+  "origins": "William Miller first described it in 1983 from his work with people with alcohol problems. He developed it further with Stephen Rollnick, and their first book appeared in 1991.",
+  "struggles": ["habits-and-cravings", "procrastination"],
+  "practices": ["values-compass", "if-then-plans", "urge-surfing"],
+  "areas": ["3300"],
+  "sources": [
+    "Miller, W. R. (1983). Motivational interviewing with problem drinkers. Behavioural Psychotherapy.",
+    "Miller, W. R., & Rollnick, S. (2013). Motivational Interviewing: Helping People Change (3rd ed.). Guilford Press.",
+    "Hettema, J., Steele, J., & Miller, W. R. (2005). Motivational interviewing. Annual Review of Clinical Psychology.",
+    "Lundahl, B. W., Kunz, C., Brownell, C., Tollefson, D., & Burke, B. L. (2010). A meta-analysis of motivational interviewing: Twenty-five years of empirical studies. Research on Social Work Practice."
+  ]
+}

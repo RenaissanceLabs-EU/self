@@ -1,0 +1,42 @@
+{
+  "slug": "act",
+  "name": "Acceptance and commitment therapy",
+  "abbr": "ACT",
+  "line": "Pain is part of a full life, and the struggle to get rid of it often costs more than the pain itself.",
+  "idea": [
+    "ACT holds that painful thoughts and feelings are a normal part of being human. A mind that can plan and remember can also worry, compare and replay old hurts. Trouble starts when a person spends their days trying not to feel something. They skip the party to avoid anxiety, stay busy to avoid grief, or argue for hours with their own thoughts. The feeling often grows, and life gets organized around avoiding it.",
+    "A second source of trouble is taking thoughts literally. 'I am a failure' is treated as a fact about the world instead of a sentence the mind produced. ACT calls this fusion. The therapy teaches ways of stepping back and seeing a thought as a thought, without needing to win the argument or make it go away.",
+    "The aim is psychological flexibility: being able to have difficult inner experiences and still move toward what matters. Symptom relief often follows, though ACT treats it as a side effect. The measure of progress is whether the person's days look more like the life they would choose."
+  ],
+  "room": [
+    "The therapist asks what the person has tried in order to control or escape their feelings, and how each attempt has worked over time.",
+    "Values are clarified in concrete terms: what kind of partner, parent, friend or colleague the person wants to be, and what they would do with their time if the anxiety or sadness were not in charge.",
+    "Short exercises in session build the skill of noticing thoughts without obeying them, such as repeating a harsh word until it loses its grip, or picturing thoughts as leaves floating past on a stream.",
+    "The person practices making room for a feeling in the body, describing where it sits and letting it be there while they keep doing something that matters.",
+    "Metaphors and brief mindfulness exercises carry much of the teaching. ACT relies less on worksheets about whether a thought is true.",
+    "Each session ends with a small committed action for the week, linked to a value, with a plan for the discomfort that will show up along the way."
+  ],
+  "for": [
+    "Anxiety disorders",
+    "Depression",
+    "Chronic pain",
+    "Obsessive-compulsive disorder",
+    "Stress and burnout at work",
+    "Living with long-term illness"
+  ],
+  "evidence": [
+    "Several hundred randomized trials now exist. Reviews find that ACT does better than waiting lists and usual care, and about as well as established treatments such as CBT for anxiety and depression. Evidence for chronic pain is fairly good, and ACT is a recognized option there.",
+    "Critics have pointed out that many trials were small or had weak comparison groups, and that ACT has not been shown to beat standard CBT. A fair summary is that it is a sound alternative, with no clear advantage on average."
+  ],
+  "length": "Often 8 to 16 weekly sessions, individually or in a group; shorter formats and self-help versions are also used.",
+  "origins": "Steven Hayes developed ACT in the 1980s with Kirk Strosahl and Kelly Wilson. Their first full book on it appeared in 1999.",
+  "struggles": ["anxiety-and-worry", "low-mood", "rumination", "obsessions-and-compulsions", "burnout", "perfectionism", "habits-and-cravings"],
+  "practices": ["leaves-on-a-stream", "values-compass", "urge-surfing", "breathing-space"],
+  "areas": ["3300"],
+  "sources": [
+    "Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (1999). Acceptance and Commitment Therapy: An Experiential Approach to Behavior Change. Guilford Press.",
+    "A-Tjak, J. G. L., Davis, M. L., Morina, N., Powers, M. B., Smits, J. A. J., & Emmelkamp, P. M. G. (2015). A meta-analysis of the efficacy of acceptance and commitment therapy for clinically relevant mental and physical health problems. Psychotherapy and Psychosomatics.",
+    "Gloster, A. T., Walder, N., Levin, M. E., Twohig, M. P., & Karekla, M. (2020). The empirical status of acceptance and commitment therapy: A review of meta-analyses. Journal of Contextual Behavioral Science.",
+    "Öst, L.-G. (2014). The efficacy of Acceptance and Commitment Therapy: An updated systematic review and meta-analysis. Behaviour Research and Therapy."
+  ]
+}

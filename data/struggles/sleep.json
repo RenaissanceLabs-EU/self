@@ -1,0 +1,53 @@
+{
+  "slug": "sleep",
+  "title": "Sleep",
+  "line": "You are exhausted all day, and then you lie awake at night watching the clock.",
+  "feels": [
+    "Lying awake for a long time before sleep comes",
+    "Waking at three or four in the morning with a busy mind",
+    "Counting the hours left until the alarm",
+    "Dreading bedtime as the evening goes on",
+    "Feeling sleepy on the sofa and wide awake the moment you get into bed",
+    "Dragging through the day and worrying about how you will cope"
+  ],
+  "sense": [
+    "Sleep is controlled by two systems. One is sleep pressure, which builds the longer you are awake. The other is the body clock, which sets when you feel alert and when you feel sleepy across twenty-four hours. A third factor can override both: arousal. A brain that senses threat stays awake, which was useful when the threats were predators. A hard week or a new baby can disturb anyone's sleep for a while.",
+    "Arthur Spielman's model explains how a short spell of bad sleep turns into long-term insomnia. Some people are more prone to it than others. Something then sets it off, such as stress or illness. What keeps it going afterwards is usually what people do to cope: going to bed early, sleeping in, napping, lying in bed trying hard to sleep.",
+    "Those steps are sensible attempts to catch up. They also lower sleep pressure and spread sleep thin across too many hours in bed. Meanwhile the bed becomes a place where you lie awake and worry, so your brain starts to link it with being alert. Sleep is one of the few things that gets harder the more effort you put in, which is why treatment aims at the habits around sleep."
+  ],
+  "loop": [
+    {"label": "A bad night", "text": "You sleep poorly and feel worn out the next day.", "practice": null},
+    {"label": "Worry about sleep", "text": "You start to fear the next night and what tiredness will do to you.", "practice": "worry-time"},
+    {"label": "Catching up", "text": "You go to bed early, sleep in or nap, which lowers your sleep pressure for the coming night.", "practice": "sleep-window"},
+    {"label": "Awake in bed", "text": "You lie there trying to sleep, and your brain learns that bed is a place for being awake.", "practice": "sleep-window"},
+    {"label": "Tense and alert", "text": "Effort and clock-watching keep your body switched on.", "practice": "muscle-relaxation"}
+  ],
+  "helps": [
+    {"title": "Fix your getting-up time", "text": "Get up at the same time every day, weekends included, however the night went. This anchors your body clock and lets sleep pressure build for the next night. Get outside into daylight soon after.", "practice": "sleep-window"},
+    {"title": "Match time in bed to the sleep you get", "text": "Work out how many hours you sleep on an average night and spend only about that long in bed, never less than five and a half hours. As your sleep fills the window, widen it in small steps. Expect to be more tired for the first week or two. Do this with a clinician if you have bipolar disorder or epilepsy, or if your work makes drowsiness dangerous.", "practice": "sleep-window"},
+    {"title": "Keep the bed for sleep", "text": "Go to bed only when you are sleepy. If you are still awake after what feels like twenty minutes, get up, do something quiet in dim light, and return when sleepiness comes back. This rebuilds the link between bed and sleep.", "practice": null},
+    {"title": "Do your worrying earlier", "text": "Set aside a few minutes in the early evening to write down what is on your mind and the next step for each item. When the same thoughts show up in bed, remind yourself that they are already on paper.", "practice": "worry-time"},
+    {"title": "Wind down for an hour", "text": "Stop work and bright screens an hour before bed and do the same few calm things each night. A body scan or a round of tensing and releasing your muscles can lower arousal. Use it to rest, without checking whether it is making you sleep.", "practice": "body-scan"},
+    {"title": "Watch caffeine and alcohol", "text": "Caffeine stays in the body for many hours, so stop by early afternoon. Alcohol helps you fall asleep and then breaks up the second half of the night.", "practice": null}
+  ],
+  "someone": [
+    "Take their tiredness seriously and hold back on tips. Most people with insomnia have already tried the usual advice. Support the changes that work, which often look odd from outside: a later bedtime, a fixed alarm on weekends, getting up in the night.",
+    "If you share a bed, agree on practical things, such as what they do when they get up at night so that neither of you is disturbed. If they snore loudly or stop breathing in their sleep, tell them, since that points to a different problem that a doctor should check."
+  ],
+  "more_help": [
+    "See a doctor if poor sleep has lasted three months or more, on several nights a week, and affects your days. Also see one if you snore heavily, stop breathing in your sleep, have restless legs, or fall asleep during the day without meaning to, since these point to other sleep disorders. Low mood, anxiety and pain often travel with insomnia, and it helps to treat both.",
+    "Cognitive behavioral therapy for insomnia is the recommended first treatment for long-term insomnia. It combines a fixed sleep window, keeping the bed for sleep, and work on worry about sleep, and it usually takes four to eight sessions. It is also available in digital programs that have been tested in trials. Sleeping pills exist and are a decision to take with a doctor. Guidelines advise them for short periods."
+  ],
+  "therapies": ["cbt-for-insomnia", "cbt"],
+  "grow": ["body-basics", "habits"],
+  "areas": ["3200", "2500", "3300"],
+  "film": null,
+  "sources": [
+    "Spielman, A. J., Caruso, L. S., & Glovinsky, P. B. (1987). A behavioral perspective on insomnia treatment. Psychiatric Clinics of North America.",
+    "Borbely, A. A. (1982). A two process model of sleep regulation. Human Neurobiology.",
+    "Bootzin, R. R. (1972). Stimulus control treatment for insomnia. Proceedings of the American Psychological Association.",
+    "Harvey, A. G. (2002). A cognitive model of insomnia. Behaviour Research and Therapy.",
+    "Morin, C. M. (1993). Insomnia: Psychological assessment and management. Guilford Press.",
+    "Qaseem, A., Kansagara, D., Forciea, M. A., Cooke, M., & Denberg, T. D. (2016). Management of chronic insomnia disorder in adults: A clinical practice guideline from the American College of Physicians. Annals of Internal Medicine."
+  ]
+}

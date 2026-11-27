@@ -1,0 +1,54 @@
+{
+  "slug": "trauma",
+  "title": "Trauma",
+  "line": "Something terrible happened, and part of you keeps reacting as if it is still happening.",
+  "feels": [
+    "Memories or images that push in when you do not want them",
+    "Nightmares, or waking with your heart pounding",
+    "Being jumpy and on guard, sitting where you can see the door",
+    "Going out of your way to avoid reminders, or going numb",
+    "Feeling cut off from people who have not been through it",
+    "Guilt or shame about what you did or did not do",
+    "A body that reacts to a sound or smell before you know why"
+  ],
+  "sense": [
+    "During an overwhelming event the brain puts survival first. Attention narrows to the threat, the body floods with stress hormones, and the experience is stored in fragments of sensation: sounds, smells, images, body feelings. In the days and weeks after, intrusive memories, bad dreams and jumpiness are very common. For most people they fade over the first weeks as the mind works through what happened, usually with the help of other people.",
+    "Anke Ehlers and David Clark's model explains why they sometimes stay. Trauma memories can remain poorly linked to their context, so they lack the sense of belonging to the past. A matching cue, such as a tone of voice or a smell, brings the memory back with a feeling that the danger is present now. The alarm is doing its job with information that is out of date.",
+    "The second part is the meaning taken from the event, such as \"nowhere is safe\" or \"it was my fault\". The third is what people do to cope: pushing memories away, avoiding reminders, staying on guard. Each of these brings relief in the moment and is an understandable response to pain. Each also keeps the memory from being updated, so the sense of current threat continues."
+  ],
+  "loop": [
+    {"label": "Reminder", "text": "A sound, a place or a body sensation matches something from the event.", "practice": null},
+    {"label": "The memory feels like now", "text": "Images and body reactions return as if the danger were present.", "practice": "grounding-54321"},
+    {"label": "Threatening meaning", "text": "Your mind concludes that you are still unsafe, or that what happened says something about you.", "practice": "thought-record"},
+    {"label": "Avoiding and pushing away", "text": "You steer clear of reminders and try not to think about it.", "practice": "fear-ladder"},
+    {"label": "The memory stays unprocessed", "text": "Because it is never looked at in safety, the memory keeps its raw, present-tense quality.", "practice": null}
+  ],
+  "helps": [
+    {"title": "Come back to the present", "text": "When a memory takes over, name five things you can see and work down through your other senses. Say today's date and where you are. The aim is to give your brain the information that the event is over and that you are here now.", "practice": "grounding-54321"},
+    {"title": "Spot the difference between then and now", "text": "When something sets you off, look for what matched the past, such as a smell or a tone of voice. Then list what is different today: the place, the year, who is with you. Ehlers and Clark use this to help the brain file the memory as past.", "practice": null},
+    {"title": "Stay close to people", "text": "Support from others is one of the best-established protections after trauma. You do not have to tell the story. Being with someone you trust, or telling them that you are having a hard day, already counts.", "practice": "reaching-out"},
+    {"title": "Take back one thing", "text": "Trauma shrinks life as you give up places and activities. Choose one safe thing you have stopped doing, such as a route or a hobby, and return to it in small steps. Leave reminders that are truly dangerous off the list.", "practice": "fear-ladder"},
+    {"title": "Look after sleep and the body", "text": "Keep regular hours and move your body most days. Go easy on alcohol, which many people use to numb memories and which makes sleep and mood worse over time.", "practice": null},
+    {"title": "Question the blame", "text": "If you blame yourself, write down what you knew and what choices you really had at that moment. Hindsight adds knowledge you did not have then. Freezing and complying are automatic survival responses, and they are common.", "practice": "thought-record"}
+  ],
+  "someone": [
+    "Believe them, and let them decide how much to tell and when. Do not press for details. Listening calmly without showing shock helps more than advice. Avoid asking why they did not act differently, since most survivors already ask themselves that.",
+    "Be predictable. Say what you are going to do, ask before touching, and do not take it personally if they are irritable or distant. Encourage professional help when the symptoms are not easing, and offer to help with the practical steps of finding it."
+  ],
+  "more_help": [
+    "Distress in the first weeks after a trauma is normal and usually eases. See a professional if intrusive memories, nightmares, avoidance or being constantly on guard continue beyond a month, or if they disrupt your work, sleep or relationships. Seek help right away if you are still in danger, if you are using alcohol or drugs to cope, or if you have thoughts of ending your life.",
+    "Post-traumatic stress responds well to treatment, including many years after the event. Trauma-focused cognitive behavioral therapies, which include prolonged exposure and cognitive processing therapy, and EMDR are recommended as first choices in major guidelines. They involve going back over the memory with a trained therapist at a pace you agree on. This is hard work and is best done with support. Medication exists and is a decision to take with a doctor."
+  ],
+  "therapies": ["trauma-focused-cbt", "emdr", "exposure-therapy", "cbt"],
+  "grow": ["secure-relationships", "courage", "self-compassion", "body-basics"],
+  "areas": ["3200", "3300", "2500"],
+  "film": null,
+  "sources": [
+    "Ehlers, A., & Clark, D. M. (2000). A cognitive model of posttraumatic stress disorder. Behaviour Research and Therapy.",
+    "Brewin, C. R., Dalgleish, T., & Joseph, S. (1996). A dual representation theory of posttraumatic stress disorder. Psychological Review.",
+    "Foa, E. B., & Kozak, M. J. (1986). Emotional processing of fear: Exposure to corrective information. Psychological Bulletin.",
+    "Herman, J. L. (1992). Trauma and recovery. Basic Books.",
+    "Brewin, C. R., Andrews, B., & Valentine, J. D. (2000). Meta-analysis of risk factors for posttraumatic stress disorder in trauma-exposed adults. Journal of Consulting and Clinical Psychology.",
+    "National Institute for Health and Care Excellence. (2018). Post-traumatic stress disorder (NICE guideline NG116). NICE."
+  ]
+}

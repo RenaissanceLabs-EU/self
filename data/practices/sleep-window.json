@@ -1,0 +1,35 @@
+{
+  "slug": "sleep-window",
+  "title": "Sleep window",
+  "minutes": 5,
+  "kind": "body",
+  "line": "Match your time in bed to the hours you really sleep, with a fixed rise time, so that sleep becomes deeper and more solid.",
+  "why": [
+    "After a run of bad nights it is natural to go to bed earlier, sleep in when you can and lie there hoping. The extra hours in bed are mostly spent awake. Your sleep gets thin and broken, and the bed becomes a place where you lie worrying about sleep.",
+    "Two methods from cognitive behavioral therapy for insomnia work on this. Sleep restriction, developed by Arthur Spielman, shortens your time in bed to about the hours you really sleep. That builds up sleep pressure, so you fall asleep faster and wake less. Stimulus control, from Richard Bootzin, rebuilds the link between bed and sleep. The tool takes your usual bedtime, your rise time and your estimate of hours asleep, and works out a sleep window that is never shorter than five and a half hours."
+  ],
+  "steps": [
+    "For a week, note when you go to bed, when you get up and roughly how long you sleep.",
+    "Set a fixed rise time and keep it every day, weekends included.",
+    "Count back from the rise time by your average hours asleep, with five and a half hours as the minimum. That is your earliest bedtime.",
+    "Go to bed at that time or later, and only when you feel sleepy. Use the bed for sleep and sex only.",
+    "If you are awake for what feels like 15 to 20 minutes, get up, do something quiet in dim light, and return when you are sleepy.",
+    "After a week, if you sleep through most of the window, move bedtime 15 minutes earlier. Repeat each week until you feel rested in the daytime."
+  ],
+  "tips": [
+    "Expect to be more tired for the first week or two. This is the method working, and it eases as your sleep becomes more solid. Do not drive or use machinery when you are sleepy.",
+    "If you have bipolar disorder or epilepsy, or a job where sleepiness is dangerous, such as driving or operating machines, do this with a clinician. Sleep loss can trigger manic episodes and seizures.",
+    "Skip naps while you do this. If you must nap for safety, keep it under 30 minutes and before mid-afternoon.",
+    "Turn the clock away at night. Checking the time keeps you awake, and a rough estimate in the morning is good enough."
+  ],
+  "evidence": "Cognitive behavioral therapy for insomnia is the recommended first treatment for chronic insomnia in clinical guidelines. Meta-analyses show that it shortens the time it takes to fall asleep and the time spent awake at night, and the gains last after treatment ends. Sleep restriction and stimulus control are regarded as its most active parts, and doing them without a clinician tends to give smaller effects.",
+  "struggles": ["sleep"],
+  "therapies": ["cbt-for-insomnia"],
+  "sources": [
+    "Spielman, A. J., Saskin, P., & Thorpy, M. J. (1987). Treatment of chronic insomnia by restriction of time in bed. Sleep.",
+    "Bootzin, R. R. (1972). Stimulus control treatment for insomnia. Proceedings of the American Psychological Association.",
+    "Trauer, J. M., Qian, M. Y., Doyle, J. S., Rajaratnam, S. M. W., & Cunnington, D. (2015). Cognitive behavioral therapy for chronic insomnia: A systematic review and meta-analysis. Annals of Internal Medicine.",
+    "Qaseem, A., Kansagara, D., Forciea, M. A., Cooke, M., & Denberg, T. D. (2016). Management of chronic insomnia disorder in adults: A clinical practice guideline from the American College of Physicians. Annals of Internal Medicine."
+  ],
+  "widget": {"type": "sleep"}
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "muscle-relaxation",
+  "title": "Progressive muscle relaxation",
+  "minutes": 10,
+  "kind": "body",
+  "line": "Tense and release one muscle group at a time, to learn what tension feels like and how to let it go.",
+  "why": [
+    "Stress shows up in your muscles. Your shoulders creep up and your jaw sets, and after a while you stop noticing because it has become your normal. A tense body keeps sending the message that something is wrong, which makes it harder for your mind to settle.",
+    "Edmund Jacobson developed this method in the early twentieth century. You tense one muscle group on purpose for a few seconds and then release it. The contrast makes the tension easy to feel, and the muscle tends to end up looser than it was before you tensed it. With practice you learn to spot tension early and release it without tensing first."
+  ],
+  "steps": [
+    "Sit or lie down somewhere you will not be disturbed for ten minutes.",
+    "Start with your hands. Tense them firmly for about five seconds, without pain, then let go all at once.",
+    "Rest for 20 to 30 seconds and notice the difference between tense and loose.",
+    "Move on through the arms, shoulders, face, neck, chest, stomach, legs and feet in the same way.",
+    "Finish by scanning the whole body and releasing any place that is still tight."
+  ],
+  "tips": [
+    "Skip any area that is injured or painful. If a muscle cramps, tense it at half strength next time.",
+    "Falling asleep is fine if you are doing this at bedtime. If you want to learn the skill, also practice sitting up during the day.",
+    "A few people feel more anxious as they relax. If that is you, keep your eyes open and shorten the practice.",
+    "The effect builds with repetition. Daily practice for a couple of weeks teaches more than one long session."
+  ],
+  "evidence": "Meta-analyses of relaxation training, with progressive muscle relaxation as the most studied form, show consistent reductions in anxiety compared with no treatment. It is also used as an add-on in insomnia treatment. For problems such as panic disorder or obsessions and compulsions it does less than exposure-based treatment.",
+  "struggles": ["anxiety-and-worry", "sleep", "burnout", "anger"],
+  "therapies": ["cbt", "cbt-for-insomnia"],
+  "sources": [
+    "Jacobson, E. (1938). Progressive Relaxation (2nd ed.). University of Chicago Press.",
+    "Bernstein, D. A., & Borkovec, T. D. (1973). Progressive Relaxation Training: A Manual for the Helping Professions. Research Press.",
+    "Manzoni, G. M., Pagnini, F., Castelnuovo, G., & Molinari, E. (2008). Relaxation training for anxiety: A ten-years systematic review with meta-analysis. BMC Psychiatry."
+  ],
+  "widget": {
+    "type": "guided",
+    "steps": [
+      {"text": "Sit or lie down comfortably. For each muscle group you will tense for about five seconds, then let go and rest. Tense firmly, never to the point of pain.", "seconds": 20},
+      {"text": "Hands. Make two fists and hold the squeeze. When you feel the tension clearly, let go all at once and notice your hands grow heavy.", "seconds": 40},
+      {"text": "Arms. Bend your elbows and tighten your upper arms. Hold. Then release and let your arms rest where they fall.", "seconds": 40},
+      {"text": "Shoulders. Lift them toward your ears and hold. Then drop them and feel the difference.", "seconds": 40},
+      {"text": "Forehead and eyes. Raise your eyebrows high, then squeeze your eyes shut. Hold. Then let your whole face go smooth.", "seconds": 40},
+      {"text": "Jaw. Press your teeth together gently and hold. Release, and let your lips part a little.", "seconds": 40},
+      {"text": "Neck. Press your head back gently against the chair or the bed. Hold. Then let it rest.", "seconds": 40},
+      {"text": "Chest and back. Take a deep breath and pull your shoulder blades together. Hold. Breathe out and let go.", "seconds": 40},
+      {"text": "Stomach. Tighten it as if bracing for a push. Hold. Then let it soften.", "seconds": 40},
+      {"text": "Thighs. Straighten your legs and tighten the muscles above your knees. Hold. Release.", "seconds": 40},
+      {"text": "Lower legs. Pull your toes up toward your shins. Hold. Then let your feet fall loose.", "seconds": 40},
+      {"text": "Feet. Curl your toes down for a few seconds, gently, because feet cramp easily. Release.", "seconds": 30},
+      {"text": "Scan from head to feet. If any place is still tight, tense it once more and let it go.", "seconds": 60},
+      {"text": "Rest here and breathe normally. Notice what a relaxed muscle feels like, so you can find it again later.", "seconds": 60}
+    ]
+  }
+}

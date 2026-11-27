@@ -1,0 +1,42 @@
+{
+  "slug": "psychodynamic-therapy",
+  "name": "Psychodynamic therapy",
+  "abbr": null,
+  "line": "Patterns learned early in life keep repeating outside awareness, and seeing them clearly in a close relationship makes new choices possible.",
+  "idea": [
+    "Psychodynamic therapy holds that much of mental life happens outside awareness. People carry feelings, wishes and fears that they have learned to keep at a distance because they once felt too painful or too risky. Keeping them away takes effort, and the effort shows up as symptoms, as numbness, or as the same kind of trouble arriving again and again with different people.",
+    "Early relationships are thought to leave templates for later ones. A child who learned that needing someone leads to disappointment may grow into an adult who picks distant partners or leaves before being left. These patterns once protected the person. They carry on long after the original situation has ended.",
+    "Change comes from understanding that is felt as well as thought. The person speaks freely, the therapist listens for themes, and together they notice what is being avoided. The patterns also appear in the relationship with the therapist. There they can be seen as they happen and talked about openly, and the person gets to try a different way of relating."
+  ],
+  "room": [
+    "The person is invited to say whatever comes to mind. There is less structure than in CBT and usually no agenda, worksheets or homework.",
+    "The therapist listens for recurring themes across current relationships, past relationships and what happens in the room, and puts them into words.",
+    "Attention goes to feelings as they arise in the session, and to moments when the person changes the subject, goes quiet or makes a joke as something painful comes near.",
+    "Reactions to the therapist are discussed directly, including irritation, fear of being judged, or worry about being a burden.",
+    "Short-term versions agree on one central focus at the start and keep to it.",
+    "Sessions take place sitting face to face, once or twice a week. Lying on a couch several times a week belongs to full psychoanalysis, which is far less common."
+  ],
+  "for": [
+    "Depression",
+    "Anxiety disorders",
+    "Recurring difficulties in relationships",
+    "Personality disorders, in specialized forms such as mentalization-based treatment",
+    "Bodily symptoms linked to distress",
+    "A long-standing sense of emptiness or being stuck"
+  ],
+  "evidence": [
+    "The evidence is growing and is smaller than for CBT. Meta-analyses of short-term psychodynamic therapy find it better than no treatment and roughly equal to other established therapies for depression and some anxiety disorders. Specialized forms for borderline personality disorder, such as mentalization-based treatment and transference-focused psychotherapy, have support from randomized trials.",
+    "There are fewer trials than for CBT, many of them small, and reviewers disagree about their quality. Long-term therapy is hard to study in controlled trials, so the case for it rests on fewer studies. One British trial of long-term psychoanalytic therapy for treatment-resistant depression found that benefits appeared mainly during the follow-up years. The claim that psychodynamic therapy works is reasonably supported. Claims that it works better or lasts longer than other therapies are not settled."
+  ],
+  "length": "Short-term forms run 12 to 40 weekly sessions; open-ended therapy can last one to several years.",
+  "origins": "It descends from Sigmund Freud's psychoanalysis of the 1890s and after, reshaped by later work on relationships and attachment and by short-term models developed from the 1960s onward.",
+  "struggles": ["low-mood", "relationships-and-attachment", "shame-and-self-criticism", "anxiety-and-worry", "grief", "loneliness"],
+  "practices": ["name-the-feeling", "expressive-writing"],
+  "areas": ["3300", "3100"],
+  "sources": [
+    "Shedler, J. (2010). The efficacy of psychodynamic psychotherapy. American Psychologist.",
+    "Leichsenring, F., & Rabung, S. (2008). Effectiveness of long-term psychodynamic psychotherapy: A meta-analysis. JAMA.",
+    "Steinert, C., Munder, T., Rabung, S., Hoyer, J., & Leichsenring, F. (2017). Psychodynamic therapy: As efficacious as other empirically supported treatments? A meta-analysis testing equivalence of outcomes. American Journal of Psychiatry.",
+    "Fonagy, P., Rost, F., Carlyle, J., et al. (2015). Pragmatic randomized controlled trial of long-term psychoanalytic psychotherapy for treatment-resistant depression: The Tavistock Adult Depression Study (TADS). World Psychiatry."
+  ]
+}

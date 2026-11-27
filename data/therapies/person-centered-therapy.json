@@ -1,0 +1,42 @@
+{
+  "slug": "person-centered-therapy",
+  "name": "Person-centered therapy",
+  "abbr": null,
+  "line": "People move toward growth on their own when they are met with real understanding and acceptance, without judgment.",
+  "idea": [
+    "Carl Rogers believed that every person has a built-in tendency to grow and to make sense of their own life. Trouble arises when acceptance from others comes with conditions. A child learns that they are loved when they are cheerful, successful or quiet, and starts to hide the parts that do not fit. Over time the person loses touch with what they feel and want. They live by other people's standards and feel anxious or empty without knowing why.",
+    "The therapy holds that the client is the expert on their own life. The therapist does not diagnose, interpret or teach techniques. Rogers proposed that change follows when the therapist provides a particular kind of relationship: genuine, with nothing hidden behind a professional front; accepting of the person whatever they bring; and closely attuned to how things look from the inside.",
+    "In that climate people begin to listen to themselves the way the therapist listens to them. Feelings that were pushed away can be felt and put into words. Self-criticism tends to soften, and the person starts trusting their own judgment about how to live."
+  ],
+  "room": [
+    "The client decides what to talk about. There is no agenda, homework or set program.",
+    "The therapist listens closely and reflects back what they understand, including feelings that are only half said, and checks whether they got it right.",
+    "The therapist does not give advice, set goals for the client or steer toward particular topics.",
+    "Silences are allowed, and the client sets the pace.",
+    "The therapist is honest about their own reactions when it helps the client, and does not play a role.",
+    "Related humanistic approaches add more active methods. Emotion-focused therapy, for example, uses chair dialogues to work through unresolved feelings."
+  ],
+  "for": [
+    "Mild to moderate depression",
+    "Distress after life events such as loss, illness or separation",
+    "Low self-worth and uncertainty about direction in life",
+    "People who want room to think things through without a set program",
+    "Counseling in schools, health care and community services"
+  ],
+  "evidence": [
+    "Meta-analyses of humanistic therapies find that clients improve substantially and that results are broadly similar to other therapies, mainly for depression and general distress. A large English trial published in 2021 compared person-centered experiential therapy with CBT for moderate or severe depression. It was not inferior at six months, while at twelve months results favored CBT.",
+    "For specific conditions such as obsessive-compulsive disorder, panic disorder and post-traumatic stress, the evidence is weaker, and structured treatments have better support. Rogers's claim that the relationship conditions are sufficient on their own has not been borne out for those problems. His claim that they matter has held up well. In every form of therapy studied, the quality of the working relationship and the therapist's empathy are among the more consistent predictors of how well clients do."
+  ],
+  "length": "Open-ended or time-limited; often 6 to 20 weekly sessions in health services, and longer in private practice.",
+  "origins": "Carl Rogers developed it in the United States in the 1940s and 1950s, first under the name client-centered therapy.",
+  "struggles": ["low-mood", "grief", "shame-and-self-criticism", "loneliness", "relationships-and-attachment"],
+  "practices": ["name-the-feeling", "expressive-writing"],
+  "areas": ["3300", "3100"],
+  "sources": [
+    "Rogers, C. R. (1951). Client-Centered Therapy: Its Current Practice, Implications and Theory. Houghton Mifflin.",
+    "Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic personality change. Journal of Consulting Psychology.",
+    "Elliott, R., Greenberg, L. S., Watson, J., Timulak, L., & Freire, E. (2013). Research on humanistic-experiential psychotherapies. In M. J. Lambert (Ed.), Bergin and Garfield's Handbook of Psychotherapy and Behavior Change (6th ed.). Wiley.",
+    "Barkham, M., Saxon, D., Hardy, G. E., et al. (2021). Person-centred experiential therapy versus cognitive behavioural therapy delivered in the English Improving Access to Psychological Therapies service for the treatment of moderate or severe depression (PRaCTICED): A pragmatic, randomised, non-inferiority trial. The Lancet Psychiatry.",
+    "Flückiger, C., Del Re, A. C., Wampold, B. E., & Horvath, A. O. (2018). The alliance in adult psychotherapy: A meta-analytic synthesis. Psychotherapy."
+  ]
+}

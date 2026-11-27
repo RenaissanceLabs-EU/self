@@ -1,0 +1,51 @@
+{
+  "slug": "panic",
+  "title": "Panic",
+  "line": "A wave of fear hits your body out of nowhere, and for a few minutes you are sure something terrible is happening.",
+  "feels": [
+    "A pounding or racing heart and tightness in your chest",
+    "Short breath, dizziness or tingling in your hands and face",
+    "A sense that you are about to die, faint or lose control",
+    "Feeling unreal or far away from your surroundings",
+    "Dreading the next attack during the days in between",
+    "Avoiding places that would be hard to leave, such as trains or long queues"
+  ],
+  "sense": [
+    "A panic attack is the body's emergency response going off at full strength when there is no outside danger. Adrenaline speeds the heart, breathing gets faster and blood moves to the large muscles. Every sensation in an attack is part of that response. It is built for running or fighting, and it is unpleasant by design, because an alarm you could ignore would be useless. The surge peaks within minutes and then falls on its own.",
+    "David Clark's model explains why attacks repeat. The trouble starts when a normal sensation, such as a skipped heartbeat or light-headedness after standing up, is read as a sign of catastrophe, for example a heart attack or going mad. That reading is frightening, so the body releases more adrenaline, which makes the sensations stronger and seems to confirm the fear. The loop can spin up in seconds.",
+    "After a first attack, people start scanning their body and doing things to stay safe, such as sitting near the exit or leaving early. These habits are understandable. They also keep you from learning the most useful fact about panic, which is that the feared disaster does not arrive even when you do nothing to stop it."
+  ],
+  "loop": [
+    {"label": "Body sensation", "text": "You notice a flutter in your chest or a moment of dizziness.", "practice": null},
+    {"label": "Alarming reading", "text": "Your mind takes it as a sign that you are about to collapse, suffocate or lose your mind.", "practice": "thought-record"},
+    {"label": "Fear surge", "text": "Fear releases adrenaline, and your heart and breathing speed up further.", "practice": "name-the-feeling"},
+    {"label": "Stronger sensations", "text": "The stronger sensations look like proof that the first reading was right.", "practice": null},
+    {"label": "Escape and safety habits", "text": "You leave or sit down, the fear drops, and your mind concludes that the escape saved you.", "practice": "fear-ladder"}
+  ],
+  "helps": [
+    {"title": "Get checked once", "text": "If you have never had these symptoms looked at, see a doctor to rule out a physical cause. After a clear result, repeated tests tend to keep the fear going, so one good check is enough.", "practice": null},
+    {"title": "Say what is happening", "text": "When an attack starts, tell yourself in plain words that this is panic, that adrenaline peaks within minutes, and that it will pass without your help. You do not have to believe it fully. Saying it loosens the catastrophic reading a little.", "practice": "name-the-feeling"},
+    {"title": "Stay until it comes down", "text": "If you can, stay where you are and let the wave rise and fall. Leaving at the peak teaches your brain that the place was dangerous. Staying teaches it that the alarm was false.", "practice": null},
+    {"title": "Bring on the sensations on purpose", "text": "Run up a flight of stairs or spin in an office chair for a minute, then watch the sensations fade on their own. Therapists call this interoceptive exposure. Repeating it teaches your body that a racing heart is safe. Check with a doctor first if you have a heart or lung condition.", "practice": "fear-ladder"},
+    {"title": "Drop one safety habit", "text": "List the things you do to prevent an attack, such as carrying water or always having someone with you. Pick the easiest one and go without it this week. Calming techniques used to stop an attack belong on this list too, because they keep alive the idea that panic has to be stopped.", "practice": "fear-ladder"},
+    {"title": "Test the prediction", "text": "Write down exactly what you fear will happen in an attack and how many attacks you have had so far. Then write what happened each time. Fainting, for example, needs a drop in blood pressure, and panic raises it.", "practice": "thought-record"}
+  ],
+  "someone": [
+    "During an attack, stay calm and stay near. Speak slowly and say something simple, such as that you are here and that it will pass in a few minutes. Avoid telling them to calm down, and avoid rushing them out of the place unless they ask. Afterwards, ask what helped.",
+    "Over time, the kindest help is to support them in going back to the places they have started to avoid, at their own pace, and to step back gradually from being the person they need beside them to feel safe."
+  ],
+  "more_help": [
+    "See a professional if attacks keep coming, if you worry about the next one on most days, or if you have started avoiding places and activities. Cognitive behavioral therapy for panic has strong evidence and often works within a few months. It combines work on the catastrophic readings with exposure to body sensations and to avoided situations. Medication exists and is a decision to take with a doctor.",
+    "Get urgent medical care for chest pain or breathlessness that is new, that differs from your usual attacks, or that comes on with physical effort."
+  ],
+  "therapies": ["cbt", "exposure-therapy", "act"],
+  "grow": ["courage", "body-basics"],
+  "areas": ["3200", "3300"],
+  "film": null,
+  "sources": [
+    "Clark, D. M. (1986). A cognitive approach to panic. Behaviour Research and Therapy.",
+    "Salkovskis, P. M. (1991). The importance of behaviour in the maintenance of anxiety and panic: A cognitive account. Behavioural Psychotherapy.",
+    "Barlow, D. H. (2002). Anxiety and its disorders: The nature and treatment of anxiety and panic (2nd ed.). Guilford Press.",
+    "Craske, M. G., Treanor, M., Conway, C. C., Zbozinek, T., & Vervliet, B. (2014). Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy."
+  ]
+}

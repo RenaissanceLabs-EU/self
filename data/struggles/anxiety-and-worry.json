@@ -1,0 +1,50 @@
+{
+  "slug": "anxiety-and-worry",
+  "title": "Anxiety and worry",
+  "line": "Your mind keeps running ahead to what could go wrong, and your body stays braced for it.",
+  "feels": [
+    "A chain of what-if thoughts that moves from one topic to the next",
+    "Tight shoulders, a clenched jaw or a knotted stomach for much of the day",
+    "Lying awake because your mind is planning for tomorrow",
+    "Checking, asking for reassurance or over-preparing so that nothing gets missed",
+    "Feeling irritable and worn out without having done much",
+    "Finding it hard to enjoy a calm moment because something must be about to go wrong"
+  ],
+  "sense": [
+    "Anxiety is an alarm system. It evolved to spot danger early and get the body ready to act, and an alarm of that kind is safer if it goes off too often than too seldom. Worry is the thinking part of the alarm: the mind runs through possible futures so that nothing catches you unprepared. In small doses this is useful. It gets bills paid and children picked up on time.",
+    "Worry becomes a problem when it stops leading to action. Research by Thomas Borkovec suggests that worrying in words dampens the body's fear response for a moment, which makes worry feel as if it is helping. Michel Dugas and colleagues found that people who worry a lot tend to find uncertainty itself hard to bear, so the mind keeps trying to think its way to a certainty that is not available.",
+    "There is a second trap. Most of the things you worry about never happen, and the mind gives the credit to the worrying. Worry starts to feel like the thing that keeps you and the people you love safe, which makes it hard to put down even when it is wearing you out."
+  ],
+  "loop": [
+    {"label": "Something uncertain", "text": "A situation with no clear outcome shows up, such as an unanswered message or a deadline next week.", "practice": null},
+    {"label": "What-if thought", "text": "Your mind jumps to the worst version of how it could turn out.", "practice": "worry-time"},
+    {"label": "Worry chain", "text": "You go over it again and again, which feels like preparing but produces no plan.", "practice": "problem-solving"},
+    {"label": "Tense body", "text": "Your muscles tighten, your sleep gets lighter and you feel on edge.", "practice": "muscle-relaxation"},
+    {"label": "Playing safe", "text": "You check, ask for reassurance or avoid, so you never find out that you could have coped with not knowing.", "practice": "fear-ladder"}
+  ],
+  "helps": [
+    {"title": "Sort the worry", "text": "Write the worry down in one sentence. Then decide whether there is something you can do about it in the next few days. If there is, it is a problem to solve, and you can plan one step. If there is none, it is a hypothetical, and more thinking will not settle it.", "practice": "problem-solving"},
+    {"title": "Give worry an appointment", "text": "Pick a fixed time each day, half an hour or less, away from your bed. When a worry shows up outside that time, note it in a few words and tell yourself you will come back to it then. Many worries have lost their pull by the time the appointment comes.", "practice": "worry-time"},
+    {"title": "Practice not knowing in small doses", "text": "Pick one small thing you do to feel certain, such as rereading an email several times or checking that a friend got home. Skip it once today and watch what happens to the unease over the next hour. Build up from easy to harder.", "practice": "fear-ladder"},
+    {"title": "Train your body to let go", "text": "Tense and release one muscle group at a time, once a day, as a skill you are learning. After a couple of weeks you start to notice tension early in the day and can release it on the spot.", "practice": "muscle-relaxation"},
+    {"title": "Move your body", "text": "Walk briskly or do any exercise that raises your pulse for twenty minutes. Regular physical activity lowers anxiety for many people and improves sleep.", "practice": null}
+  ],
+  "someone": [
+    "Reassurance works for a few minutes and then the doubt comes back, so try not to become the person who answers every what-if. Say what you see and that you are there, for example: \"I can tell this is weighing on you.\" Then ask whether they want help solving something or company while it passes.",
+    "Telling them to stop worrying does not help, because they would have stopped already if they could. What helps more is doing ordinary things together and showing interest in the small steps they take toward what they have been avoiding."
+  ],
+  "more_help": [
+    "It is worth seeing a professional if worry takes up much of most days for months, if it disturbs your sleep or your work, or if you have started arranging your life around it. A doctor can also rule out physical causes such as thyroid problems or too much caffeine.",
+    "Cognitive behavioral therapy has the strongest evidence for persistent worry, including versions that focus on tolerating uncertainty and on applied relaxation. Acceptance and commitment therapy and mindfulness-based approaches also have support. Medication exists and is a decision to take with a doctor."
+  ],
+  "therapies": ["cbt", "act", "mindfulness-based-cognitive-therapy"],
+  "grow": ["courage", "emotional-skill", "body-basics"],
+  "areas": ["3200", "3300"],
+  "film": "old-friend",
+  "sources": [
+    "Borkovec, T. D., Alcaine, O. M., & Behar, E. (2004). Avoidance theory of worry and generalized anxiety disorder. In R. G. Heimberg, C. L. Turk, & D. S. Mennin (Eds.), Generalized anxiety disorder: Advances in research and practice. Guilford Press.",
+    "Dugas, M. J., Gagnon, F., Ladouceur, R., & Freeston, M. H. (1998). Generalized anxiety disorder: A preliminary test of a conceptual model. Behaviour Research and Therapy.",
+    "Borkovec, T. D., Wilkinson, L., Folensbee, R., & Lerman, C. (1983). Stimulus control applications to the treatment of worry. Behaviour Research and Therapy.",
+    "Wells, A. (1995). Meta-cognition and worry: A cognitive model of generalized anxiety disorder. Behavioural and Cognitive Psychotherapy."
+  ]
+}

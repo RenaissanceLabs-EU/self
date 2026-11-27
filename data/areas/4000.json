@@ -1,0 +1,79 @@
+{
+  "code": "4000",
+  "name": "Engineering & Environmental Psychology",
+  "short": "People, machines and places",
+  "line": "The study of how people interact with tools, machines and systems, and of how physical surroundings affect thought, mood and behavior.",
+  "summary": [
+    "This area has two halves that share one concern: the fit between people and what surrounds them. Engineering psychology, also called human factors or ergonomics, studies how people use tools, machines and systems. Someone pulls a door that should be pushed, or presses the wrong button on an unfamiliar stove. The field treats such errors as information about the design. It asks how controls, displays and procedures can be shaped to match human perception, memory and movement.",
+    "Environmental psychology studies the wider setting: buildings, cities, noise, crowding, light, temperature and nature. It asks how these affect stress, attention, health and how people treat each other. It also studies what leads people to protect or damage the natural environment. Methods range from precise laboratory measures of reaction time and error to simulators, accident analysis, field experiments in neighborhoods and long-term studies of people living near airports or parks.",
+    "The area matters because design decisions are made for people who are rarely consulted. Good human factors work has made flying, driving, surgery and nuclear power safer by assuming that people will make mistakes and building systems that catch them. Environmental research gives evidence for decisions about schools, hospitals, housing and green space. For an individual, the field offers a useful change of view: many daily frustrations and lapses have causes in the surroundings, and surroundings can be changed."
+  ],
+  "questions": [
+    "How can systems be designed so that ordinary human errors do not lead to disaster?",
+    "What happens to human skill and attention when machines take over most of a task?",
+    "How much do noise, crowding and poor housing harm health and learning?",
+    "Does contact with nature restore attention and lower stress, and by what means?",
+    "What moves people from concern about the environment to changed behavior?",
+    "How should buildings and cities be shaped to support the people who live in them?"
+  ],
+  "ideas": [
+    {"name": "Fit the task to the person", "text": "The founding principle of human factors is to design equipment around what people can perceive, remember and do. The older habit was to select and train people to cope with whatever equipment they were given. The idea took hold in the Second World War, when well-trained pilots kept crashing aircraft whose controls were easy to confuse."},
+    {"name": "Human error and system design", "text": "James Reason distinguished slips, where the right intention is carried out wrongly, from mistakes, where the plan itself is wrong. He also showed that accidents in complex systems rarely have one cause. Several layers of defense each have gaps, and harm occurs when the gaps line up. Blaming the last person in the chain leaves the gaps in place."},
+    {"name": "Affordances and signifiers", "text": "An affordance is what an object allows a person to do with it: a flat plate on a door affords pushing. A signifier is a perceivable cue that shows where and how to act. Good design makes the right action visible. When a simple object needs a label, the design has usually failed."},
+    {"name": "Mental workload", "text": "Workload is the share of a person's limited attention that a task takes up. Performance suffers when workload is too high and also when it is too low, because attention drifts. Designers measure workload with ratings, with performance on a second task and with physiological signs, and try to keep it in a workable range."},
+    {"name": "Situation awareness", "text": "Situation awareness means perceiving what is going on, understanding what it means and projecting what will happen next. Pilots, drivers, surgeons and control room operators depend on it. Many accidents attributed to operator error turn out to involve a loss of situation awareness that the equipment helped to cause."},
+    {"name": "Vigilance", "text": "People are poor at watching for rare signals over long periods. Detection drops noticeably within the first half hour of a monitoring task. This affects security screening, quality inspection and the supervision of automated systems. Breaks, rotation and alarms are the usual remedies."},
+    {"name": "The ironies of automation", "text": "Lisanne Bainbridge pointed out in 1983 that automating a task leaves the human with the parts that could not be automated, which are often the hardest. The operator is asked to monitor, which people do badly, and to take over in emergencies with skills that have faded from lack of use. The observation applies today to driver assistance and to automated aircraft."},
+    {"name": "Environmental stressors", "text": "Noise, crowding, heat and air pollution act as stressors, most strongly when they are unpredictable and outside a person's control. Chronic exposure is linked to raised stress hormones, poorer concentration and, in children, slower progress in reading. A sense of control over the stressor reduces its effect."},
+    {"name": "Restorative environments", "text": "Attention restoration theory, proposed by Rachel and Stephen Kaplan, holds that directed attention tires with use and recovers in settings that hold interest without effort, such as natural scenes. Roger Ulrich's stress recovery theory adds that natural settings calm the body quickly. Evidence supports benefits of nature for mood more firmly than for attention."},
+    {"name": "Behavior that protects the environment", "text": "Concern about the environment predicts behavior only weakly. What people do depends heavily on convenience, cost, habit and what they believe others do. Programs that make the wanted behavior easy and show that neighbors already do it tend to achieve more than information campaigns alone."}
+  ],
+  "findings": [
+    {"claim": "Many so-called pilot errors are design errors", "detail": "Fitts and Jones collected 460 accounts of errors made in operating aircraft controls. Most fell into a few recurring types, such as confusing two controls that looked and felt alike or operating a control in the wrong direction. The pattern pointed to cockpit design as the cause.", "status": "robust", "note": "The study helped establish human factors as a discipline. Controls coded by shape and standard cockpit layouts followed from it.", "source": "Fitts, P. M., & Jones, R. E. (1947). Analysis of factors contributing to 460 'pilot-error' experiences in operating aircraft controls. Aero Medical Laboratory, Wright-Patterson Air Force Base."},
+    {"claim": "The time to reach a target follows a simple law of distance and size", "detail": "Fitts had people tap back and forth between two targets of varying width and separation. Movement time rose in a regular way as the targets got smaller or farther apart. The relation, now called Fitts's law, predicts how long it takes to hit a button with a hand or a cursor.", "status": "robust", "note": "It is one of the most dependable quantitative laws in psychology and is used routinely in interface design.", "source": "Fitts, P. M. (1954). The information capacity of the human motor system in controlling the amplitude of movement. Journal of Experimental Psychology."},
+    {"claim": "Sustained watchfulness declines within half an hour", "detail": "Mackworth had observers watch a clock hand for two hours and report its occasional double jumps, a task modeled on radar watch. Detection fell markedly after the first thirty minutes and stayed lower.", "status": "robust", "note": "The vigilance decrement has been replicated across many monitoring tasks.", "source": "Mackworth, N. H. (1948). The breakdown of vigilance during prolonged visual search. Quarterly Journal of Experimental Psychology."},
+    {"claim": "Talking on a phone impairs driving, hands-free or not", "detail": "Participants performed a simulated driving task while talking on a phone. They missed about twice as many signals and reacted more slowly than when not talking. Hand-held and hands-free phones impaired performance equally, and listening to the radio did not.", "status": "robust", "note": "Later simulator and on-road studies confirm that the conversation itself is the source of distraction.", "source": "Strayer, D. L., & Johnston, W. A. (2001). Driven to distraction: Dual-task studies of simulated driving and conversing on a cellular telephone. Psychological Science."},
+    {"claim": "Chronic aircraft noise slows children's reading", "detail": "More than 2,800 children aged nine and ten in schools near major airports in the Netherlands, Spain and the United Kingdom were tested. Higher exposure to aircraft noise at school was associated with poorer reading comprehension, after taking family background into account.", "status": "robust", "note": "The result agrees with earlier studies, including one in Munich where reading improved after an airport closed.", "source": "Stansfeld, S. A., Berglund, B., Clark, C., Lopez-Barrio, I., Fischer, P., Öhrström, E., et al. (2005). Aircraft and road traffic noise and children's cognition and health: A cross-national study. The Lancet."},
+    {"claim": "A view of nature speeds recovery after surgery", "detail": "Ulrich compared hospital records of 46 patients recovering from gallbladder surgery in rooms that looked out either on trees or on a brick wall. Patients with the tree view had shorter stays and took fewer strong painkillers.", "status": "mixed", "note": "The study was small and from a single hospital. Later research on nature and health is broadly supportive and uneven in quality.", "source": "Ulrich, R. S. (1984). View through a window may influence recovery from surgery. Science."},
+    {"claim": "Time in nature restores attention", "detail": "Participants did a demanding memory task, walked for about an hour in either a park or a city center, and repeated the task. Performance improved after the nature walk and not after the city walk.", "status": "mixed", "note": "A systematic review (Ohly et al., 2016) found the evidence for attention restoration inconsistent across tasks and studies. Benefits for mood are better supported.", "source": "Berman, M. G., Jonides, J., & Kaplan, S. (2008). The cognitive benefits of interacting with nature. Psychological Science."},
+    {"claim": "Telling households how their energy use compares with their neighbors' changes consumption", "detail": "California households received notes showing their electricity use next to the neighborhood average. High users cut back, and low users increased their use toward the average. Adding a simple sign of approval for low users removed that unwanted increase.", "status": "robust", "note": "Large-scale programs by energy companies have reproduced the saving, which is small per household and dependable.", "source": "Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2007). The constructive, destructive, and reconstructive power of social norms. Psychological Science."}
+  ],
+  "people": [
+    {"name": "Paul Fitts", "years": "1912-1965", "for": "Founded aviation human factors research and discovered Fitts's law."},
+    {"name": "Alphonse Chapanis", "years": "1917-2002", "for": "Redesigned aircraft controls to prevent confusion, and helped found ergonomics."},
+    {"name": "Donald Broadbent", "years": "1926-1993", "for": "Studied attention and the effects of noise on performance."},
+    {"name": "James J. Gibson", "years": "1904-1979", "for": "Introduced the concept of affordances in his ecological approach to perception."},
+    {"name": "Roger Barker", "years": "1903-1990", "for": "Showed how settings, such as a classroom or a shop, shape behavior more than personality does."},
+    {"name": "Donald Norman", "years": "born 1935", "for": "Brought human-centered design to a wide audience with The Design of Everyday Things."},
+    {"name": "James Reason", "years": "born 1938", "for": "Classified human error and developed the Swiss cheese model of accidents."},
+    {"name": "Rachel and Stephen Kaplan", "years": "active from the 1970s", "for": "Developed attention restoration theory."}
+  ],
+  "methods": [
+    "Reaction-time and error measurement",
+    "Task analysis",
+    "Simulator studies",
+    "Accident and incident analysis",
+    "Usability testing",
+    "Field experiments in real settings",
+    "Long-term studies of environmental exposure"
+  ],
+  "use": [
+    {"title": "Question the design before the self", "text": "When the same slip keeps happening, such as leaving the keys behind or pressing the wrong switch, the setup is usually at fault. A hook by the door, a label or a different arrangement fixes what resolutions to be more careful do not."},
+    {"title": "Make the wanted action the easy one", "text": "People do what their surroundings make convenient. Putting the book on the pillow, the fruit at eye level and the phone in another room changes behavior with little effort. Each extra step added to an unwanted action reduces how often it happens."},
+    {"title": "Put the phone away when driving", "text": "A hands-free call takes up nearly as much attention as a hand-held one, because the conversation is the distraction. The driver looks at the road and fails to register what is there. The safe option is to make the call before setting off or after arriving."},
+    {"title": "Take breaks outdoors", "text": "A short walk among trees or in a park is a pleasant break and tends to improve mood. The evidence that it also restores concentration is mixed, so it is best treated as worth trying. Long stretches of monitoring or screen work benefit from regular breaks in any case, since watchfulness fades within half an hour."}
+  ],
+  "related": {
+    "struggles": ["attention-and-focus", "habits-and-cravings", "sleep"],
+    "practices": ["if-then-plans"],
+    "therapies": [],
+    "grow": ["habits", "attention-and-flow", "body-basics"]
+  },
+  "reading": [
+    "Norman, D. A. (2013). The design of everyday things (Rev. ed.). Basic Books.",
+    "Reason, J. (1990). Human error. Cambridge University Press.",
+    "Wickens, C. D., Hollands, J. G., Banbury, S., & Parasuraman, R. (2013). Engineering psychology and human performance (4th ed.). Pearson.",
+    "Kaplan, R., & Kaplan, S. (1989). The experience of nature: A psychological perspective. Cambridge University Press.",
+    "Gifford, R. (2014). Environmental psychology: Principles and practice (5th ed.). Optimal Books."
+  ]
+}

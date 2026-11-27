@@ -1,0 +1,42 @@
+{
+  "slug": "if-then-plans",
+  "title": "If-then plans",
+  "minutes": 5,
+  "kind": "doing",
+  "line": "Decide in advance exactly when and where you will act, and what you will do when the usual obstacle shows up.",
+  "why": [
+    "You mean to do it. Then the moment comes and you are tired or busy, and the day ends without it. A good intention leaves open when and where to act, so each time you have to decide afresh, usually at a moment when you least feel like it.",
+    "Peter Gollwitzer calls if-then plans implementation intentions. You link a specific cue to a specific action in advance: if situation X arises, then I will do Y. The decision is already made, so when the cue appears the action follows with less effort and less debate. Plans can cover getting started and also obstacles, such as what you will do when the urge to skip comes. Gabriele Oettingen's research suggests they work best after you have pictured both the outcome you want and the obstacle in your way."
+  ],
+  "steps": [
+    "Pick one goal you already care about and make it concrete.",
+    "Picture the best result of reaching it for a moment.",
+    "Name the obstacle most likely to stop you, especially one inside you, such as tiredness or the pull of your phone.",
+    "Write the plan: If, then the exact moment or obstacle, then I will, then the exact action.",
+    "Read it out loud once and imagine the moment happening."
+  ],
+  "tips": [
+    "Make the cue something you can't miss: a time, a place, or the end of something you already do every day.",
+    "Keep to one or two plans at a time. A long list of plans weakens each one.",
+    "If the plan fails twice, change the cue or shrink the action. Trying harder with the same plan rarely helps.",
+    "If-then plans carry out goals you hold. If you are not sure you want the goal, sort that out first."
+  ],
+  "evidence": "A meta-analysis of studies comparing if-then plans with holding a goal alone found a medium-to-large effect on reaching the goal. Later reviews of health behaviors such as exercise find smaller effects, and many studies are short and done with students. The plans help with acting on a goal you already hold and do little when motivation is missing.",
+  "struggles": ["procrastination", "habits-and-cravings", "attention-and-focus"],
+  "therapies": [],
+  "sources": [
+    "Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. American Psychologist.",
+    "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology.",
+    "Oettingen, G. (2014). Rethinking Positive Thinking: Inside the New Science of Motivation. Current."
+  ],
+  "widget": {
+    "type": "worksheet",
+    "save": true,
+    "fields": [
+      {"id": "goal", "label": "What do you want to do?", "hint": "One concrete goal you already care about, such as going for a run three mornings a week.", "type": "text"},
+      {"id": "obstacle", "label": "What is most likely to get in the way?", "hint": "Look for the obstacle inside you, such as tiredness after work or the pull of your phone.", "type": "text"},
+      {"id": "plan", "label": "If ... then I will ...", "hint": "Name the exact moment and the exact action. Example: If it is 7 a.m. on Monday and I want to stay in bed, then I will put my feet on the floor and put on my running shoes.", "type": "textarea"}
+    ],
+    "closing": "Read your plan out loud once and picture the moment it describes."
+  }
+}

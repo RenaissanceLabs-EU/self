@@ -1,0 +1,52 @@
+{
+  "slug": "low-mood",
+  "title": "Low mood",
+  "line": "Everything feels heavy and flat, and the things that used to lift you have stopped working.",
+  "feels": [
+    "Waking up tired and wishing the day were already over",
+    "Little interest in things you used to enjoy",
+    "A harsh inner voice telling you that you are failing or a burden",
+    "Cancelling plans because seeing people takes too much effort",
+    "Slowed thinking and trouble deciding small things",
+    "Changes in sleep or appetite, in either direction",
+    "A sense that it has always been this way and will stay this way"
+  ],
+  "sense": [
+    "Low mood is the mind and body pulling back. After a loss, a defeat or a long stretch of strain, energy drops and interest narrows. Some researchers see this as a way of saving resources and stepping away from goals that are not working. A few quiet days after a setback fit that picture. The trouble starts when the pulling back goes on and begins to feed itself.",
+    "Behavioral models of depression, beginning with Peter Lewinsohn, describe how that happens. When you feel low you do less. Doing less means fewer moments of pleasure, contact and getting something done. With less coming back from life, mood drops further and energy with it. Staying in bed is a reasonable response to feeling exhausted, and it also removes the experiences that would have helped.",
+    "Low mood also changes thinking. Memory turns toward failures, and the future looks closed. Aaron Beck described how these thoughts feel like plain facts from the inside. They are part of the state you are in, and they loosen as the state lifts. This is why the usual advice is to act first and let motivation follow, in small steps."
+  ],
+  "loop": [
+    {"label": "Low mood and low energy", "text": "You feel flat and tired, and everything looks like too much effort.", "practice": "mood-check-in"},
+    {"label": "Pulling back", "text": "You cancel plans, stay in and put off tasks to save what energy you have.", "practice": "activity-plan"},
+    {"label": "Less coming back", "text": "Days hold fewer moments of pleasure, contact or accomplishment.", "practice": "reaching-out"},
+    {"label": "Harsh conclusions", "text": "Your mind reads the empty days as proof that you are useless or that nothing will change.", "practice": "thought-record"}
+  ],
+  "helps": [
+    {"title": "Plan one small thing and do it anyway", "text": "Choose one activity for today that is small enough to do in ten minutes, and set a time for it. Do it whether or not you feel like it. In low mood, motivation tends to arrive after you have started.", "practice": "activity-plan"},
+    {"title": "Track mood against activity", "text": "For a week, note what you did and how you felt, a few times a day. Most people find their mood moves more than they thought, and that it moves with what they are doing. That tells you what to do more of.", "practice": "mood-check-in"},
+    {"title": "Mix pleasure with getting things done", "text": "Aim for one thing each day that you might enjoy and one that gives a sense of having done something, such as a shower or one email. Both kinds matter. Expect the enjoyment to be faint at first.", "practice": "activity-plan"},
+    {"title": "Get outside and move", "text": "Walk for fifteen minutes in daylight, early in the day if you can. Regular exercise has good evidence as a help for depression, and morning light supports your sleep rhythm.", "practice": null},
+    {"title": "Make contact with one person", "text": "Send one message or make one short call. You do not have to explain how you are. Low mood tells you that you are a burden, and contact is one of the things that most reliably shifts it.", "practice": "reaching-out"},
+    {"title": "Write the thought down and look at it", "text": "When your mind says something like \"I ruin everything\", write it down with the situation that set it off. Then write what you would say to a friend who told you the same thing.", "practice": "thought-record"}
+  ],
+  "someone": [
+    "Keep showing up in small, regular ways. Suggest something specific and easy, such as a short walk on Thursday, and do not take a no personally. Listening without fixing helps more than advice. Avoid telling them to think positively or to look at everything they have, because they already feel guilty for not feeling better.",
+    "Ask directly if they have thoughts of ending their life. Asking does not plant the idea, and it often brings relief. If the answer is yes, stay with them and help them reach a doctor or a crisis line the same day."
+  ],
+  "more_help": [
+    "See a doctor or psychologist if low mood has lasted most of the day for two weeks or more, if it keeps you from working or looking after yourself, or if it keeps coming back. If you have thoughts of ending your life, contact a crisis line or emergency services now and tell someone close to you.",
+    "Several treatments work. Behavioral activation and cognitive behavioral therapy have strong evidence, and interpersonal therapy and short-term psychodynamic therapy are also supported. Mindfulness-based cognitive therapy helps prevent relapse in people who have been depressed several times. Antidepressant medication exists and is a decision to take with a doctor. A doctor can also check for physical causes such as thyroid problems or anemia."
+  ],
+  "therapies": ["behavioral-activation", "cbt", "interpersonal-therapy", "mindfulness-based-cognitive-therapy", "psychodynamic-therapy"],
+  "grow": ["values-and-meaning", "body-basics", "self-compassion", "gratitude-and-savoring"],
+  "areas": ["3200", "3300"],
+  "film": null,
+  "sources": [
+    "Lewinsohn, P. M. (1974). A behavioral approach to depression. In R. J. Friedman & M. M. Katz (Eds.), The psychology of depression: Contemporary theory and research. Winston-Wiley.",
+    "Martell, C. R., Addis, M. E., & Jacobson, N. S. (2001). Depression in context: Strategies for guided action. W. W. Norton.",
+    "Beck, A. T., Rush, A. J., Shaw, B. F., & Emery, G. (1979). Cognitive therapy of depression. Guilford Press.",
+    "Dimidjian, S., Hollon, S. D., Dobson, K. S., et al. (2006). Randomized trial of behavioral activation, cognitive therapy, and antidepressant medication in the acute treatment of adults with major depression. Journal of Consulting and Clinical Psychology.",
+    "Segal, Z. V., Williams, J. M. G., & Teasdale, J. D. (2013). Mindfulness-based cognitive therapy for depression (2nd ed.). Guilford Press."
+  ]
+}

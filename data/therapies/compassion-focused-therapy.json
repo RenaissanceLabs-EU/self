@@ -1,0 +1,41 @@
+{
+  "slug": "compassion-focused-therapy",
+  "name": "Compassion focused therapy",
+  "abbr": "CFT",
+  "line": "Shame and self-attack keep the mind in threat mode, and the capacity to feel safe and cared for can be trained.",
+  "idea": [
+    "CFT was developed for people who can see that a self-critical thought is unfair and still feel no better. They can say 'I know I am not worthless' in a flat or cold inner voice, and the feeling does not move. Paul Gilbert's explanation draws on evolution and attachment. Human brains have a system for detecting threat, a system for pursuing goals and rewards, and a system for calming down that is tied to feeling safe with others.",
+    "In people with heavy shame, the threat system runs most of the time and the soothing system is underused, often because warmth was scarce or unsafe early in life. Self-criticism acts on the body much like an outside attack. The brain responds to its own hostile voice with the same alarm.",
+    "CFT teaches that none of this is the person's fault. Nobody chose their genes, their brain or their childhood. From that starting point the person takes responsibility for training a different way of relating to themselves. Compassion here means noticing suffering and being committed to easing it, which often takes courage."
+  ],
+  "room": [
+    "The therapist explains the three emotion systems and helps the person see which one runs their days.",
+    "Together they trace where the self-critic came from and what it is trying to protect the person from, such as rejection or failure.",
+    "The person practices a slower, steadier breathing rhythm, along with a posture and tone of voice that settle the body.",
+    "Imagery exercises build a picture of a compassionate figure, or of the person at their wisest and kindest, and the person practices looking at their difficulties from that position.",
+    "Writing a letter to oneself from the compassionate position is a common exercise, as is chair work where the critic and the criticized part each get a voice.",
+    "Many people find kindness frightening or sad at first. The therapist expects this and treats these reactions as part of the work."
+  ],
+  "for": [
+    "High shame and self-criticism",
+    "Depression that has not responded fully to other therapy",
+    "Eating disorders",
+    "Trauma with strong shame or self-blame",
+    "Distress linked to hearing critical voices"
+  ],
+  "evidence": [
+    "The evidence is promising and still young. Systematic reviews find that CFT reduces self-criticism, shame and depressive symptoms across several clinical groups. Most trials have been small, many used group formats, and comparison conditions were often a waiting list or usual care.",
+    "There are few head-to-head trials against established therapies, so it is unclear whether CFT adds something beyond them for a given diagnosis. It is best seen as a well-reasoned approach for shame-based problems that needs larger trials."
+  ],
+  "length": "Commonly 12 to 20 sessions, individually or in a group; longer when difficulties are long-standing.",
+  "origins": "British psychologist Paul Gilbert developed it over several decades of work on shame and depression, and it took shape as a named therapy in the 2000s.",
+  "struggles": ["shame-and-self-criticism", "low-mood", "perfectionism", "trauma", "envy-and-comparison"],
+  "practices": ["self-compassion-break", "compassionate-letter", "loving-kindness", "slow-breathing"],
+  "areas": ["3300"],
+  "sources": [
+    "Gilbert, P. (2010). Compassion Focused Therapy: Distinctive Features. Routledge.",
+    "Gilbert, P., & Procter, S. (2006). Compassionate mind training for people with high shame and self-criticism: Overview and pilot study of a group therapy approach. Clinical Psychology & Psychotherapy.",
+    "Leaviss, J., & Uttley, L. (2015). Psychotherapeutic benefits of compassion-focused therapy: An early systematic review. Psychological Medicine.",
+    "Craig, C., Hiskey, S., & Spector, A. (2020). Compassion focused therapy: A systematic review of its effectiveness and acceptability in clinical populations. Expert Review of Neurotherapeutics."
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "code": "2900",
+  "name": "Social Processes & Social Issues",
+  "short": "Culture, family, gender, religion, society",
+  "line": "This area studies how the larger settings of life, such as culture, family, gender, religion, work and social position, shape people's minds and well-being.",
+  "summary": [
+    "Nobody grows up or lives as an individual only. People are born into a family, a language, a culture and a place in society, and these settings shape what they value, how they see themselves and what troubles them. This area studies those settings. Its topics include culture and ethnicity, marriage and family life, child rearing, gender roles, sexuality, religion, political attitudes, social class and the balance between work and home.",
+    "The work borders on sociology, anthropology and public health. Researchers run surveys in many countries to compare values and ways of thinking. They follow families and couples over years. Epidemiologists track large groups to see how social position and relationships relate to health and length of life. Interviews and fieldwork add the detail that numbers miss. Experiments are rare here, so much of the evidence shows associations, and cause has to be argued with care.",
+    "The area corrects a habit in psychology of treating problems as located inside one person. Loneliness, burnout and family conflict often make more sense when the surrounding conditions are in view. The research also shows how much of what feels natural is local custom. Many topics here are politically charged, which makes it especially important to separate well-supported findings from popular claims."
+  ],
+  "questions": [
+    "Which features of human psychology are universal, and which vary with culture?",
+    "How do social position and inequality get under the skin and affect health?",
+    "What makes close relationships and families last and do well?",
+    "How large are psychological differences between women and men, and where do they come from?",
+    "What part do religion and shared belief play in coping and in conflict?",
+    "How do people combine paid work with family life without lasting strain?"
+  ],
+  "ideas": [
+    {
+      "name": "Culture",
+      "text": "Culture is the set of shared meanings, practices and expectations that a group passes on. It shapes things as basic as how emotions are shown, what counts as polite and what a good life looks like. People mostly notice their own culture when they meet another one."
+    },
+    {
+      "name": "Independent and interdependent selves",
+      "text": "In some cultural settings people are encouraged to see themselves mainly as separate individuals with their own traits and goals. In others the self is understood more through relationships and roles. Both views exist everywhere to some degree, and the differences between countries are smaller and less tidy than early research suggested."
+    },
+    {
+      "name": "Social support",
+      "text": "Support from others comes as practical help, as information and as the sense of being cared about. The belief that help would be there if needed is linked to better health, sometimes more strongly than help received. Being part of a web of relationships is among the more reliable correlates of a long life."
+    },
+    {
+      "name": "The social gradient in health",
+      "text": "Health follows social position step by step. The pattern is seen at every level of income and status, so each rung tends to be healthier than the one below it. Explanations include material conditions, control over one's work and life, and long-lasting stress."
+    },
+    {
+      "name": "Family systems",
+      "text": "A family can be understood as a system in which each member's behavior affects and is affected by the others. A child's difficulty may be tied to tension between the parents, for example. Changing one relationship in the system tends to shift the others, which is the basis of family therapy."
+    },
+    {
+      "name": "Gender roles",
+      "text": "Societies hold expectations about how women and men should behave, and children learn them early. Sex refers to biological characteristics and gender to the social and psychological side. On most psychological measures, the distributions for women and men overlap heavily."
+    },
+    {
+      "name": "Minority stress",
+      "text": "Members of stigmatized groups face extra stressors on top of ordinary ones: discrimination, the expectation of rejection, and the effort of concealment. Ilan Meyer proposed this to explain higher rates of mental health problems among lesbian, gay and bisexual people. The model has since been applied to other minority groups."
+    },
+    {
+      "name": "Work-family conflict",
+      "text": "Paid work and family life compete for the same time and energy, and strain from one carries over into the other. The conflict is linked to exhaustion and lower satisfaction with both. Control over working hours and a fair division of household work reduce it."
+    },
+    {
+      "name": "Religion and coping",
+      "text": "Religion can provide community, meaning and practices for dealing with hardship. Researchers distinguish coping that draws on a sense of support and purpose from religious struggle, such as feeling punished or abandoned by God. The first tends to go with better adjustment and the second with worse."
+    },
+    {
+      "name": "Acculturation",
+      "text": "People who move between cultures have to work out how much to keep of the old and take on of the new. Research by John Berry and others suggests that those who manage to hold on to both generally do better than those who give up one or feel they belong to neither. How welcoming the receiving society is makes a large difference."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "People with stronger social relationships live longer.",
+      "detail": "A meta-analysis combined 148 studies that had measured people's social relationships and then followed them over time. Those with stronger relationships were about 50 percent more likely to be alive at follow-up. The link was comparable in size to well-known risk factors such as smoking.",
+      "status": "robust",
+      "note": "The studies are observational, so some of the link may reflect poor health leading to isolation.",
+      "source": "Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social relationships and mortality risk: A meta-analytic review. PLoS Medicine."
+    },
+    {
+      "claim": "Women and men are alike on most psychological measures.",
+      "detail": "Hyde reviewed 46 meta-analyses of gender differences in abilities, communication, personality and well-being. Most of the differences were small or close to zero. Larger differences appeared in a few areas, such as some motor skills, physical aggression and some aspects of sexuality.",
+      "status": "robust",
+      "source": "Hyde, J. S. (2005). The gender similarities hypothesis. American Psychologist."
+    },
+    {
+      "claim": "Health follows occupational rank step by step.",
+      "detail": "The Whitehall studies followed British civil servants, all with secure office jobs and access to health care. Illness and risk of death rose with each step down the employment grades. Differences in smoking and other habits explained only part of the pattern.",
+      "status": "robust",
+      "source": "Marmot, M. G., et al. (1991). Health inequalities among British civil servants: The Whitehall II study. The Lancet."
+    },
+    {
+      "claim": "Stigma and discrimination help explain higher rates of mental health problems in sexual minorities.",
+      "detail": "Meyer reviewed population studies showing more mood, anxiety and substance problems among lesbian, gay and bisexual people than among heterosexual people. He set out the minority stress model to account for it, and later research has supported the role of the stressors it names.",
+      "status": "robust",
+      "source": "Meyer, I. H. (2003). Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: Conceptual issues and research evidence. Psychological Bulletin."
+    },
+    {
+      "claim": "People in Western and East Asian cultures hold different views of the self.",
+      "detail": "Markus and Kitayama proposed that Western cultures foster an independent self and East Asian cultures an interdependent one, with effects on thinking, emotion and motivation. The paper became one of the most cited in psychology.",
+      "status": "mixed",
+      "note": "A 2002 meta-analysis found that the measured differences between countries were smaller and less consistent than the theory implied.",
+      "source": "Markus, H. R., & Kitayama, S. (1991). Culture and the self: Implications for cognition, emotion, and motivation. Psychological Review."
+    },
+    {
+      "claim": "How couples behave in conflict predicts whether they later separate.",
+      "detail": "Couples were recorded discussing a disagreement while their physiology was measured, and were followed up years later. Couples who showed more negativity than positivity, and more defensiveness and withdrawal, were more likely to have separated.",
+      "status": "mixed",
+      "note": "The patterns are informative, but the very high prediction rates often quoted came from models fitted to the same couples they were tested on, and critics expect lower accuracy in new samples.",
+      "source": "Gottman, J. M., & Levenson, R. W. (1992). Marital processes predictive of later dissolution: Behavior, physiology, and health. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "People who take part in religious life tend to live somewhat longer.",
+      "detail": "A meta-analysis of studies that measured religious involvement and followed people over time found lower mortality among the more involved. The association was strongest for public participation such as attending services.",
+      "status": "mixed",
+      "note": "The link shrinks when health, social ties and lifestyle are taken into account, and it cannot show that religion itself is the cause.",
+      "source": "McCullough, M. E., Hoyt, W. T., Larson, D. B., Koenig, H. G., & Thoresen, C. (2000). Religious involvement and mortality: A meta-analytic review. Health Psychology."
+    },
+    {
+      "claim": "Worry about money takes up mental capacity.",
+      "detail": "Shoppers with low incomes did worse on reasoning tasks after being asked to think about a large unexpected expense, and better-off shoppers were unaffected. Indian sugarcane farmers scored higher on the same kind of tasks after harvest, when they had money, than before it.",
+      "status": "mixed",
+      "note": "The analysis of the first study has been criticized, and several related laboratory findings on scarcity have not replicated.",
+      "source": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cognitive function. Science."
+    }
+  ],
+  "people": [
+    {"name": "Émile Durkheim", "years": "1858-1917", "for": "Sociologist who showed that suicide rates vary with how closely people are tied into social groups."},
+    {"name": "Murray Bowen", "years": "1913-1990", "for": "Developed family systems theory, which treats the family as an emotional unit."},
+    {"name": "Eleanor Maccoby", "years": "1917-2018", "for": "Reviewed the evidence on sex differences and studied how children are socialized into gender."},
+    {"name": "Harry Triandis", "years": "1926-2019", "for": "Developed the study of individualism and collectivism in cross-cultural psychology."},
+    {"name": "Geert Hofstede", "years": "1928-2020", "for": "Compared national cultures along a set of value dimensions using large surveys."},
+    {"name": "Sandra Bem", "years": "1944-2014", "for": "Challenged the view of masculinity and femininity as opposites and studied how gender shapes perception."},
+    {"name": "John Gottman", "years": "born 1942", "for": "Observed couples' interactions in detail to learn what distinguishes relationships that last."},
+    {"name": "Hazel Markus", "years": "born 1949", "for": "Showed how culture shapes the self, with Shinobu Kitayama."}
+  ],
+  "methods": [
+    "Cross-cultural surveys",
+    "Panel studies following households over years",
+    "Observation of couples and families",
+    "Epidemiological cohort studies",
+    "Interviews and ethnographic fieldwork",
+    "Time-use diaries"
+  ],
+  "use": [
+    {
+      "title": "Treat relationships as part of health",
+      "text": "Regular contact with people who matter is linked to health about as strongly as many habits doctors ask about. Keeping up a few steady ties, with a standing call or a weekly meal, is worth planning for in the same way as exercise."
+    },
+    {
+      "title": "Look at the conditions as well as the person",
+      "text": "Exhaustion or low mood can reflect a workload, a money worry or an unfair division of tasks at home. Asking what in the situation could change sometimes points to a more direct remedy than working on oneself alone."
+    },
+    {
+      "title": "Start disagreements gently",
+      "text": "Observations of couples suggest that contempt, defensiveness and withdrawal during conflict go with later trouble. Raising a complaint as a specific request, and staying in the conversation, gives the other person something to respond to."
+    },
+    {
+      "title": "Notice what is custom",
+      "text": "Much of what feels like the only normal way to raise children, show feelings or run a household is one tradition among several. Seeing it as custom makes it easier to keep what works and to understand people who do it differently."
+    }
+  ],
+  "related": {
+    "struggles": ["loneliness", "relationships-and-attachment", "burnout"],
+    "practices": ["reaching-out", "values-compass", "problem-solving"],
+    "therapies": ["family-and-systemic-therapy", "emotionally-focused-therapy", "interpersonal-therapy"],
+    "grow": ["secure-relationships", "values-and-meaning"]
+  },
+  "reading": [
+    "Putnam, R. D. (2000). Bowling alone: The collapse and revival of American community. Simon & Schuster.",
+    "Marmot, M. (2004). The status syndrome: How social standing affects our health and longevity. Times Books.",
+    "Mullainathan, S., & Shafir, E. (2013). Scarcity: Why having too little means so much. Times Books.",
+    "Heine, S. J. (2015). Cultural psychology (3rd ed.). W. W. Norton.",
+    "Henrich, J. (2020). The WEIRDest people in the world. Farrar, Straus and Giroux."
+  ]
+}

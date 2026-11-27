@@ -1,0 +1,77 @@
+{
+  "code": "3400",
+  "name": "Professional Psychological & Health Personnel Issues",
+  "short": "Training, ethics and the helpers themselves",
+  "line": "The study of how psychologists and other helping professionals are trained, supervised and held to ethical standards, and how much the individual helper matters.",
+  "summary": [
+    "This area turns psychology's attention on psychologists themselves and on other helping professionals. It studies how they are trained, licensed and supervised, what ethical rules bind them, how they make judgments, and how the work affects them. It also asks something clients care about: how much it matters which therapist a person sees, and what makes one professional more helpful than another.",
+    "Research here uses large datasets from clinics, where thousands of clients can be linked to the therapists who treated them. It also uses surveys of practitioners, analyses of recorded sessions and experiments on clinical judgment. Ethics is studied through professional codes, court cases and records of complaints. The results are sometimes uncomfortable for the profession. Clinicians tend to overrate their own results, years of experience do not reliably improve outcomes, and simple statistical rules often predict as well as expert judgment or better.",
+    "The area matters because the quality of help depends on the people who give it. Ethics codes exist because a client is in a vulnerable position and the relationship is unequal. Training standards and supervision exist to protect the public. For a person looking for help, this research offers practical guidance on what to expect from a professional and what rights a client has."
+  ],
+  "questions": [
+    "Why do some therapists get consistently better results than others?",
+    "What kind of training and practice makes a clinician more effective?",
+    "Does clinical supervision improve outcomes for clients, or mainly the supervisee's confidence?",
+    "When should a professional's judgment give way to a statistical rule?",
+    "How should confidentiality be weighed against the safety of other people?",
+    "How can helpers stay well in work that exposes them to so much distress?"
+  ],
+  "ideas": [
+    {"name": "The scientist-practitioner model", "text": "A 1949 conference in Boulder, Colorado, set the pattern for training clinical psychologists in the United States: a doctorate that combines research training with supervised clinical work. The aim is a clinician who can read evidence critically and add to it. A later model, agreed at Vail in 1973, puts more weight on practice and leads to the PsyD degree."},
+    {"name": "Evidence-based practice", "text": "Evidence-based practice in psychology means combining the best available research with clinical expertise, in light of the client's characteristics, culture and preferences. It is broader than choosing a therapy from a list. The clinician still has to judge how research on groups applies to the person in the room."},
+    {"name": "Informed consent", "text": "Before treatment or assessment begins, a client has the right to know what is proposed, what the alternatives are, what the likely benefits and risks are, what it costs, and that they can stop. Consent is an ongoing conversation that continues after the first form is signed. With children and with adults who cannot consent, special rules apply."},
+    {"name": "Confidentiality and its limits", "text": "What a client says stays with the professional, with a small number of exceptions set by law. Typical exceptions are serious risk to the client's life, serious danger to another person and suspected abuse of a child. In the 1976 Tarasoff case, the California Supreme Court held that a therapist has a duty to take reasonable steps to protect an identifiable person whom a client seriously threatens. Rules differ between countries and states, and a therapist should explain them at the start."},
+    {"name": "Boundaries and dual relationships", "text": "A professional relationship has limits that keep it safe for the client. A dual relationship arises when the therapist also holds another role in the client's life, such as friend, employer or business partner. Some overlaps are unavoidable in small communities and can be managed. Sexual contact with a client is prohibited in every professional code."},
+    {"name": "Supervision", "text": "In supervision, a more experienced clinician regularly reviews a trainee's work. It serves to teach, to support the trainee and to protect clients. Supervisees value it highly. Evidence that supervision improves client outcomes is thinner than its central place in training would suggest."},
+    {"name": "Therapist effects", "text": "Clients of some therapists improve more, on average, than clients of others, even when the therapists use the same approach. These differences are called therapist effects. They are not explained by age, profession or theoretical school. Interpersonal skill in difficult moments is one of the better-supported explanations."},
+    {"name": "Clinical and statistical judgment", "text": "A clinician can make a prediction by weighing the case in their head, or by entering the same information into a formula built from past cases. Paul Meehl showed in 1954 that the formula usually does as well or better. People are good at noticing what matters and poor at combining many pieces of information consistently."},
+    {"name": "Deliberate practice", "text": "Deliberate practice means working on specific skills just beyond one's current level, with feedback, and repeating until they improve. Applied to therapy, it includes reviewing recordings of one's own sessions and rehearsing responses to hard moments. It is put forward as an answer to the finding that experience alone does not make therapists better."},
+    {"name": "Burnout in helpers", "text": "People in caring work can become emotionally exhausted, grow detached from those they serve and lose their sense of doing the job well. Workload, lack of control and conflict between personal values and the demands of the job all contribute. Ethics codes treat self-care as part of competence, since a depleted professional makes poorer decisions."}
+  ],
+  "findings": [
+    {"claim": "Statistical formulas predict as well as or better than clinicians", "detail": "Grove and colleagues pooled 136 studies in which clinicians and formulas made the same predictions about health and behavior. Formulas matched or beat clinicians in the great majority of comparisons. The average advantage was modest.", "status": "robust", "note": "The result confirms Meehl's 1954 conclusion and has held for decades. Uptake of formulas in practice remains low.", "source": "Grove, W. M., Zald, D. H., Lebow, B. S., Snitz, B. E., & Nelson, C. (2000). Clinical versus mechanical prediction: A meta-analysis. Psychological Assessment."},
+    {"claim": "Therapists differ in how effective they are", "detail": "Using session-by-session data from a university counseling center, the researchers ranked therapists by how quickly their clients improved. Clients of the most effective therapists recovered far faster than clients of the least effective. Training background and theoretical orientation did not explain the gap.", "status": "robust", "note": "Across many studies, therapist differences account for a small but consistent share of outcome.", "source": "Okiishi, J., Lambert, M. J., Nielsen, S. L., & Ogles, B. M. (2003). Waiting for supershrink: An empirical analysis of therapist effects. Clinical Psychology & Psychotherapy."},
+    {"claim": "Therapists do not automatically improve with experience", "detail": "The outcomes of 170 therapists and more than 6,500 clients were followed over several years. On average, client outcomes did not improve as therapists gained experience, and declined very slightly. Some individual therapists did get better over time.", "status": "mixed", "note": "Findings across studies are inconsistent. Settings that build in feedback and structured practice may be an exception.", "source": "Goldberg, S. B., Rousmaniere, T., Miller, S. D., Whipple, J., Nielsen, S. L., Hoyt, W. T., & Wampold, B. E. (2016). Do psychotherapists improve with time and experience? A longitudinal analysis of outcomes in a clinical setting. Journal of Counseling Psychology."},
+    {"claim": "Clinicians overrate their own effectiveness", "detail": "Mental health professionals from several disciplines were asked to compare their skills with those of their peers. On average they placed themselves around the 80th percentile, and none rated themselves below average.", "status": "mixed", "note": "This is a single survey. It fits the better-than-average effect found in many other professions.", "source": "Walfish, S., McAlister, B., O'Donnell, P., & Lambert, M. J. (2012). An investigation of self-assessment bias in mental health providers. Psychological Reports."},
+    {"claim": "Therapists rarely foresee which clients will get worse", "detail": "Therapists were asked to predict which of their current clients would end treatment worse off. They predicted this for almost no one and missed nearly all of the clients who did deteriorate. A statistical method using weekly questionnaire scores identified most of them.", "status": "mixed", "note": "The study comes from one clinic. Its conclusion fits the wider literature on clinical judgment.", "source": "Hannan, C., Lambert, M. J., Harmon, C., Nielsen, S. L., Smart, D. W., Shimokawa, K., & Sutton, S. W. (2005). A lab test and algorithms for identifying clients at risk for treatment failure. Journal of Clinical Psychology."},
+    {"claim": "More effective therapists spend more time on deliberate practice", "detail": "Therapists whose clients had better outcomes reported spending more time alone on activities aimed at improving specific skills, such as reviewing difficult cases. Years of experience did not predict outcomes.", "status": "mixed", "note": "The data are self-reported and correlational. Experimental tests of deliberate practice in therapy are still few.", "source": "Chow, D. L., Miller, S. D., Seidel, J. A., Kane, R. T., Thornton, J. A., & Andrews, W. P. (2015). The role of deliberate practice in the development of highly effective psychotherapists. Psychotherapy."},
+    {"claim": "Helpers with little formal training do as well as professionals", "detail": "Durlak reviewed 42 studies that compared professionals with paraprofessional helpers such as trained volunteers. Paraprofessionals achieved outcomes equal to or better than those of professionals.", "status": "contested", "note": "Critics pointed to weak study designs and narrow problems (Nietzel and Fisher, 1981). Later reviews find the advantage of long formal training for client outcomes to be small, and the question is still argued.", "source": "Durlak, J. A. (1979). Comparative effectiveness of paraprofessional and professional helpers. Psychological Bulletin."},
+    {"claim": "Burnout in helping work has three measurable parts", "detail": "Maslach and Jackson developed a questionnaire with people working in human services. Three components emerged: emotional exhaustion, a detached or cynical stance toward the people served, and a reduced sense of accomplishment.", "status": "robust", "note": "The three-part structure is widely replicated. Where burnout ends and depression begins is debated.", "source": "Maslach, C., & Jackson, S. E. (1981). The measurement of experienced burnout. Journal of Occupational Behaviour."}
+  ],
+  "people": [
+    {"name": "Lightner Witmer", "years": "1867-1956", "for": "Opened the first psychological clinic in 1896 and named clinical psychology."},
+    {"name": "David Shakow", "years": "1901-1981", "for": "Chief architect of the scientist-practitioner model of training."},
+    {"name": "Paul Meehl", "years": "1920-2003", "for": "Showed that statistical prediction matches or beats clinical judgment."},
+    {"name": "Carl Rogers", "years": "1902-1987", "for": "Opened therapy sessions to recording and research, and studied the therapist's personal qualities."},
+    {"name": "Michael Lambert", "years": "contemporary", "for": "Developed routine outcome monitoring and documented differences between therapists."},
+    {"name": "Christina Maslach", "years": "born 1946", "for": "Defined and measured burnout in the helping professions."},
+    {"name": "K. Anders Ericsson", "years": "1947-2020", "for": "Developed the concept of deliberate practice, later applied to the training of therapists."}
+  ],
+  "methods": [
+    "Multilevel analysis separating therapist and client effects",
+    "Routine outcome data from clinics",
+    "Coding of recorded sessions for competence and adherence",
+    "Surveys of practitioners",
+    "Studies comparing clinical and statistical prediction",
+    "Analysis of ethics codes, complaints and court rulings"
+  ],
+  "use": [
+    {"title": "Ask before starting", "text": "A person seeking therapy can ask whether the therapist is licensed, what approach they suggest and why, and how progress will be checked. A good professional welcomes these questions. Clear answers at the start are a sign of sound practice."},
+    {"title": "Know the rules of confidentiality", "text": "What is said in therapy stays there, apart from a few exceptions set by law, mostly about serious danger to the client or to someone else. A therapist should explain these limits in the first session. Anyone unsure can ask directly what would and would not be passed on."},
+    {"title": "Changing therapist is allowed", "text": "Therapists differ in how well they help, and the fit between two people matters. Someone who has given it a fair try and sees no progress can raise it with the therapist. Moving to another therapist is a reasonable choice and no failure on the client's part."},
+    {"title": "For helpers: seek feedback on purpose", "text": "People in any helping role tend to think they are doing better than the data show. Asking the people served how things are going, and measuring outcomes where possible, corrects the picture. Time set aside to practice one specific skill does more than years of repetition."}
+  ],
+  "related": {
+    "struggles": ["burnout"],
+    "practices": ["mood-check-in"],
+    "therapies": ["person-centered-therapy", "cbt"],
+    "grow": ["learning-how-to-learn"]
+  },
+  "reading": [
+    "American Psychological Association (2017). Ethical principles of psychologists and code of conduct. American Psychological Association.",
+    "Meehl, P. E. (1954). Clinical versus statistical prediction: A theoretical analysis and a review of the evidence. University of Minnesota Press.",
+    "Koocher, G. P., & Keith-Spiegel, P. (2016). Ethics in psychology and the mental health professions (4th ed.). Oxford University Press.",
+    "Castonguay, L. G., & Hill, C. E. (Eds.) (2017). How and why are some therapists better than others? American Psychological Association.",
+    "Rousmaniere, T., Goodyear, R. K., Miller, S. D., & Wampold, B. E. (Eds.) (2017). The cycle of excellence: Using deliberate practice to improve supervision and training. Wiley."
+  ]
+}

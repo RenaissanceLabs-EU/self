@@ -1,0 +1,155 @@
+{
+  "code": "2600",
+  "name": "Psychology & the Humanities",
+  "short": "Mind in philosophy, art and story",
+  "line": "This area is where psychology meets philosophy, literature and the arts, and asks about meaning, experience, creativity and the stories people live by.",
+  "summary": [
+    "Psychology grew out of philosophy and has never fully left it. This area covers the questions the two still share: what consciousness is, whether people have free will, how a person stays the same over a lifetime. It also covers the psychology of literature, music and visual art, both how they are made and what they do to the people who take them in. Meaning is the common thread, the sense people make of their experience.",
+    "The methods are more varied than elsewhere in psychology. Philosophers of mind analyze concepts and test them with thought experiments. Phenomenologists describe experience as it is lived, in careful first-person detail. Narrative researchers collect life stories and look for patterns in how people tell them. Others run experiments on what people find beautiful or moving. Interpretation has a larger place here, and scholars argue openly about how far measurement can reach.",
+    "Much of what matters most to people sits in this territory. Therapy relies on helping someone find words and a story for what has happened to them. People turn to music, books and images to manage feelings and to feel less alone. The area keeps psychology honest about what its experiments leave out, and several popular claims about art and the mind have turned out to be much weaker than first reported."
+  ],
+  "questions": [
+    "How does physical activity in a brain relate to conscious experience?",
+    "In what sense, if any, are human choices free?",
+    "What makes a life feel meaningful to the person living it?",
+    "Why do people seek out art that makes them sad or afraid?",
+    "Can first-person experience be studied scientifically without losing what makes it first-person?",
+    "Where does creativity come from, and can it be taught?"
+  ],
+  "ideas": [
+    {
+      "name": "The mind-body problem",
+      "text": "Brain activity can be measured from outside, and experience is known only from inside. How the two relate is one of the oldest questions in philosophy. Positions range from the view that mind is brain activity under another description to the view that experience cannot be explained in physical terms."
+    },
+    {
+      "name": "Free will",
+      "text": "People feel that they choose, and science describes behavior as caused. Some philosophers conclude that free will is an illusion. Many others hold that freedom means acting from one's own reasons and values without coercion, which is compatible with a brain that follows natural laws."
+    },
+    {
+      "name": "Phenomenology",
+      "text": "Phenomenology is the disciplined description of experience as it appears to the person having it, before theories are applied. It asks what grief or shame or listening to music is like from the inside. Its descriptions have shaped existential and humanistic therapy and research interviews."
+    },
+    {
+      "name": "Explaining and understanding",
+      "text": "The natural sciences explain events by causes. The humanities try to understand actions by their meaning to the people involved. Psychology uses both, and a recurring debate concerns how to combine them when studying a single person's life."
+    },
+    {
+      "name": "Narrative identity",
+      "text": "From adolescence on, people build an internal story of their life that ties past, present and expected future together. The story selects and interprets, and it changes as life goes on. Researchers study its themes, such as whether hard episodes are told as leading somewhere good."
+    },
+    {
+      "name": "Meaning in life",
+      "text": "Viktor Frankl argued, drawing on his years in concentration camps, that the search for meaning is a basic human motive. Researchers now describe felt meaning as having a sense of purpose, a sense that life is coherent, and a sense that it matters. People who report more meaning also tend to report better well-being."
+    },
+    {
+      "name": "Empirical aesthetics",
+      "text": "Gustav Fechner began testing aesthetic preferences by experiment in the 1870s. The field studies what people find pleasing or moving and why. Familiarity, moderate complexity and the ease with which something is perceived all raise liking, while personal and cultural history account for much of the rest."
+    },
+    {
+      "name": "Creativity",
+      "text": "Psychologists define a creative product as one that is both new and useful or fitting. Creativity draws on knowledge of a field, on generating many options, and on judging which are good. The romantic link between creative genius and mental illness has only limited support in the data."
+    },
+    {
+      "name": "Moral intuition and reasoning",
+      "text": "People often judge an act right or wrong in an instant and find reasons afterward. This has led some psychologists to argue that intuition leads and reasoning mostly follows. Others reply that reasoning shapes intuitions over time, through reflection and argument with other people."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Repeated exposure to something makes people like it more.",
+      "detail": "Zajonc showed people unfamiliar words, symbols and faces different numbers of times. The more often an item had been seen, the more favorably it was rated. A later meta-analysis of many such experiments confirmed the effect, which is strongest for brief exposures and fades with too much repetition.",
+      "status": "robust",
+      "source": "Zajonc, R. B. (1968). Attitudinal effects of mere exposure. Journal of Personality and Social Psychology Monograph Supplement."
+    },
+    {
+      "claim": "Writing about painful experiences has a small benefit for health and well-being.",
+      "detail": "Students wrote for fifteen minutes on four days in a row, either about a trauma and their feelings about it or about trivial topics. Those who wrote about trauma later made fewer visits to the health center. A meta-analysis of the many studies that followed found a small average benefit.",
+      "status": "mixed",
+      "note": "Effects are small and vary by person and setting, and some studies find none.",
+      "source": "Pennebaker, J. W., & Beall, S. K. (1986). Confronting a traumatic event: Toward an understanding of inhibition and disease. Journal of Abnormal Psychology."
+    },
+    {
+      "claim": "People who tell their hard times as leading to something good report higher well-being.",
+      "detail": "Adults and students told key scenes from their lives. Those whose stories more often moved from a bad event to a good outcome scored higher on measures of well-being, and those whose stories moved from good to bad scored lower.",
+      "status": "mixed",
+      "note": "The link is correlational, so it is unclear whether the way of telling improves well-being or reflects it.",
+      "source": "McAdams, D. P., Reynolds, J., Lewis, M., Patten, A. H., & Bowman, P. J. (2001). When bad things turn good and good things turn bad: Sequences of redemption and contamination in life narrative and their relation to psychosocial adaptation in midlife adults and in students. Personality and Social Psychology Bulletin."
+    },
+    {
+      "claim": "Moral judgments often come from quick intuition, with reasons supplied afterward.",
+      "detail": "Haidt gathered evidence that people reach moral verdicts quickly and hold on to them even when they cannot defend them, a reaction he called moral dumbfounding. He proposed that reasoning mostly serves to justify intuitions to others.",
+      "status": "mixed",
+      "note": "Later studies suggest that many 'dumbfounded' participants did have reasons, and the balance between intuition and reasoning is still debated.",
+      "source": "Haidt, J. (2001). The emotional dog and its rational tail: A social intuitionist approach to moral judgment. Psychological Review."
+    },
+    {
+      "claim": "Reading a short piece of literary fiction improves the ability to read other people's minds.",
+      "detail": "Participants who read a few pages of literary fiction scored higher on tests of inferring others' thoughts and feelings than those who read popular fiction or nonfiction. The study was widely reported as proof that literature builds empathy.",
+      "status": "contested",
+      "note": "Larger replications did not find the effect, though people who have read more fiction over their lives do tend to score somewhat higher on such tests.",
+      "source": "Kidd, D. C., & Castano, E. (2013). Reading literary fiction improves theory of mind. Science."
+    },
+    {
+      "claim": "Listening to Mozart makes people smarter.",
+      "detail": "College students did slightly better on spatial reasoning tasks for a few minutes after listening to a Mozart sonata than after silence or relaxation instructions. The finding was turned into the popular 'Mozart effect' and a market for music aimed at babies.",
+      "status": "contested",
+      "note": "A meta-analysis of nearly forty studies found little or no effect, and what remains is explained by any enjoyable, arousing stimulus.",
+      "source": "Rauscher, F. H., Shaw, G. L., & Ky, K. N. (1993). Music and spatial task performance. Nature."
+    },
+    {
+      "claim": "Creative occupations are linked to mental illness only in limited ways.",
+      "detail": "A Swedish registry study of about 300,000 people with severe mental disorders compared them and their relatives with the general population. People with bipolar disorder, and healthy siblings of people with schizophrenia or bipolar disorder, were somewhat more often in creative professions. For most other diagnoses there was no such link.",
+      "status": "mixed",
+      "note": "Occupation is a rough measure of creativity, and the associations are modest.",
+      "source": "Kyaga, S., et al. (2011). Creativity and mental disorder: Family study of 300 000 people with severe mental disorder. British Journal of Psychiatry."
+    }
+  ],
+  "people": [
+    {"name": "William James", "years": "1842-1910", "for": "Philosopher and psychologist who described the stream of consciousness and studied religious experience."},
+    {"name": "Franz Brentano", "years": "1838-1917", "for": "Argued that mental states are always about something, an idea that shaped phenomenology."},
+    {"name": "Maurice Merleau-Ponty", "years": "1908-1961", "for": "Described perception as the activity of a living body in a world, drawing on psychology and philosophy together."},
+    {"name": "Viktor Frankl", "years": "1905-1997", "for": "Psychiatrist and camp survivor who made the search for meaning the center of his therapy."},
+    {"name": "Rudolf Arnheim", "years": "1904-2007", "for": "Applied Gestalt psychology to painting, film and architecture."},
+    {"name": "Daniel Berlyne", "years": "1924-1976", "for": "Revived experimental aesthetics with studies of novelty, complexity and arousal."},
+    {"name": "Jerome Bruner", "years": "1915-2016", "for": "Argued that people make sense of their lives through stories and helped found narrative psychology."}
+  ],
+  "methods": [
+    "Conceptual analysis and thought experiments",
+    "Phenomenological interviews",
+    "Life-story interviews and narrative coding",
+    "Experiments on aesthetic preference",
+    "Close reading of texts and case histories",
+    "Historical and biographical study"
+  ],
+  "use": [
+    {
+      "title": "Write it down",
+      "text": "Putting a difficult experience into words, privately and without concern for style, helps some people organize it. Fifteen to twenty minutes on a few separate days is the usual format. The benefit is modest on average, and stopping is sensible if the writing only stirs things up."
+    },
+    {
+      "title": "Listen to the story being told",
+      "text": "The account a person gives of their own life highlights some events and passes over others. Noticing which scenes get told, and how they end, shows what the story is doing. A hard chapter can often be told truthfully in more than one way."
+    },
+    {
+      "title": "Use art on purpose",
+      "text": "Most people already pick music, books and films to shift or deepen a mood. Doing this with a little thought, such as choosing what to listen to after a bad day, makes it a dependable way to regulate feeling."
+    },
+    {
+      "title": "Ask what matters",
+      "text": "A sense of meaning tends to come from commitments to people, work or causes that a person judges worthwhile. Naming these in plain words makes daily choices easier to weigh."
+    }
+  ],
+  "related": {
+    "struggles": ["grief"],
+    "practices": ["expressive-writing", "values-compass", "best-possible-self"],
+    "therapies": ["person-centered-therapy", "psychodynamic-therapy"],
+    "grow": ["values-and-meaning", "creativity", "perspective-and-wisdom"]
+  },
+  "reading": [
+    "James, W. (1902). The varieties of religious experience. Longmans, Green.",
+    "Frankl, V. E. (1959). Man's search for meaning. Beacon Press.",
+    "Arnheim, R. (1954). Art and visual perception: A psychology of the creative eye. University of California Press.",
+    "Bruner, J. (1990). Acts of meaning. Harvard University Press.",
+    "Nagel, T. (1974). What is it like to be a bat? The Philosophical Review."
+  ]
+}

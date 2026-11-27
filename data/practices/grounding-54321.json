@@ -1,0 +1,45 @@
+{
+  "slug": "grounding-54321",
+  "title": "5-4-3-2-1 grounding",
+  "minutes": 3,
+  "kind": "attention",
+  "line": "Count your way through your five senses to come back into the room when fear or a memory has pulled you away.",
+  "why": [
+    "When anxiety spikes, or a memory pulls you under, your attention narrows onto the threat. The room you are sitting in fades. You may feel unreal or far away. Your alarm system is reacting to something in your head as if it were happening in front of you.",
+    "Grounding turns your attention outward, to what your senses can pick up right now. Looking for five things takes some effort, which leaves less room for the spiral. What you find is usually ordinary: a chair, a hum, the floor under your feet. That gives your body current information about where you are. The feeling may still be there afterwards, often weaker than before."
+  ],
+  "steps": [
+    "Put both feet on the floor and name five things you can see.",
+    "Name four things you can touch, and feel each one.",
+    "Name three things you can hear.",
+    "Name two things you can smell.",
+    "Name one thing you can taste.",
+    "Say where you are and what day it is, then check how strong the feeling is now."
+  ],
+  "tips": [
+    "If you can't find a smell or a taste, name two smells you like. The exact count is less important than looking outward.",
+    "If one sense is hard to use where you are, swap it for another. Five things you can see, done twice, is fine.",
+    "With panic, use this to stay in the moment while the wave passes. Panic peaks and falls without your help."
+  ],
+  "evidence": "Grounding is taught in treatment manuals for trauma and in dialectical behavior therapy, and many people find it helps in the moment. This particular exercise has not been tested alone in controlled trials, so its support is clinical experience. It gets you through a hard moment and leaves the cause of the distress untouched.",
+  "struggles": ["panic", "trauma", "anxiety-and-worry"],
+  "therapies": ["dbt", "trauma-focused-cbt"],
+  "sources": [
+    "Najavits, L. M. (2002). Seeking Safety: A Treatment Manual for PTSD and Substance Abuse. Guilford Press.",
+    "Linehan, M. M. (2015). DBT Skills Training Manual (2nd ed.). Guilford Press."
+  ],
+  "widget": {
+    "type": "guided",
+    "steps": [
+      {"text": "Put both feet on the floor. Take one slow breath out."},
+      {"text": "Look around and find five things you can see. Name each one, out loud or silently."},
+      {"text": "Pick one of them and look closer. Notice its color and its edges."},
+      {"text": "Find four things you can touch. Feel each one: the fabric on your leg, the chair, the floor, the air on your skin."},
+      {"text": "Listen for three sounds. Start with the one farthest away."},
+      {"text": "Find two things you can smell. If nothing is there, smell your sleeve or your hands."},
+      {"text": "Notice one thing you can taste. A sip of water counts."},
+      {"text": "Say to yourself where you are and what day it is."},
+      {"text": "Take one more slow breath. Check how strong the feeling is now compared with when you started."}
+    ]
+  }
+}

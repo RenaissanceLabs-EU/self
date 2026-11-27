@@ -1,0 +1,41 @@
+{
+  "slug": "behavioral-activation",
+  "name": "Behavioral activation",
+  "abbr": "BA",
+  "line": "Depression shrinks a life, and rebuilding activity that matters, before the mood improves, is what lifts it.",
+  "idea": [
+    "When someone is depressed, everything costs more effort and gives less back. So they do less. They cancel plans, stay in bed longer and put off tasks. This brings a little relief, and it makes sense. It also removes the contact, movement and small achievements that normally keep mood up. Life gets narrower, mood drops further, and the person does even less.",
+    "Behavioral activation treats this spiral as the main thing keeping depression going. It does not ask the person to feel motivated first. In depression, motivation tends to arrive after starting, so the therapy works from the outside in: act according to a plan, then notice what happens to mood.",
+    "The plan is personal. It is built around what the person values and what their own records show helps. Avoidance gets close attention, including quiet forms such as ruminating, scrolling or sleeping to get away from a feeling."
+  ],
+  "room": [
+    "The person keeps a simple log of what they do hour by hour and how their mood moves with it. Therapist and client read it together to find what lifts mood and what sinks it.",
+    "They list activities that give a sense of pleasure, achievement or closeness, and connect them to what the person cares about.",
+    "Activities are scheduled into the week at specific times, starting small enough to be doable on a bad day.",
+    "When a plan was not carried out, the session looks at what got in the way and solves that problem, without blame.",
+    "Avoidance patterns are named and replaced with an alternative action. Rumination is treated as a behavior to notice and step out of.",
+    "Tasks that have piled up, such as bills or unanswered messages, are broken into steps and worked through."
+  ],
+  "for": [
+    "Depression, from mild to severe",
+    "Low mood with withdrawal and loss of interest",
+    "Depression alongside a physical illness",
+    "Depression in later life",
+    "Preventing relapse after recovery"
+  ],
+  "evidence": [
+    "The evidence for depression is strong. A 1996 study that took cognitive therapy apart found that the activation part alone did as well as the full package. A later trial found it comparable to antidepressant medication for more severe depression. In 2016 a large British trial, COBRA, found that behavioral activation delivered by junior mental health workers was no worse than CBT delivered by more highly trained therapists, at lower cost.",
+    "Outside depression the evidence is thinner. There are encouraging studies for anxiety and for substance use, though far fewer of them. Like all depression treatments, it does not work for everyone, and some people need something added."
+  ],
+  "length": "Usually 10 to 20 weekly sessions; brief versions of 6 to 12 sessions also exist.",
+  "origins": "Peter Lewinsohn laid the behavioral groundwork in the 1970s. Neil Jacobson and colleagues, including Christopher Martell and Sona Dimidjian, developed the modern therapy after their 1996 study.",
+  "struggles": ["low-mood", "burnout", "procrastination", "rumination", "loneliness"],
+  "practices": ["activity-plan", "mood-check-in", "values-compass", "problem-solving", "opposite-action"],
+  "areas": ["3300"],
+  "sources": [
+    "Jacobson, N. S., Dobson, K. S., Truax, P. A., Addis, M. E., Koerner, K., Gollan, J. K., Gortner, E., & Prince, S. E. (1996). A component analysis of cognitive-behavioral treatment for depression. Journal of Consulting and Clinical Psychology.",
+    "Dimidjian, S., Hollon, S. D., Dobson, K. S., et al. (2006). Randomized trial of behavioral activation, cognitive therapy, and antidepressant medication in the acute treatment of adults with major depression. Journal of Consulting and Clinical Psychology.",
+    "Richards, D. A., Ekers, D., McMillan, D., et al. (2016). Cost and outcome of behavioural activation versus cognitive behavioural therapy for depression (COBRA): A randomised, controlled, non-inferiority trial. The Lancet.",
+    "Martell, C. R., Dimidjian, S., & Herman-Dunn, R. (2010). Behavioral Activation for Depression: A Clinician's Guide. Guilford Press."
+  ]
+}

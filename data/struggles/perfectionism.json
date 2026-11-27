@@ -1,0 +1,54 @@
+{
+  "slug": "perfectionism",
+  "title": "Perfectionism",
+  "line": "Whatever you achieve, it never feels like enough, and one mistake can cancel a hundred things done well.",
+  "feels": [
+    "Checking and rechecking work that was already fine",
+    "Putting things off because you cannot do them well enough right now",
+    "Seeing only the flaw in something others praise",
+    "A brief sense of relief after a success, and then a higher bar",
+    "Feeling that your worth depends on how you perform",
+    "Finding it hard to rest, delegate or hand something in",
+    "Dread of being criticized or found out"
+  ],
+  "sense": [
+    "High standards are often a good thing. They build skill and they tend to be rewarded, which is one reason perfectionism is hard to question. Many people learned early that approval followed achievement, or that mistakes had a high price. Aiming for flawless work was a way to stay safe and valued.",
+    "Roz Shafran, Zafra Cooper and Christopher Fairburn describe the problem version, clinical perfectionism, as basing your self-worth almost entirely on striving for and meeting demanding standards, despite the costs. The standard works as a pass or fail test of you as a person. That turns every task into a threat and brings on checking, overworking, comparing, and sometimes avoiding the task altogether.",
+    "The model also explains why it never feels like enough. If you fall short, you criticize yourself and conclude you must try harder. If you succeed, you discount it: the standard must have been too easy, so you raise it. Both outcomes keep the system running. Attention narrows to errors, and the rest of life, such as rest and friends, gets squeezed out. Research links this pattern to anxiety, depression and eating disorders."
+  ],
+  "loop": [
+    {"label": "Worth depends on achieving", "text": "You feel acceptable only when you meet a demanding standard.", "practice": "values-compass"},
+    {"label": "Rigid rule", "text": "You set an all-or-nothing rule, such as never making a mistake in a report.", "practice": "thought-record"},
+    {"label": "Overworking or avoiding", "text": "You check, redo and stay late, or you put the task off because it cannot be done perfectly.", "practice": "fear-ladder"},
+    {"label": "Biased verdict", "text": "You zoom in on the flaw, and if there is none, you decide the bar was too low.", "practice": "three-good-things"},
+    {"label": "Self-criticism", "text": "You attack yourself for falling short, which ties your worth even more tightly to the next performance.", "practice": "self-compassion-break"}
+  ],
+  "helps": [
+    {"title": "Run a good-enough experiment", "text": "Pick a low-stakes task and do it to a deliberate eighty percent: send the email after one read, or stop preparing after a set time. Write down what you predict will happen, then what did. Repeat with slightly bigger tasks.", "practice": "fear-ladder"},
+    {"title": "Set a time limit before you start", "text": "Decide how long the task deserves and stop when the time is up. Perfectionism lets work expand without end. A limit forces you to choose what matters in the task.", "practice": null},
+    {"title": "Catch the all-or-nothing rule", "text": "Write down the rule you are following, for example \"if it is not excellent it is worthless\". Then write a more flexible version that you would accept from a colleague. Look for the range between perfect and failed.", "practice": "thought-record"},
+    {"title": "Count what went well", "text": "Each evening, write down a few things that went well and your part in them, including small ones. This pushes back against the habit of noticing only errors and dismissing successes.", "practice": "three-good-things"},
+    {"title": "Answer the critic with a kinder coach", "text": "After a mistake, notice the tone you use with yourself. Say what a good coach would say: acknowledge that it stings, name what to learn, and move on. Research suggests that self-compassion supports motivation to improve, contrary to the fear that it makes people slack.", "practice": "self-compassion-break"},
+    {"title": "Widen what your worth rests on", "text": "List the areas of life that matter to you besides performance, such as friendship, health or being a good sibling. Put one hour this week into an area you have been neglecting, and do it without trying to be good at it.", "practice": "values-compass"}
+  ],
+  "someone": [
+    "Telling a perfectionist to relax or lower their standards usually sounds like being told to stop caring. Show that your regard for them does not depend on results. Comment on their kindness and humor as well as on achievements.",
+    "Be open about your own mistakes and how you get past them. If you manage or teach them, be clear about what good enough looks like for a given task, because they may otherwise assume the answer is perfect."
+  ],
+  "more_help": [
+    "See a professional if perfectionism is driving exhaustion, procrastination, anxiety or low mood, if it has taken over your relationship with food, exercise or your body, or if you cannot finish or hand in work. It is also worth getting help when a mistake leads to days of self-attack or to thoughts of harming yourself.",
+    "Cognitive behavioral therapy for perfectionism, developed by Shafran and colleagues, has support from controlled trials, including guided self-help formats. It uses behavioral experiments, work on all-or-nothing thinking and on self-criticism, and broadening the base of self-worth. Compassion focused therapy addresses the harsh inner critic. Schema therapy is an option when the pattern is long-standing and tied to early experiences."
+  ],
+  "therapies": ["cbt", "compassion-focused-therapy", "act", "schema-therapy"],
+  "grow": ["self-compassion", "values-and-meaning", "goals-and-motivation", "creativity"],
+  "areas": ["3200", "3100", "3300"],
+  "film": null,
+  "sources": [
+    "Shafran, R., Cooper, Z., & Fairburn, C. G. (2002). Clinical perfectionism: A cognitive-behavioural analysis. Behaviour Research and Therapy.",
+    "Egan, S. J., Wade, T. D., & Shafran, R. (2011). Perfectionism as a transdiagnostic process: A clinical review. Clinical Psychology Review.",
+    "Frost, R. O., Marten, P., Lahart, C., & Rosenblate, R. (1990). The dimensions of perfectionism. Cognitive Therapy and Research.",
+    "Hewitt, P. L., & Flett, G. L. (1991). Perfectionism in the self and social contexts: Conceptualization, assessment, and association with psychopathology. Journal of Personality and Social Psychology.",
+    "Egan, S. J., Wade, T. D., Shafran, R., & Antony, M. M. (2014). Cognitive-behavioral treatment of perfectionism. Guilford Press.",
+    "Breines, J. G., & Chen, S. (2012). Self-compassion increases self-improvement motivation. Personality and Social Psychology Bulletin."
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "creativity",
+  "title": "Creativity",
+  "line": "You can have more and better ideas by making lots of them, stepping away at the right moments, and judging them later.",
+  "what": [
+    "Researchers define a creative idea as one that is both new and useful for its purpose. That covers a painting or a song, and it also covers a fix for a scheduling problem or a new way to explain something to a child. Creativity draws on ordinary mental abilities that everyone has: remembering, combining, noticing a likeness between distant things, and judging what works.",
+    "Creative work has two modes. In one you generate options freely. In the other you select and refine. Most people switch to judging too early and discard ideas before they have enough to choose from. Learning to keep the two apart, and to produce many attempts, is most of what can be trained."
+  ],
+  "science": [
+    {
+      "claim": "Groups brainstorming aloud produce fewer ideas than the same people working alone",
+      "detail": "Experiments going back decades show that people generating ideas separately, with their lists then pooled, come up with more ideas than the same number of people brainstorming together. The main reason is that only one person can talk at a time, so the others lose or hold back ideas while waiting.",
+      "status": "robust",
+      "source": "Diehl, M., & Stroebe, W. (1987). Productivity loss in brainstorming groups: Toward the solution of a riddle. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Taking a break from a problem helps solve it",
+      "detail": "A meta-analysis of 117 studies found that setting a problem aside for a while improved later problem solving. The benefit was larger for open-ended tasks and when the break was filled with something undemanding. Why it works is still debated.",
+      "status": "robust",
+      "source": "Sio, U. N., & Ormerod, T. C. (2009). Does incubation enhance problem solving? A meta-analytic review. Psychological Bulletin."
+    },
+    {
+      "claim": "Openness to experience is the trait most tied to creativity",
+      "detail": "A meta-analysis of personality studies of scientists and artists found that creative people were consistently more open to new experience and less conventional than their peers. Openness covers curiosity, imagination and interest in ideas and art.",
+      "status": "robust",
+      "source": "Feist, G. J. (1998). A meta-analysis of personality in scientific and artistic creativity. Personality and Social Psychology Review."
+    },
+    {
+      "claim": "Walking boosts idea generation",
+      "detail": "In four experiments, people came up with more novel uses for everyday objects while walking, indoors or outdoors, than while sitting. Walking did not help on a task with a single correct answer. The studies were short and done mostly with students, and the effect needs testing on real creative work.",
+      "status": "mixed",
+      "source": "Oppezzo, M., & Schwartz, D. L. (2014). Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition."
+    },
+    {
+      "claim": "Interest in the task supports creativity, and the effect of rewards depends on how they are used",
+      "detail": "Teresa Amabile's studies found that people did more creative work when driven by interest in the task, and less when they expected to be evaluated or were paid simply for doing it. Later research found that rewards given specifically for creative results can raise creativity. The simple claim that rewards kill creativity is too strong.",
+      "status": "mixed",
+      "source": "Amabile, T. M. (1996). Creativity in Context. Westview Press."
+    }
+  ],
+  "do": [
+    {
+      "title": "Aim for quantity first",
+      "text": "Set a number: twenty titles, ten sketches, fifteen ways to open the talk. Write all of them down, including the weak and obvious ones. The better ideas tend to come after the first easy ones are used up.",
+      "practice": null
+    },
+    {
+      "title": "Separate making from judging",
+      "text": "Generate in one sitting and evaluate in another, ideally after a break. While you are generating, do not edit. When you return to judge, you will see more clearly which ideas hold up.",
+      "practice": null
+    },
+    {
+      "title": "Work hard, then step away",
+      "text": "Push on the problem until you are stuck. Then do something easy that leaves your mind free, such as a walk, a shower or washing up. Keep a way to capture ideas close by, because they often arrive during the break.",
+      "practice": null
+    },
+    {
+      "title": "Think alone before you meet",
+      "text": "Ask everyone to write their ideas down individually before a group discussion, then collect and build on them together. You get more ideas and hear from the quieter people.",
+      "practice": null
+    },
+    {
+      "title": "Feed it with new input",
+      "text": "New combinations need raw material. Read outside your field, talk to people who do different work, and learn a new craft at a basic level. Keep a notebook of things that catch your interest.",
+      "practice": null
+    },
+    {
+      "title": "Use a constraint",
+      "text": "A blank page is hard. Give yourself a limit, such as one color, 100 words or half the budget. Limits narrow the search and often lead to less obvious solutions.",
+      "practice": null
+    }
+  ],
+  "watch_out": [
+    "Waiting for inspiration. People who produce creative work mostly keep regular hours and produce a lot, much of it ordinary.",
+    "Judging your first draft against other people's finished work. Early versions are supposed to be rough.",
+    "Treating yourself as either a creative type or not. The belief itself stops people from trying, and the skills improve with practice."
+  ],
+  "struggles": ["perfectionism", "procrastination", "attention-and-focus"],
+  "areas": ["2300", "3100"],
+  "film": null,
+  "sources": [
+    "Diehl, M., & Stroebe, W. (1987). Productivity loss in brainstorming groups: Toward the solution of a riddle. Journal of Personality and Social Psychology.",
+    "Sio, U. N., & Ormerod, T. C. (2009). Does incubation enhance problem solving? A meta-analytic review. Psychological Bulletin.",
+    "Feist, G. J. (1998). A meta-analysis of personality in scientific and artistic creativity. Personality and Social Psychology Review.",
+    "Oppezzo, M., & Schwartz, D. L. (2014). Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition.",
+    "Amabile, T. M. (1996). Creativity in Context. Westview Press.",
+    "Byron, K., & Khazanchi, S. (2012). Rewards and creative performance: A meta-analytic test of theoretically derived hypotheses. Psychological Bulletin."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "worry-time",
+  "title": "Worry time",
+  "minutes": 15,
+  "kind": "thinking",
+  "line": "Give your worries one fixed slot a day, postpone them until then, and sort each one into act on it or let it wait.",
+  "why": [
+    "Worry turns up whenever it likes: in the shower, in a meeting, at three in the morning. Each time, you either get pulled in or try to push it away, and pushing tends to bring it back. After a while almost any place or time of day can set it off.",
+    "Worry time, first tested by Thomas Borkovec in the 1980s, gives worry one fixed slot: the same 15 to 30 minutes each day, in the same place, well before bed. When a worry shows up at other times, you note it and postpone it to the slot. In the slot you sort each worry. If you can act on it, you plan a first step. If you can't, you practice letting it wait. Many worries matter less by the time the slot comes around."
+  ],
+  "steps": [
+    "Choose a daily time and place for worrying, 15 to 30 minutes, away from your bed and at least two hours before sleep.",
+    "During the day, when a worry comes, write it down in a few words and tell yourself you will deal with it in the slot.",
+    "Bring your attention back to what you were doing.",
+    "In the slot, take the worries one at a time. Decide whether you can do something about each one.",
+    "If yes, write the first small step and when you will take it. If no, let it wait until tomorrow's worry time.",
+    "When the time is up, stop and do something else."
+  ],
+  "tips": [
+    "A postponed worry will come back several times a day at first. Postpone it again each time. This gets easier within a week or two.",
+    "If you reach the slot and have nothing to worry about, end early.",
+    "Keep the slot out of bed and out of the bedroom, so that bed stays a place for sleep.",
+    "A worry that returns every day with no possible action is a candidate for letting it wait, however urgent it feels."
+  ],
+  "evidence": "In Borkovec's original studies, people who postponed worry to a daily half-hour period reported spending less time worrying after four weeks than a control group. A later small trial found reductions in worry, anxiety and insomnia symptoms. The studies are few and small, and worry postponement is usually one part of a fuller treatment for generalized anxiety.",
+  "struggles": ["anxiety-and-worry", "rumination", "sleep", "health-anxiety"],
+  "therapies": ["cbt", "cbt-for-insomnia"],
+  "sources": [
+    "Borkovec, T. D., Wilkinson, L., Folensbee, R., & Lerman, C. (1983). Stimulus control applications to the treatment of worry. Behaviour Research and Therapy.",
+    "McGowan, S. K., & Behar, E. (2013). A preliminary investigation of stimulus control training for worry: Effects on anxiety and insomnia. Behavior Modification.",
+    "Dugas, M. J., & Robichaud, M. (2007). Cognitive-Behavioral Treatment for Generalized Anxiety Disorder: From Science to Practice. Routledge."
+  ],
+  "widget": {
+    "type": "worksheet",
+    "save": true,
+    "fields": [
+      {"id": "worry", "label": "What are you worried about?", "hint": "Write one specific worry. Use a new sheet for each one.", "type": "textarea"},
+      {"id": "actionable", "label": "Can you do something about it?", "hint": "Yes if it is a real problem you can act on in the next few days. No if it is a what-if about something that has not happened, or something out of your hands.", "type": "choice", "options": ["Yes", "No"]},
+      {"id": "next", "label": "What now?", "hint": "If yes: write the first small step and when you will take it. If no: write Let it wait until tomorrow's worry time.", "type": "textarea"}
+    ],
+    "closing": "You have dealt with this worry for today. If it comes back, remind yourself that it has a time tomorrow."
+  }
+}

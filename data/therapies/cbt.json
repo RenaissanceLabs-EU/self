@@ -1,0 +1,43 @@
+{
+  "slug": "cbt",
+  "name": "Cognitive behavioral therapy",
+  "abbr": "CBT",
+  "line": "How a person reads a situation and what they do next shape how they feel, and both can be changed with practice.",
+  "idea": [
+    "CBT starts from a simple observation. Two people can face the same event and feel very differently, because they read it differently. A friend who does not reply can mean 'she is busy' or 'I have done something wrong'. The second reading brings anxiety, a tight stomach and an urge to check the phone or pull away. CBT maps these links between situation, thought, feeling, body and behavior.",
+    "Suffering is kept going by loops. Avoiding what frightens a person brings relief today and teaches the mind that the thing was dangerous. Withdrawing when low removes the activities that would have lifted mood. Checking and reassurance calm a worry for an hour and make it come back sooner. These responses make sense in the short term, which is why they are hard to stop.",
+    "Change comes from testing things out. The person learns to catch a thought, look at the evidence for and against it, and try a different response in real life to see what happens. Most of the learning comes from doing, so the work between sessions matters as much as the talking in them."
+  ],
+  "room": [
+    "The first sessions build a shared map of the problem: what sets it off, what goes through the person's mind, what they feel in the body and what they do. Therapist and client agree on concrete goals.",
+    "Each session has an agenda that both set together. It usually covers a review of the week, one or two topics to work on, and a plan for practice at home.",
+    "The therapist asks questions that help the person examine a thought for themselves instead of telling them what to think. A thought record on paper is a common way to do this.",
+    "Behavioral experiments test a prediction in real life. Someone who expects to be judged for speaking up in a meeting tries it, then compares what happened with what they feared.",
+    "Feared situations are approached step by step, and avoided activities are scheduled back into the week.",
+    "Toward the end, the person writes a summary of what helped and a plan for handling setbacks, so they can keep using the methods on their own."
+  ],
+  "for": [
+    "Depression",
+    "Panic disorder and agoraphobia",
+    "Social anxiety",
+    "Generalized anxiety and worry",
+    "Obsessive-compulsive disorder",
+    "Health anxiety",
+    "Eating disorders, especially bulimia and binge eating"
+  ],
+  "evidence": [
+    "CBT is the most studied psychotherapy. Hundreds of randomized trials support it, and the evidence is strongest for anxiety disorders, obsessive-compulsive disorder, depression, insomnia and bulimia. Treatment guidelines in many countries list it as a first choice for these problems.",
+    "The picture has limits. For depression, CBT does about as well as other well-delivered therapies and no better. Early trials probably overstated its effect, because many compared it with a waiting list and because negative trials were published less often. A sizable share of people improve only partly, and some relapse later."
+  ],
+  "length": "Usually 8 to 20 weekly sessions of about 50 minutes, with practice between sessions; some problems need longer.",
+  "origins": "Aaron Beck developed cognitive therapy for depression in the 1960s, around the same time as Albert Ellis's rational emotive behavior therapy. It merged with the behavior therapy of the 1950s to form CBT.",
+  "struggles": ["anxiety-and-worry", "panic", "low-mood", "social-anxiety", "health-anxiety", "obsessions-and-compulsions", "perfectionism", "procrastination"],
+  "practices": ["thought-record", "activity-plan", "fear-ladder", "problem-solving", "worry-time", "mood-check-in"],
+  "areas": ["3300", "3200"],
+  "sources": [
+    "Beck, A. T., Rush, A. J., Shaw, B. F., & Emery, G. (1979). Cognitive Therapy of Depression. Guilford Press.",
+    "Beck, J. S. (2011). Cognitive Behavior Therapy: Basics and Beyond (2nd ed.). Guilford Press.",
+    "Hofmann, S. G., Asnaani, A., Vonk, I. J. J., Sawyer, A. T., & Fang, A. (2012). The efficacy of cognitive behavioral therapy: A review of meta-analyses. Cognitive Therapy and Research.",
+    "Cuijpers, P., Berking, M., Andersson, G., Quigley, L., Kleiboer, A., & Dobson, K. S. (2013). A meta-analysis of cognitive-behavioural therapy for adult depression, alone and in comparison with other treatments. Canadian Journal of Psychiatry."
+  ]
+}

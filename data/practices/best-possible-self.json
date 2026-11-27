@@ -1,0 +1,38 @@
+{
+  "slug": "best-possible-self",
+  "title": "Best possible self",
+  "minutes": 10,
+  "kind": "writing",
+  "line": "Write for ten minutes about a future in which things have gone as well as they could, to see more clearly what you hope for.",
+  "why": [
+    "When things are hard, the future shrinks. You plan to get through the week, and when you picture further ahead you mostly see what could go wrong. It becomes hard to say what you are hoping for. Goals you once had can start to look naive, and you stop mentioning them, even to yourself.",
+    "Laura King introduced this exercise in 2001. You write for a set time, in concrete detail, about a future in which things have gone as well as they could. Doing so tends to raise positive mood and optimism for a while. It can also make clear what you care about, because you have to choose what goes into the picture. Research on positive fantasies suggests that daydreaming alone can lower effort, so follow the writing with a look at the obstacles and one step you can take."
+  ],
+  "steps": [
+    "Set aside ten quiet minutes.",
+    "Imagine your life a few years from now, with everything having gone as well as it realistically could.",
+    "Write what you see in detail: where you are, what an ordinary day looks like, who is with you.",
+    "Read it through and mark the one or two things that matter most to you.",
+    "Name the main obstacle to one of them and one small step toward it."
+  ],
+  "tips": [
+    "If the whole future is too much to picture, take one area, such as work or friendships, one year ahead.",
+    "Keep it possible. A future you could reach with effort does more for you than a lottery win.",
+    "If the gap between the picture and your life now makes you feel worse, stop and pick one small part of the picture you could move toward this month.",
+    "Repeating the exercise on a few days, with a different area each time, is how most studies ran it."
+  ],
+  "evidence": "A 2019 meta-analysis found small improvements in positive mood, optimism and well-being compared with control writing tasks. The gains were mostly measured right after the exercise or within a few weeks, and it is unclear whether they last.",
+  "struggles": ["low-mood", "burnout", "procrastination"],
+  "therapies": [],
+  "sources": [
+    "King, L. A. (2001). The health benefits of writing about life goals. Personality and Social Psychology Bulletin.",
+    "Meevissen, Y. M. C., Peters, M. L., & Alberts, H. J. E. M. (2011). Become more optimistic by imagining a best possible self: Effects of a two week intervention. Journal of Behavior Therapy and Experimental Psychiatry.",
+    "Carrillo, A., Rubio-Aparicio, M., Molinari, G., Enrique, A., Sanchez-Meca, J., & Banos, R. M. (2019). Effects of the Best Possible Self intervention: A systematic review and meta-analysis. PLoS ONE."
+  ],
+  "widget": {
+    "type": "writing",
+    "minutes": 10,
+    "prompt": "Think about your life a few years from now. Imagine that everything has gone as well as it realistically could. You have worked hard and reached the goals that matter to you, in your relationships, your work and your health. Write about what you see: where you are, what an ordinary day looks like, who is with you. Write in the present tense, in as much detail as you can, for ten minutes.",
+    "save": true
+  }
+}

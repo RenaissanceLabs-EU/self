@@ -1,0 +1,43 @@
+{
+  "slug": "family-and-systemic-therapy",
+  "name": "Family and systemic therapy",
+  "abbr": null,
+  "line": "A person's difficulties make more sense, and shift more easily, when the relationships around them are part of the work.",
+  "idea": [
+    "Systemic therapy looks at problems as something happening between people as well as inside one of them. A family is treated as a system. Each member's behavior affects the others and is affected in return, so causes run in circles. A teenager shuts herself in her room, her father pushes harder, her mother steps in to protect her, the parents argue, and the teenager shuts the door again. Each person's move makes sense as a response to the one before, so there is no clear starting point and no single person to blame.",
+    "From this view a symptom often has a place in the wider picture. A child's difficulties may draw two parents together, or flare up at a transition such as a birth, a separation or a child leaving home. Families also carry unspoken rules, alliances and stories across generations.",
+    "Change comes from altering the pattern. When one person responds differently, the others have to adjust. The therapist helps the family see what they are caught in, try new ways of talking and acting, and use strengths they already have. The same thinking is applied to couples, and to individuals by keeping their relationships in view."
+  ],
+  "room": [
+    "Several family members attend together. Who comes can change from session to session, and sometimes one person is seen alone with the family held in mind.",
+    "The therapist asks each person for their view and makes sure quieter members are heard. No one is singled out as the problem.",
+    "Circular questions invite people to describe each other's experience, for example asking a brother what he thinks his mother worries about most when his sister stays out.",
+    "A family tree across three generations, called a genogram, is often drawn to bring out repeating patterns, losses and loyalties.",
+    "The therapist may ask family members to talk directly to each other about a live issue, and then help them do it differently in the room.",
+    "Some services use a team that observes and then shares its reflections with the family. Tasks to try at home are agreed between sessions, which are often two or more weeks apart."
+  ],
+  "for": [
+    "Anorexia and other eating disorders in adolescents",
+    "Serious behavior problems and substance use in young people",
+    "Depression and self-harm in adolescents",
+    "Families living with psychosis or another serious mental illness",
+    "Couple and family conflict",
+    "Adjusting to illness, loss, separation or a new family structure"
+  ],
+  "evidence": [
+    "Evidence is strongest for problems in children and adolescents. Family-based treatment is the leading approach for adolescent anorexia. Structured family therapies for serious conduct problems and substance use in young people are supported by trials, mostly from the United States, though results have been less consistent when the programs were tested in other countries. For adults with schizophrenia, family interventions that teach about the illness and lower tension at home reduce relapse.",
+    "Systemic therapy covers many schools, and the well-tested manualized programs differ from the more open-ended therapy many family therapists practice. That broader practice has been studied less in controlled trials, so its evidence is thinner."
+  ],
+  "length": "Often 6 to 20 sessions spread over several months to a year, with longer gaps between sessions than in individual therapy.",
+  "origins": "It emerged in the 1950s and 1960s from the work of Gregory Bateson's group, Salvador Minuchin, Murray Bowen, Jay Haley and the Milan group, with narrative and solution-focused approaches added from the 1980s.",
+  "struggles": ["relationships-and-attachment", "anger", "grief", "low-mood", "habits-and-cravings"],
+  "practices": ["reaching-out", "problem-solving", "name-the-feeling"],
+  "areas": ["3300", "2900"],
+  "sources": [
+    "Minuchin, S. (1974). Families and Family Therapy. Harvard University Press.",
+    "Dallos, R., & Draper, R. (2015). An Introduction to Family Therapy: Systemic Theory and Practice (4th ed.). Open University Press.",
+    "Carr, A. (2019). Family therapy and systemic interventions for child-focused problems: The current evidence base. Journal of Family Therapy.",
+    "Carr, A. (2019). Couple therapy, family therapy and systemic interventions for adult-focused problems: The current evidence base. Journal of Family Therapy.",
+    "Lock, J., & Le Grange, D. (2013). Treatment Manual for Anorexia Nervosa: A Family-Based Approach (2nd ed.). Guilford Press."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "activity-plan",
+  "title": "Activity plan",
+  "minutes": 5,
+  "kind": "doing",
+  "line": "Plan one small activity, predict how you will feel afterwards, do it, and compare the prediction with what happened.",
+  "why": [
+    "When your mood is low, everything takes more effort and promises less. So you do less. You cancel plans and stay in. That makes sense in the moment, but it removes the things that used to give you pleasure or a sense of having done something, and your mood drops further.",
+    "Behavioral activation reverses the order. You act according to a plan and let your mood catch up, since waiting until you feel like it can take a long time. You schedule small activities: some pleasant, some necessary, some connected to what you care about. Rating your mood before and after tests the prediction that low mood makes, which is that nothing will help. The prediction is often too gloomy, and your own numbers will show you by how much."
+  ],
+  "steps": [
+    "Choose one small, specific activity.",
+    "Decide the day, time and place.",
+    "Write down the mood you expect to have afterwards, from 0 to 10.",
+    "Do it at the planned time, whatever your mood is when the time comes.",
+    "Afterwards, rate your actual mood and your sense of achievement from 0 to 10.",
+    "Plan the next one, and build up to a few each day."
+  ],
+  "tips": [
+    "If you did not do it, the step was too big. Halve it. Five minutes of a walk counts as done.",
+    "Follow the plan and leave the mood out of the decision. The feeling of wanting to usually comes after you start, if it comes.",
+    "One activity will not always lift your mood. Look at the pattern over a week or two.",
+    "Rate achievement by how hard it was for you today. On a bad day, taking a shower can be a 7."
+  ],
+  "evidence": "Behavioral activation is one of the best-supported psychological treatments for depression. Meta-analyses of randomized trials find clear benefits over control conditions, and a large UK trial found it no less effective than full CBT when delivered by junior mental health workers. Most of the evidence is for treatment guided by a therapist over several weeks, so a plan you run alone is likely to give less.",
+  "struggles": ["low-mood", "procrastination", "loneliness"],
+  "therapies": ["behavioral-activation", "cbt"],
+  "sources": [
+    "Martell, C. R., Dimidjian, S., & Herman-Dunn, R. (2010). Behavioral Activation for Depression: A Clinician's Guide. Guilford Press.",
+    "Dimidjian, S., Hollon, S. D., Dobson, K. S., Schmaling, K. B., Kohlenberg, R. J., Addis, M. E., et al. (2006). Randomized trial of behavioral activation, cognitive therapy, and antidepressant medication in the acute treatment of adults with major depression. Journal of Consulting and Clinical Psychology.",
+    "Ekers, D., Webster, L., Van Straten, A., Cuijpers, P., Richards, D., & Gilbody, S. (2014). Behavioural activation for depression: An update of meta-analysis of effectiveness and sub group analysis. PLoS ONE.",
+    "Richards, D. A., Ekers, D., McMillan, D., Taylor, R. S., Byford, S., Warren, F. C., et al. (2016). Cost and outcome of behavioural activation versus cognitive behavioural therapy for depression (COBRA): A randomised, controlled, non-inferiority trial. The Lancet."
+  ],
+  "widget": {
+    "type": "worksheet",
+    "save": true,
+    "fields": [
+      {"id": "activity", "label": "What will you do?", "hint": "One specific activity, small enough that you could do it on a bad day. A ten-minute walk counts.", "type": "text"},
+      {"id": "when", "label": "When?", "hint": "Day, time and place.", "type": "text"},
+      {"id": "expected_mood", "label": "What do you expect your mood to be afterwards?", "hint": "0 is the worst you can feel, 10 is the best.", "type": "scale", "min": 0, "max": 10},
+      {"id": "actual_mood", "label": "Afterwards: what was your mood?", "hint": "Come back and fill this in once you have done it. Same scale.", "type": "scale", "min": 0, "max": 10},
+      {"id": "achievement", "label": "Afterwards: how much sense of achievement did it give you?", "hint": "Rate it by how hard it was for you today. On a bad day, a shower can be a 7.", "type": "scale", "min": 0, "max": 10}
+    ],
+    "closing": "Compare what you expected with what happened, then plan the next one."
+  }
+}

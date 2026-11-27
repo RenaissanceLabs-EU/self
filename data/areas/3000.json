@@ -1,0 +1,169 @@
+{
+  "code": "3000",
+  "name": "Social Psychology",
+  "short": "How people influence one another",
+  "line": "Social psychology studies how people's thoughts, feelings and actions are shaped by other people, whether those others are present, imagined or implied.",
+  "summary": [
+    "People behave differently in a group than alone, in front of a boss than with a friend. Social psychology studies this influence. It covers how people form impressions and explain each other's behavior, how attitudes are formed and changed, why people conform and obey, what draws them together, and how groups come into conflict or cooperate. Its starting point, from Kurt Lewin, is that behavior depends on both the person and the situation.",
+    "The field is known for its experiments. Researchers build a small situation, change one feature of it, and watch what people do. The classic studies of conformity, obedience and bystanders were of this kind, and several of them would not pass ethical review today. Modern work adds field experiments in schools and workplaces, large surveys and measures of quick, automatic reactions.",
+    "Social psychology has been at the center of the replication debate. Some of its most famous findings have held up well, and others have shrunk or failed when repeated with larger samples. The field has changed its methods in response. What remains is a solid core: situations and group membership shape behavior more than people tend to assume, and that knowledge can help a person act more deliberately."
+  ],
+  "questions": [
+    "How much of behavior is explained by the situation, and how much by the person?",
+    "Why do ordinary people go along with groups or authorities against their own judgment?",
+    "How do prejudices form, and what reduces them in a lasting way?",
+    "How well do attitudes predict what people do?",
+    "How far do automatic associations, outside awareness, guide real behavior?",
+    "Which classic findings hold across cultures and decades?"
+  ],
+  "ideas": [
+    {
+      "name": "Person and situation",
+      "text": "Behavior comes from the meeting of a person with a situation. Features of the setting that seem minor, such as who else is present or what others are doing, can change what people do. Individuals still differ in how they respond, so neither side explains behavior alone."
+    },
+    {
+      "name": "Attribution",
+      "text": "People constantly explain why others act as they do. Observers tend to credit behavior to character and overlook the circumstances, a tendency called the fundamental attribution error. It is weaker in some cultures than others, and people apply it less to themselves."
+    },
+    {
+      "name": "Conformity",
+      "text": "People adjust what they say and do to match those around them. Sometimes they take others' behavior as information about what is correct, and sometimes they go along to avoid standing out. Conformity drops sharply when even one other person dissents."
+    },
+    {
+      "name": "Obedience to authority",
+      "text": "People are more willing than they expect to follow instructions from someone they see as a legitimate authority, even into actions that trouble them. Obedience is higher when the authority is close and the victim distant. Seeing someone else refuse makes refusal much more likely."
+    },
+    {
+      "name": "Cognitive dissonance",
+      "text": "Holding two beliefs that clash, or acting against one's own beliefs, is uncomfortable. Leon Festinger proposed that people reduce the discomfort by changing a belief, often without noticing. This explains why people come to value what they have suffered for and to justify what they have already done."
+    },
+    {
+      "name": "Attitudes and persuasion",
+      "text": "An attitude is an evaluation of something as good or bad. People can be persuaded through careful thought about arguments, or through shortcuts such as the speaker's likeability or the number of others who agree. Attitudes formed by thinking things through last longer and predict behavior better."
+    },
+    {
+      "name": "Social identity",
+      "text": "Part of a person's sense of self comes from the groups they belong to. Henri Tajfel showed that dividing people into groups on a trivial basis is enough to make them favor their own side. People tend to see their own group as varied and other groups as all alike."
+    },
+    {
+      "name": "Stereotypes and prejudice",
+      "text": "A stereotype is a belief about a group, prejudice is a feeling toward it, and discrimination is unequal treatment. Stereotypes can operate quickly and without intent. Tests of automatic associations exist, though they are unstable over time and predict an individual's behavior only weakly."
+    },
+    {
+      "name": "Diffusion of responsibility",
+      "text": "When several people could act, each feels less personally responsible, and each may read the others' inaction as a sign that nothing is wrong. This helps explain why a person in need can go unhelped in a crowd. A direct request to one named individual breaks the pattern."
+    },
+    {
+      "name": "Social comparison",
+      "text": "People judge their abilities, opinions and lives by comparing themselves with others. Comparing upward can motivate or discourage, and comparing downward can reassure. The choice of comparison group has a large effect on how satisfied a person feels."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "People often go along with a group's obviously wrong answer.",
+      "detail": "Participants judged which of three lines matched a fourth, seated among others who were secretly working with the experimenter and gave the same wrong answer. About a third of the participants' answers followed the group. Most people conformed at least once, and about a quarter never did.",
+      "status": "robust",
+      "note": "Most responses were independent, a point often lost in retelling, and conformity rates vary across cultures and periods.",
+      "source": "Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs."
+    },
+    {
+      "claim": "Many ordinary people obey an authority's instruction to harm another person.",
+      "detail": "Participants were told to give increasingly strong electric shocks to a learner, who was an actor and received none. In the first study, 26 of 40 continued to the highest level when the experimenter told them to go on. Partial replications decades later found similar rates up to the point where modern ethics rules required stopping.",
+      "status": "robust",
+      "note": "The behavior replicates, while its meaning is debated: archival work shows more resistance and more prompting than the published reports conveyed.",
+      "source": "Milgram, S. (1963). Behavioral study of obedience. Journal of Abnormal and Social Psychology."
+    },
+    {
+      "claim": "People are less likely to help in an emergency when others are present.",
+      "detail": "Participants talking over an intercom heard another participant appear to have a seizure. Most of those who believed they were the only listener went for help quickly. Far fewer did so when they believed four others were also listening.",
+      "status": "robust",
+      "note": "A 2011 meta-analysis confirmed the effect and found it weaker in clearly dangerous emergencies, where bystanders can even help each other act.",
+      "source": "Darley, J. M., & Latané, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Contact between groups tends to reduce prejudice.",
+      "detail": "A meta-analysis of more than 500 studies found that people who had more contact with members of another group held less prejudice toward it. The effect was larger when the groups met as equals and worked toward shared goals.",
+      "status": "robust",
+      "note": "A 2019 review of randomized experiments found the causal evidence thinner than the overall literature suggests, especially for adults and for ethnic prejudice.",
+      "source": "Pettigrew, T. F., & Tropp, L. R. (2006). A meta-analytic test of intergroup contact theory. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "People change their attitudes to fit what they have done.",
+      "detail": "After a dull task, participants were paid either one dollar or twenty to tell the next person it was enjoyable. Those paid one dollar later rated the task as more enjoyable than those paid twenty. With little outside reason for the lie, they seemed to have adjusted their own view.",
+      "status": "mixed",
+      "note": "Attitude change after acting against one's views is well documented, but a large multi-lab test published in 2024 did not support the classic claim that it depends on feeling free to choose.",
+      "source": "Festinger, L., & Carlsmith, J. M. (1959). Cognitive consequences of forced compliance. Journal of Abnormal and Social Psychology."
+    },
+    {
+      "claim": "Normal people placed in the role of prison guard quickly become abusive.",
+      "detail": "In the Stanford prison experiment, students were assigned to be guards or prisoners in a mock prison. Some guards humiliated prisoners, some prisoners broke down, and the study was stopped after six days. It was presented as proof that situations overwhelm character.",
+      "status": "contested",
+      "note": "Recordings and archives show that guards were coached to be tough, the study had no proper controls, and a later prison study by other researchers did not reproduce the result.",
+      "source": "Haney, C., Banks, C., & Zimbardo, P. (1973). Interpersonal dynamics in a simulated prison. International Journal of Criminology and Penology."
+    },
+    {
+      "claim": "Self-control is a limited resource that gets used up (ego depletion).",
+      "detail": "Participants who had to resist chocolates and eat radishes gave up sooner on an unsolvable puzzle than those allowed the chocolates. The authors proposed that acts of self-control draw on a single store of energy. Hundreds of studies followed.",
+      "status": "contested",
+      "note": "Two large preregistered multi-lab replications, published in 2016 and 2021, found effects close to zero.",
+      "source": "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Standing in an expansive 'power pose' changes hormones and behavior.",
+      "detail": "Participants held either open, expansive postures or closed ones for two minutes. Those in the expansive postures were reported to have higher testosterone, lower cortisol and more willingness to take risks.",
+      "status": "contested",
+      "note": "A larger replication found no effect on hormones or risk-taking, and the first author has said she no longer believes the effects are real; a small effect on how confident people say they feel may remain.",
+      "source": "Carney, D. R., Cuddy, A. J. C., & Yap, A. J. (2010). Power posing: Brief nonverbal displays affect neuroendocrine levels and risk tolerance. Psychological Science."
+    }
+  ],
+  "people": [
+    {"name": "Kurt Lewin", "years": "1890-1947", "for": "Founded modern social psychology with the principle that behavior depends on person and environment together."},
+    {"name": "Gordon Allport", "years": "1897-1967", "for": "Wrote The Nature of Prejudice and proposed the conditions under which contact between groups reduces it."},
+    {"name": "Muzafer Sherif", "years": "1906-1988", "for": "Studied how group norms form and how competition and shared goals create and resolve conflict between groups."},
+    {"name": "Solomon Asch", "years": "1907-1996", "for": "Ran the line-judgment experiments on conformity and independence."},
+    {"name": "Leon Festinger", "years": "1919-1989", "for": "Proposed the theories of cognitive dissonance and social comparison."},
+    {"name": "Henri Tajfel", "years": "1919-1982", "for": "Developed social identity theory from experiments on minimal groups."},
+    {"name": "Stanley Milgram", "years": "1933-1984", "for": "Conducted the obedience experiments."},
+    {"name": "Elliot Aronson", "years": "born 1932", "for": "Refined dissonance theory and created the jigsaw classroom to reduce prejudice in schools."}
+  ],
+  "methods": [
+    "Laboratory experiments with random assignment",
+    "Field experiments in everyday settings",
+    "Staged situations with trained confederates",
+    "Attitude surveys and rating scales",
+    "Reaction-time measures of automatic associations",
+    "Preregistered multi-lab replications",
+    "Meta-analysis"
+  ],
+  "use": [
+    {
+      "title": "In an emergency, pick one person",
+      "text": "In a group, everyone tends to wait for someone else to act. Someone who needs help, or wants to organize it, does best to address one individual directly and say what is needed: the person in the blue coat should call an ambulance."
+    },
+    {
+      "title": "Consider the situation before judging the person",
+      "text": "The first explanation for another person's bad behavior is usually their character. Pausing to ask what pressures they might be under often gives a more accurate picture and a calmer response."
+    },
+    {
+      "title": "Say the dissenting thing once",
+      "text": "In Asch's experiments, a single person who broke from the group made it far easier for others to give their honest answer. Voicing a doubt in a meeting, even briefly, can do the same for people who were silently thinking it."
+    },
+    {
+      "title": "Choose comparisons with care",
+      "text": "Satisfaction depends heavily on who a person measures themselves against. Feeds that show other people's best moments supply a steady stream of unfavorable comparisons. Comparing with one's own earlier self is usually more informative."
+    }
+  ],
+  "related": {
+    "struggles": ["social-anxiety", "envy-and-comparison", "loneliness", "shame-and-self-criticism"],
+    "practices": ["reaching-out", "loving-kindness"],
+    "therapies": [],
+    "grow": ["courage", "secure-relationships", "perspective-and-wisdom"]
+  },
+  "reading": [
+    "Allport, G. W. (1954). The nature of prejudice. Addison-Wesley.",
+    "Aronson, E. (1972). The social animal. W. H. Freeman.",
+    "Milgram, S. (1974). Obedience to authority: An experimental view. Harper & Row.",
+    "Cialdini, R. B. (1984). Influence: The psychology of persuasion. William Morrow.",
+    "Ross, L., & Nisbett, R. E. (1991). The person and the situation: Perspectives of social psychology. McGraw-Hill."
+  ]
+}

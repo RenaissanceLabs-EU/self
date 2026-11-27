@@ -1,0 +1,83 @@
+{
+  "slug": "strengths",
+  "title": "Strengths",
+  "line": "You can get to know what you are good at and what energizes you, and use it more deliberately in your work and relationships.",
+  "what": [
+    "A strength is a way of thinking, feeling or acting that comes naturally to you, that you do well, and that tends to leave you with more energy afterward. Curiosity, kindness, perseverance, humor and fairness are examples. Most people are quicker to list their faults than their strengths, and often take their strengths for granted because they come so easily.",
+    "Knowing your strengths gives you something to build with. You can shape your work, your free time and your part in relationships so that you use them more often. It also gives you a fairer picture of yourself than a list of things to fix. The research here is younger and less solid than its popularity suggests, so treat strengths as a useful lens."
+  ],
+  "science": [
+    {
+      "claim": "Character strengths can be classified, though the proposed structure has not held up",
+      "detail": "Christopher Peterson and Martin Seligman described 24 character strengths grouped under six broad virtues, based on a survey of moral traditions across cultures. The list has been useful for research and practice. Statistical analyses of the questionnaire have usually found fewer groupings than six, so the virtue categories are best read as a convenient arrangement.",
+      "status": "mixed",
+      "source": "Peterson, C., & Seligman, M. E. P. (2004). Character Strengths and Virtues: A Handbook and Classification. Oxford University Press."
+    },
+    {
+      "claim": "Using a top strength in a new way each day raised happiness in trials",
+      "detail": "In an online trial, people who identified their top strengths and used one in a new way every day for a week reported more happiness and fewer depressive symptoms for months afterward. A later meta-analysis of similar trials found small to moderate benefits. Many studies relied on volunteers and self-report, and a replication found that a neutral comparison exercise produced similar gains.",
+      "status": "mixed",
+      "source": "Schutte, N. S., & Malouff, J. M. (2019). The impact of signature character strengths interventions: A meta-analysis. Journal of Happiness Studies."
+    },
+    {
+      "claim": "Working on lesser strengths helps about as much as using top ones",
+      "detail": "A placebo-controlled online trial assigned people to work either with their highest strengths or with their lower ones. Both groups reported more happiness than the comparison group over the following months. The popular advice to focus only on what you are already best at is not well supported.",
+      "status": "mixed",
+      "source": "Proyer, R. T., Gander, F., Wellenzohn, S., & Ruch, W. (2015). Strengths-based positive psychology interventions: A randomized placebo-controlled online trial on long-term effects for a signature strengths- vs. a lesser strengths-intervention. Frontiers in Psychology."
+    },
+    {
+      "claim": "Personality traits keep changing in adulthood",
+      "detail": "A meta-analysis of long-term studies found that on average people become more conscientious and more emotionally stable as they move through adulthood, with the most change in young adulthood. A later review found that traits also shift in response to interventions such as therapy. Your current profile is a description of now.",
+      "status": "robust",
+      "source": "Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level change in personality traits across the life course: A meta-analysis of longitudinal studies. Psychological Bulletin."
+    }
+  ],
+  "do": [
+    {
+      "title": "Look at when you were at your best",
+      "text": "Write about two or three times when you handled something well and felt like yourself. Describe what you did in detail. Then look for the qualities that show up in more than one story.",
+      "practice": "expressive-writing"
+    },
+    {
+      "title": "Ask people who know you",
+      "text": "Ask a few friends, relatives or colleagues what they see as your strengths and when they have seen you use them. Other people often notice what you take for granted.",
+      "practice": "reaching-out"
+    },
+    {
+      "title": "Use one strength in a new way this week",
+      "text": "Pick one of your strengths and find a fresh use for it each day for a week. If it is curiosity, ask a colleague about a part of their job you know nothing about. If it is kindness, do something unannounced for a neighbor.",
+      "practice": null
+    },
+    {
+      "title": "Bring a strength to a dull task",
+      "text": "Choose a task you tend to avoid and work out how one of your strengths could be applied to it. Someone who loves learning might turn a routine report into a chance to understand one thing properly.",
+      "practice": null
+    },
+    {
+      "title": "Build up a weaker one you need",
+      "text": "Pick one quality that your life is asking for at present, such as patience with a small child or persistence on a long project. Practice it in small, specific situations, the way you would train any skill.",
+      "practice": "if-then-plans"
+    },
+    {
+      "title": "Name strengths in other people",
+      "text": "When you see someone use a strength, tell them what you saw and what it did. It is good for the relationship and trains your eye for strengths in general.",
+      "practice": null
+    }
+  ],
+  "watch_out": [
+    "Overusing a strength. Honesty without tact hurts people, and persistence can turn into stubbornness. Each strength needs judgment about when and how much.",
+    "Treating a test result as your identity. Strength questionnaires are rough self-descriptions that vary with mood and context. Many popular type tests have weak scientific backing.",
+    "Using strengths to avoid everything hard. Some weaknesses matter enough for your goals that they need direct work."
+  ],
+  "struggles": ["shame-and-self-criticism", "envy-and-comparison", "perfectionism", "burnout"],
+  "areas": ["3100"],
+  "film": null,
+  "sources": [
+    "Peterson, C., & Seligman, M. E. P. (2004). Character Strengths and Virtues: A Handbook and Classification. Oxford University Press.",
+    "McGrath, R. E. (2014). Scale- and item-level factor analyses of the VIA Inventory of Strengths. Assessment.",
+    "Schutte, N. S., & Malouff, J. M. (2019). The impact of signature character strengths interventions: A meta-analysis. Journal of Happiness Studies.",
+    "Proyer, R. T., Gander, F., Wellenzohn, S., & Ruch, W. (2015). Strengths-based positive psychology interventions: A randomized placebo-controlled online trial on long-term effects for a signature strengths- vs. a lesser strengths-intervention. Frontiers in Psychology.",
+    "Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level change in personality traits across the life course: A meta-analysis of longitudinal studies. Psychological Bulletin.",
+    "Roberts, B. W., Luo, J., Briley, D. A., Chow, P. I., Su, R., & Hill, P. L. (2017). A systematic review of personality trait change through intervention. Psychological Bulletin."
+  ]
+}

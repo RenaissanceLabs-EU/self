@@ -1,0 +1,122 @@
+{
+  "slug": "memory",
+  "how": [
+    "A memory starts with attention. What you attend to and connect with things you already know gets encoded. What passes unattended mostly does not, which is why you cannot recall where you put the keys you set down while thinking about something else. Emotion strengthens the encoding of the central event, often at the expense of the surrounding detail. What is stored is a set of pieces, such as sights, sounds, the gist and the feeling, held in different parts of the brain and linked together.",
+    "A new memory is fragile. Over the following hours, days and longer it is stabilized, a process called consolidation, in which sleep plays a part. During this time it is also absorbed into what you already know, which makes it more durable and less exact: the gist stays and the detail thins. Most forgetting happens early. Hermann Ebbinghaus, testing himself on lists of nonsense syllables in the 1880s, found a steep loss over the first hours and day, followed by a much slower decline.",
+    "Remembering is an act of rebuilding. A cue, such as a smell, a song or a question, activates some of the stored pieces, and the mind fills in the rest from general knowledge, from things learned later and from how you feel now. Say you and your sister talk about a family holiday from twenty years ago. You remember rain and an argument in the car. She remembers a beach and laughing. Each of you is assembling a scene from fragments and filling the gaps with what fits your own view of the family.",
+    "Every retrieval also changes the memory. Recalling something strengthens it, which is why testing yourself works better than rereading. It can also alter it, because the rebuilt version, with whatever was added this time, is what gets stored again. Your current state selects what comes back, too: in a low mood, sad and self-critical memories come more easily, and they deepen the mood in turn. A vivid, confident memory may well be accurate, but vividness and confidence do not establish that it is."
+  ],
+  "ideas": [
+    {
+      "name": "Several memory systems",
+      "text": "Memory for events you lived through is called episodic, and memory for facts is semantic. Skills and habits are held in procedural memory, and the small amount you can keep in mind at one moment is working memory. These systems can fail separately. A person can lose the ability to form new memories of events and still learn a new skill, with no recollection of the practice sessions."
+    },
+    {
+      "name": "The forgetting curve",
+      "text": "Without review, most of what you take in is lost quickly, and what survives the first days fades slowly. Returning to material at widening intervals flattens the curve far more than repeating it many times in one sitting. Forgetting also does useful work, by clearing detail so that the general pattern stands out."
+    },
+    {
+      "name": "Reconstruction",
+      "text": "Frederic Bartlett showed in the 1930s that people retelling an unfamiliar story reshape it toward what makes sense to them, dropping the strange parts and adding links. Memory keeps the meaning and regenerates the particulars. It works this way for your own life as well as for stories."
+    },
+    {
+      "name": "False memory",
+      "text": "Because gaps are filled in, people can remember, in detail and with feeling, things that did not happen or did not happen that way. Leading questions, other people's accounts, photographs and repeated imagining can all add material. From the inside a false memory feels the same as a true one."
+    },
+    {
+      "name": "Cues, context and mood",
+      "text": "A memory comes back most easily when the present resembles the moment it was laid down. Place, smell, music and bodily state all act as cues, and so does mood. Mood-congruent recall is one of the ways a low mood keeps itself going, by offering up a selected sample of your past as if it were the whole of it."
+    },
+    {
+      "name": "Reconsolidation",
+      "text": "Animal research suggests that a consolidated memory, when it is recalled, can become open to modification for a short period before it is stored again. If this happens in people in the same way, it would be one route by which an old memory takes on new meaning. The human evidence is mixed, and claims that a therapy works by reconsolidation go beyond what has been shown."
+    },
+    {
+      "name": "Flashbulb memories",
+      "text": "People often have a vivid memory of where they were when they heard shocking public news. These memories feel exact and permanent. When researchers compare them with records made at the time, they turn out to change about as much as ordinary memories. What stays unusually high is the confidence."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Forming new memories of events depends on the hippocampus",
+      "detail": "A man known as H.M. had parts of both medial temporal lobes, including much of the hippocampus, removed to treat severe epilepsy. Afterward he could not form lasting new memories of events or facts, while his intelligence and his older memories were largely spared. Later testing showed he could still learn new motor skills without remembering having practiced them.",
+      "status": "robust",
+      "source": "Scoville, W. B., & Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions. Journal of Neurology, Neurosurgery & Psychiatry."
+    },
+    {
+      "claim": "Forgetting is fast at first and then slows",
+      "detail": "Ebbinghaus learned lists of nonsense syllables and measured how much time he saved when relearning them after delays from minutes to a month. Most of the loss came within the first day. He also found that spreading practice over days was more efficient than massing it.",
+      "status": "robust",
+      "note": "The shape of his curve has been reproduced in a modern replication using his method.",
+      "source": "Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology. Teachers College, Columbia University. (Original work published 1885.)"
+    },
+    {
+      "claim": "The wording of a question can change what people remember",
+      "detail": "Elizabeth Loftus and John Palmer showed people films of car accidents and asked how fast the cars were going when they 'smashed into' or 'hit' each other. The stronger verb produced higher speed estimates. A week later, those who had heard 'smashed' were more likely to say they had seen broken glass, and there was none in the film.",
+      "status": "robust",
+      "source": "Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior."
+    },
+    {
+      "claim": "People confidently remember words that were never presented",
+      "detail": "Participants heard lists of words all related to one missing word, for example bed, rest, tired and dream, without the word sleep. On later tests they recalled and recognized the missing word about as often as words that had been on the list, and many said they remembered hearing it.",
+      "status": "robust",
+      "source": "Roediger, H. L., & McDermott, K. B. (1995). Creating false memories: Remembering words not presented in lists. Journal of Experimental Psychology: Learning, Memory, and Cognition."
+    },
+    {
+      "claim": "Flashbulb memories are confident more than they are consistent",
+      "detail": "The day after September 11, 2001, students wrote down how they had heard the news, and also described an ordinary recent event. Tested again weeks or months later, both kinds of memory had become less consistent at the same rate. Only for the September 11 memory did vividness and confidence stay high.",
+      "status": "robust",
+      "source": "Talarico, J. M., & Rubin, D. C. (2003). Confidence, not consistency, characterizes flashbulb memories. Psychological Science."
+    },
+    {
+      "claim": "A recalled memory may briefly become open to change",
+      "detail": "Rats learned to fear a tone. When the memory was reactivated by playing the tone and a drug that blocks protein synthesis was then delivered to the amygdala, the fear was later reduced. The same drug given without reactivation had no effect, which suggests that recall returns a memory to an unstable state that requires re-storing.",
+      "status": "mixed",
+      "note": "The animal finding has been reproduced under specific conditions. Attempts to use it in people, with drugs or with carefully timed extinction, have given inconsistent results, including failed replications.",
+      "source": "Nader, K., Schafe, G. E., & LeDoux, J. E. (2000). Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval. Nature."
+    }
+  ],
+  "brain": [
+    "The hippocampus and the cortex around it, deep in the temporal lobes, are needed to form new memories of events and facts and to bind their pieces together. The content itself is spread across the cortex, in the areas that processed the sights, sounds and meanings in the first place. Skills and habits rely more on the basal ganglia and the cerebellum. The amygdala and stress hormones strengthen the storage of emotionally arousing events. At the level of cells, learning changes the strength of connections between neurons. A memory is a pattern across many regions, and there is no single place where it is kept.",
+    "Sleep supports consolidation: people recall more of what they learned when sleep follows learning, and animal recordings show the hippocampus replaying recent activity during sleep. Prolonged stress and short sleep both make it harder to lay down new memories, which is one reason a hard period of life can later seem blurred."
+  ],
+  "life": [
+    "Babies learn and remember from the start, yet adults recall almost nothing from before about the age of three. Memory for events grows through childhood together with language and a sense of self, and children whose families talk over past events in detail come to have richer memories of their own lives. Adults past middle age recall a disproportionate number of events from roughly ten to thirty, the years when much of a person's identity is formed.",
+    "In normal aging, recalling recent events and names becomes slower and less detailed, while vocabulary, general knowledge and well-practiced skills hold up well. These ordinary changes are different from dementia. At every age, memory is shaped by what you attend to, what you go back over and what you tell other people, so the stories repeated most often become the best preserved and also the most edited."
+  ],
+  "myths": [
+    {
+      "myth": "Memory works like a video recording that you can replay.",
+      "truth": "Nothing is replayed. Each time, the event is rebuilt from stored fragments and filled in with knowledge and present feeling. The result is usually right about the gist and unreliable on details."
+    },
+    {
+      "myth": "A vivid, detailed, confident memory must be accurate.",
+      "truth": "Vividness and confidence come partly from emotion and from how often a memory has been retold. They are weak guides to accuracy, particularly after a long time or many retellings."
+    },
+    {
+      "myth": "Hypnosis or guided imagery can bring back buried memories accurately.",
+      "truth": "Most people who live through terrible events remember them, often more than they would like. Suggestive techniques can produce detailed, heartfelt memories of things that never happened, and without outside evidence these cannot be told apart from true ones."
+    },
+    {
+      "myth": "Forgetting means your memory is failing.",
+      "truth": "Forgetting most of what happens is normal at every age and is part of how memory works. Losing detail lets you keep what a situation generally means and frees you from an unmanageable mass of particulars."
+    }
+  ],
+  "notice": [
+    "A song or a smell puts you back in a scene before you chose to think of it.",
+    "You tell a familiar story and realize a detail has grown since the last telling.",
+    "In a low mood your past looks like a string of failures, and on a good day the same years look fine.",
+    "You are sure you told someone something, and they are equally sure you did not.",
+    "A name is on the tip of your tongue, refuses to come, and arrives an hour later.",
+    "You go back over a painful day, and each pass leaves the feeling sharper."
+  ],
+  "with_others": [
+    "People remember together. Couples and families build shared versions of their past by telling stories to each other, and details one person supplies are taken up into the other's memory without either noticing. This makes a shared history, and it also means that agreement between two people is weaker evidence than it seems. When two memories of the same event collide, both people are usually sincere. Arguing over whose recording is correct seldom goes anywhere, since neither has a recording. It is more useful to ask what the event meant to each person, which is the part that both remember well."
+  ],
+  "reading": [
+    "Schacter, D. L. (2001). The Seven Sins of Memory: How the Mind Forgets and Remembers. Houghton Mifflin.",
+    "Ranganath, C. (2024). Why We Remember: Unlocking Memory's Power to Hold on to What Matters. Doubleday.",
+    "Brown, P. C., Roediger, H. L., & McDaniel, M. A. (2014). Make It Stick: The Science of Successful Learning. Harvard University Press.",
+    "Kandel, E. R. (2006). In Search of Memory: The Emergence of a New Science of Mind. W. W. Norton."
+  ]
+}

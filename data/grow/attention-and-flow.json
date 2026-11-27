@@ -1,0 +1,82 @@
+{
+  "slug": "attention-and-flow",
+  "title": "Attention and flow",
+  "line": "You can get better at putting your attention where you want it, and at the deep absorption that makes time disappear.",
+  "what": [
+    "Attention is limited. You can hold only a little in mind at once, and what you attend to is what you end up experiencing and remembering. Much of the time attention gets pulled away by a notification, an open tab or a thought about tomorrow. Training attention means noticing sooner when it has drifted and bringing it back, and setting up your surroundings so it drifts less.",
+    "Flow is the state at the far end of focus. Mihaly Csikszentmihalyi used the word for full absorption in a task that stretches your skill, with clear goals and quick feedback. People describe losing track of time and of themselves, and they rate these periods among the best of their lives. Flow cannot be forced, though you can set up the conditions that make it likely."
+  ],
+  "science": [
+    {
+      "claim": "Switching between tasks costs time and accuracy",
+      "detail": "Laboratory experiments show that people are slower and make more errors right after switching from one task to another, and the cost grows as the tasks get more complex. What feels like doing two demanding things at once is usually rapid switching between them.",
+      "status": "robust",
+      "source": "Rubinstein, J. S., Meyer, D. E., & Evans, J. E. (2001). Executive control of cognitive processes in task switching. Journal of Experimental Psychology: Human Perception and Performance."
+    },
+    {
+      "claim": "Flow is linked to challenge that matches skill",
+      "detail": "Studies that page people at random moments find that they report the most absorption and enjoyment when both the challenge and their skill are high. The research rests mainly on self-report, flow is defined differently across studies, and the balance of challenge and skill predicts it only moderately.",
+      "status": "mixed",
+      "source": "Csikszentmihalyi, M., & LeFevre, J. (1989). Optimal experience in work and leisure. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "People's minds wander often, and they report lower mood when it happens",
+      "detail": "A study that sampled people through a phone app found their minds were off the task in nearly half of the samples, and they rated their mood lower at those times. The sample was self-selected, and other work suggests that the content of the wandering matters. Pleasant or deliberate daydreaming does not carry the same cost.",
+      "status": "mixed",
+      "source": "Killingsworth, M. A., & Gilbert, D. T. (2010). A wandering mind is an unhappy mind. Science."
+    },
+    {
+      "claim": "A phone on the desk drains thinking capacity even when silent",
+      "detail": "A 2017 study reported that people scored lower on tests of working memory and reasoning when their phone was on the desk than when it was in another room. Later replication attempts have often found a much smaller effect or none. Putting the phone away still removes the interruptions, which is reason enough.",
+      "status": "contested",
+      "source": "Ward, A. F., Duke, K., Gneezy, A., & Bos, M. W. (2017). Brain drain: The mere presence of one's own smartphone reduces available cognitive capacity. Journal of the Association for Consumer Research."
+    }
+  ],
+  "do": [
+    {
+      "title": "Do one thing in a protected block",
+      "text": "Choose one task and a set length of time, somewhere between 25 and 90 minutes. Close everything unrelated, silence notifications and put the phone out of reach. When the block ends, take a real break away from the screen.",
+      "practice": null
+    },
+    {
+      "title": "Set the level just above comfortable",
+      "text": "Flow is more likely when a task stretches you a little. If the work is boring, add a constraint such as a time limit or a higher quality bar. If it is overwhelming, cut it down to a first step you know how to begin.",
+      "practice": null
+    },
+    {
+      "title": "Know what done looks like",
+      "text": "Before you start, write one line saying what you will have at the end of the session. A clear target and a way to see progress keep attention on the task.",
+      "practice": null
+    },
+    {
+      "title": "Practice coming back",
+      "text": "Spend a few minutes a day resting attention on your breath or on sensations in the body. Each time you notice you have drifted, return without comment. The noticing and returning is the training.",
+      "practice": "breathing-space"
+    },
+    {
+      "title": "Park the stray thought",
+      "text": "Keep a notepad beside you. When an unrelated task or worry pops up, write it down in a few words and go back to what you were doing. You can deal with the list after the block.",
+      "practice": null
+    },
+    {
+      "title": "Give your attention to the ordinary",
+      "text": "Once a day, do something routine with full attention, such as a meal, a shower or a walk. Notice what you see, hear and feel. This builds the same skill in an easy setting.",
+      "practice": "body-scan"
+    }
+  ],
+  "watch_out": [
+    "Treating flow as the goal of every hour. Much worthwhile work is effortful and not absorbing, and that is fine.",
+    "Blaming yourself for distraction in a setting built to distract. Change the setting first, and judge your focus afterward.",
+    "Flow in the wrong place. Games and feeds are designed to be absorbing, so check whether the activity is one you would choose on reflection."
+  ],
+  "struggles": ["attention-and-focus", "procrastination", "rumination"],
+  "areas": ["2300"],
+  "film": "present",
+  "sources": [
+    "Csikszentmihalyi, M. (1990). Flow: The Psychology of Optimal Experience. Harper & Row.",
+    "Csikszentmihalyi, M., & LeFevre, J. (1989). Optimal experience in work and leisure. Journal of Personality and Social Psychology.",
+    "Rubinstein, J. S., Meyer, D. E., & Evans, J. E. (2001). Executive control of cognitive processes in task switching. Journal of Experimental Psychology: Human Perception and Performance.",
+    "Killingsworth, M. A., & Gilbert, D. T. (2010). A wandering mind is an unhappy mind. Science.",
+    "Ward, A. F., Duke, K., Gneezy, A., & Bos, M. W. (2017). Brain drain: The mere presence of one's own smartphone reduces available cognitive capacity. Journal of the Association for Consumer Research."
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "perspective-and-wisdom",
+  "title": "Perspective and wisdom",
+  "line": "You can learn to step back from your first reading of a situation and see more of it before you decide what it means.",
+  "what": [
+    "Your mind turns events into a story almost instantly: what happened, who is at fault, what it says about you, how it will turn out. The story feels like plain fact. Perspective is the ability to notice that it is one reading among several, and to look again from further back, from another person's position, or from a year ahead.",
+    "Researchers who study wisdom describe a cluster of habits: admitting the limits of what you know, considering other viewpoints, expecting things to change, and looking for ways to reconcile competing interests. These habits come and go. The same person can reason wisely about a friend's problem and poorly about their own on the same afternoon, which means they can be practiced."
+  ],
+  "science": [
+    {
+      "claim": "People reason more wisely about other people's problems than their own",
+      "detail": "In experiments, people thought about a relationship conflict more wisely when it was a friend's than when it was theirs: they saw more sides and were more aware of what they did not know. When they were asked to view their own problem from a distance, as an outside observer would, the gap disappeared. The findings come from a small number of studies and need wider replication.",
+      "status": "mixed",
+      "source": "Grossmann, I., & Kross, E. (2014). Exploring Solomon's paradox: Self-distancing eliminates the self-other asymmetry in wise reasoning about close relationships in younger and older adults. Psychological Science."
+    },
+    {
+      "claim": "People overestimate how long and how strongly events will affect them",
+      "detail": "When asked to predict how they will feel after a setback or a success, people tend to expect stronger and longer-lasting feelings than they go on to have. They focus on the single event and underestimate how quickly they will make sense of it and be occupied by other things. This has been found across many kinds of events.",
+      "status": "robust",
+      "source": "Wilson, T. D., & Gilbert, D. T. (2005). Affective forecasting: Knowing what to want. Current Directions in Psychological Science."
+    },
+    {
+      "claim": "People see bias in others more easily than in themselves",
+      "detail": "People rate themselves as less affected by common biases than the average person, and they keep this view even after the bias has been explained to them. The reason seems to be that they judge others by behavior and themselves by their intentions, which feel clean from the inside.",
+      "status": "robust",
+      "source": "Pronin, E., Lin, D. Y., & Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. Personality and Social Psychology Bulletin."
+    },
+    {
+      "claim": "Writing about a difficult experience has a small average benefit",
+      "detail": "In the original studies, people who wrote about a painful experience for 15 to 20 minutes on a few consecutive days later showed better health than people who wrote about neutral topics. A meta-analysis of 146 studies found a positive effect that was small and varied a lot between studies. It seems to help some people in some circumstances.",
+      "status": "mixed",
+      "source": "Frattaroli, J. (2006). Experimental disclosure and its moderators: A meta-analysis. Psychological Bulletin."
+    },
+    {
+      "claim": "Wisdom does not arrive automatically with age",
+      "detail": "In studies that scored how people reasoned about hard life dilemmas, older adults did not on average score higher than younger adults. High scores were linked more to the kind of experience people had and to openness and reflection than to years lived. Some studies using other measures do find advantages for older adults in reasoning about social conflicts.",
+      "status": "mixed",
+      "source": "Baltes, P. B., & Staudinger, U. M. (2000). Wisdom: A metaheuristic (pragmatic) to orchestrate mind and virtue toward excellence. American Psychologist."
+    }
+  ],
+  "do": [
+    {
+      "title": "Advise yourself as you would a friend",
+      "text": "When you are stuck on a personal problem, imagine a good friend has brought you this exact situation. Write down what you would say to them. Some people find it helps to write about themselves by name, in the third person.",
+      "practice": null
+    },
+    {
+      "title": "Move forward in time",
+      "text": "Picture yourself a week from now, then a year, then ten years, looking back on today's event. Note how much of it still matters at each point. You will probably recover faster than you expect.",
+      "practice": null
+    },
+    {
+      "title": "Write three other readings",
+      "text": "Take the story you are telling yourself about what happened and write it down in one sentence. Then write at least three other explanations that fit the same facts, including one that is generous to the other person.",
+      "practice": "thought-record"
+    },
+    {
+      "title": "Ask what you do not know",
+      "text": "List what you are assuming and what you have not been told. If another person is involved, describe the situation from their side as fairly as you can, then check your version with them if possible.",
+      "practice": null
+    },
+    {
+      "title": "Write it out",
+      "text": "Spend 15 minutes writing freely about something that weighs on you: what happened, how you feel about it and how it connects to the rest of your life. Do this on a few different days. Putting it into a connected account can make it easier to step back from.",
+      "practice": "expressive-writing"
+    },
+    {
+      "title": "Watch the thought go by",
+      "text": "When a judgment keeps returning, practice noticing it as a thought. Say to yourself, I am having the thought that this will go badly, and let it pass without arguing.",
+      "practice": "leaves-on-a-stream"
+    }
+  ],
+  "watch_out": [
+    "Using perspective to dismiss your feelings. Telling yourself it will not matter in ten years can become a way to skip a hurt that needs attention now.",
+    "Stepping back so far that you never act. Some situations call for a decision made with incomplete information.",
+    "Assuming you have it. Everyone feels objective from the inside, so ask someone who is likely to disagree with you."
+  ],
+  "struggles": ["rumination", "anger", "envy-and-comparison", "anxiety-and-worry"],
+  "areas": ["3000", "2300", "2800"],
+  "film": "mind-making-up-stories",
+  "sources": [
+    "Grossmann, I., & Kross, E. (2014). Exploring Solomon's paradox: Self-distancing eliminates the self-other asymmetry in wise reasoning about close relationships in younger and older adults. Psychological Science.",
+    "Kross, E., & Ayduk, O. (2011). Making meaning out of negative experiences by self-distancing. Current Directions in Psychological Science.",
+    "Wilson, T. D., & Gilbert, D. T. (2005). Affective forecasting: Knowing what to want. Current Directions in Psychological Science.",
+    "Pronin, E., Lin, D. Y., & Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. Personality and Social Psychology Bulletin.",
+    "Frattaroli, J. (2006). Experimental disclosure and its moderators: A meta-analysis. Psychological Bulletin.",
+    "Baltes, P. B., & Staudinger, U. M. (2000). Wisdom: A metaheuristic (pragmatic) to orchestrate mind and virtue toward excellence. American Psychologist."
+  ]
+}

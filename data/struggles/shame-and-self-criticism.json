@@ -1,0 +1,52 @@
+{
+  "slug": "shame-and-self-criticism",
+  "title": "Shame and self-criticism",
+  "line": "A voice inside keeps telling you that something is wrong with you, and you work hard to keep others from seeing it.",
+  "feels": [
+    "A hot, sinking feeling and the urge to hide or disappear",
+    "Replaying an awkward moment for days",
+    "Speaking to yourself in a tone you would never use with a friend",
+    "Feeling like a fraud who is about to be found out",
+    "Finding it hard to take in praise or kindness",
+    "Apologizing often and working hard to please people"
+  ],
+  "sense": [
+    "Shame is a social emotion. Humans have always depended on a group to survive, so the mind keeps close watch on how we stand in the eyes of others. Shame is the alarm that sounds when that standing seems to be at risk. It makes you lower your eyes and pull back, which in a group can calm a conflict. Guilt says you did something bad. Shame says you are bad, and that makes it much harder to act on.",
+    "Paul Gilbert, who developed compassion focused therapy, describes self-criticism as a safety strategy. Attacking yourself first can feel like a way to improve, to stay humble, or to get in before someone else does. Many people learned it early, in homes or schools where criticism and comparison were common. It was a sensible way for a child to cope.",
+    "The cost, in Gilbert's account, is that the brain responds to an inner attack much as it does to an outer one. Self-criticism keeps the threat system switched on, and a person who feels under threat tends to hide and defend more than learn. His work points to a second system, built for soothing and connection, that can be strengthened with practice. Self-compassion in this sense means meeting your own distress with the wish to help."
+  ],
+  "loop": [
+    {"label": "Exposure", "text": "You make a mistake, get criticized, or feel seen in a way you did not choose.", "practice": null},
+    {"label": "Shame", "text": "A hot, shrinking feeling arrives with a strong urge to hide.", "practice": "name-the-feeling"},
+    {"label": "Self-attack", "text": "Your inner critic lists what is wrong with you, in a cold or contemptuous tone.", "practice": "self-compassion-break"},
+    {"label": "Hiding", "text": "You withdraw, cover up or try harder to please, so nobody sees the part you are ashamed of.", "practice": "reaching-out"},
+    {"label": "No correction", "text": "Because nobody saw it and stayed, the belief that you are unacceptable is never tested.", "practice": null}
+  ],
+  "helps": [
+    {"title": "Name it as shame", "text": "When the hot, sinking feeling comes, say to yourself that this is shame. Putting a word on a feeling tends to lower its intensity a little, and it separates the feeling from the verdict that comes with it.", "practice": "name-the-feeling"},
+    {"title": "Notice the critic's tone", "text": "Write down what your inner critic says, word for word, and read it back. Ask yourself what it is trying to protect you from. Then write the same concern in the voice of someone who wants you to do well.", "practice": "thought-record"},
+    {"title": "Offer yourself what you would offer a friend", "text": "Put a hand on your chest, acknowledge that this hurts, and remind yourself that feeling inadequate is part of being a person. This takes two minutes. Expect it to feel odd or even uncomfortable at first, which is common in people who are very self-critical.", "practice": "self-compassion-break"},
+    {"title": "Write to yourself with compassion", "text": "Write a letter about the thing you are ashamed of, from the point of view of a wise and caring person who knows your whole history. Let it explain how you came to be this way before it suggests anything.", "practice": "compassionate-letter"},
+    {"title": "Tell one safe person", "text": "Shame grows when it is kept secret and usually shrinks when it is met with acceptance. Choose someone who has earned your trust and tell them one small thing you have been hiding.", "practice": "reaching-out"},
+    {"title": "Do the opposite of hiding", "text": "When shame is out of proportion to what happened, act against the urge. Keep your head up, stay in the room and say the thing plainly. Repeating this teaches your mind that being seen is survivable.", "practice": "opposite-action"}
+  ],
+  "someone": [
+    "When someone tells you something they are ashamed of, how you respond in the first few seconds matters most. Stay warm and steady, thank them for telling you, and do not rush to fix it or argue them out of it. Arguing with their self-criticism can feel like one more person saying they have got it wrong.",
+    "Try reflecting the feeling instead, for example by saying it sounds painful to carry that. Let them see, over time and in small ways, that you know their flaws and are still here."
+  ],
+  "more_help": [
+    "It is worth seeing a professional if shame or self-criticism runs through most of your days, keeps you from relationships or work you want, or comes with low mood, self-harm or thoughts that others would be better off without you. If you have thoughts of ending your life, contact a crisis line or emergency services now.",
+    "Compassion focused therapy was designed for high shame and self-criticism and has a growing evidence base, though the studies are smaller than for older therapies. Cognitive behavioral therapy and acceptance and commitment therapy also help. Schema therapy is an option when the pattern goes back to childhood. Where shame is tied to abuse or other trauma, trauma-focused treatment addresses it directly."
+  ],
+  "therapies": ["compassion-focused-therapy", "cbt", "act", "schema-therapy", "trauma-focused-cbt"],
+  "grow": ["self-compassion", "courage", "secure-relationships"],
+  "areas": ["3200", "3100", "3000"],
+  "film": "fool",
+  "sources": [
+    "Gilbert, P. (2009). The compassionate mind. Constable.",
+    "Gilbert, P., & Procter, S. (2006). Compassionate mind training for people with high shame and self-criticism: Overview and pilot study of a group therapy approach. Clinical Psychology & Psychotherapy.",
+    "Tangney, J. P., & Dearing, R. L. (2002). Shame and guilt. Guilford Press.",
+    "Neff, K. D. (2003). Self-compassion: An alternative conceptualization of a healthy attitude toward oneself. Self and Identity.",
+    "Lieberman, M. D., Eisenberger, N. I., Crockett, M. J., Tom, S. M., Pfeifer, J. H., & Way, B. M. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science."
+  ]
+}

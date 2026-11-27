@@ -1,0 +1,78 @@
+{
+  "slug": "self-compassion",
+  "title": "Self-compassion",
+  "line": "You can learn to treat yourself, when you fail or hurt, the way you would treat a friend in the same spot.",
+  "what": [
+    "Self-compassion is how you respond to yourself when things go badly. Kristin Neff, who began the modern research, describes three parts: being kind to yourself instead of harsh, remembering that struggle and failure are shared by everyone, and noticing painful feelings without being swept away by them. It is a skill, and people who did not grow up with it can still build it.",
+    "Many people fear that easing up on themselves will make them lazy. The research points the other way. People higher in self-compassion tend to take more responsibility for mistakes and try again sooner, probably because failure is less threatening to them. Harsh self-criticism mostly produces shame, and shame makes people hide and avoid."
+  ],
+  "science": [
+    {
+      "claim": "Higher self-compassion goes with less depression and anxiety",
+      "detail": "A meta-analysis of studies using self-report questionnaires found a large association between self-compassion and lower levels of depression, anxiety and stress. This is a correlation, and it does not show which comes first. There is also a debate about whether the standard questionnaire measures one thing or two, with its self-criticism items doing much of the work.",
+      "status": "robust",
+      "source": "MacBeth, A., & Gumley, A. (2012). Exploring compassion: A meta-analysis of the association between self-compassion and psychopathology. Clinical Psychology Review."
+    },
+    {
+      "claim": "Self-compassion training improves well-being",
+      "detail": "A meta-analysis of randomized trials found that self-compassion programs reduced self-criticism, rumination and depressive symptoms. Many trials were small and compared the program with a waiting list, so the true size of the benefit is uncertain.",
+      "status": "mixed",
+      "source": "Ferrari, M., Hunt, C., Harrysunker, A., Abbott, M. J., Beath, A. P., & Einstein, D. A. (2019). Self-compassion interventions and psychosocial outcomes: A meta-analysis of RCTs. Mindfulness."
+    },
+    {
+      "claim": "Being kind to yourself after a failure can increase effort",
+      "detail": "In a set of experiments, students prompted to view a personal weakness or a failed test with self-compassion were more motivated to improve and studied longer for a retest than comparison groups. These were short laboratory studies with students, and they need wider replication.",
+      "status": "mixed",
+      "source": "Breines, J. G., & Chen, S. (2012). Self-compassion increases self-improvement motivation. Personality and Social Psychology Bulletin."
+    },
+    {
+      "claim": "Self-compassion steadies reactions to bad events",
+      "detail": "Across five studies, people higher in self-compassion reacted to failure, rejection and embarrassment with less extreme emotion while still acknowledging their own part in what happened. A brief self-compassion prompt produced a similar effect.",
+      "status": "mixed",
+      "source": "Leary, M. R., Tate, E. B., Adams, C. E., Allen, A. B., & Hancock, J. (2007). Self-compassion and reactions to unpleasant self-relevant events: The implications of treating oneself kindly. Journal of Personality and Social Psychology."
+    }
+  ],
+  "do": [
+    {
+      "title": "Use the friend test",
+      "text": "When you catch yourself in harsh self-talk, picture a good friend in exactly your situation. Write down what you would say to them and in what tone. Then say those words to yourself.",
+      "practice": null
+    },
+    {
+      "title": "Take a short break in hard moments",
+      "text": "When something stings, pause for a minute. Tell yourself that this hurts, that other people feel this too, and ask what would help right now. A hand on your chest or arm can help it land in the body.",
+      "practice": "self-compassion-break"
+    },
+    {
+      "title": "Write yourself a letter",
+      "text": "Pick something you feel ashamed of or keep criticizing yourself for. Write to yourself about it from the position of someone who knows you fully and wishes you well. Read it again a few days later.",
+      "practice": "compassionate-letter"
+    },
+    {
+      "title": "Practice wishing people well, yourself included",
+      "text": "Spend a few minutes silently offering kind wishes to someone you love, then to yourself, then to others. It can feel mechanical at first. Regular short sessions matter more than long ones.",
+      "practice": "loving-kindness"
+    },
+    {
+      "title": "Change the tone and keep the standard",
+      "text": "After a mistake, write down what went wrong and what you will do differently, in the voice of a good coach. You keep the lesson and drop the insult.",
+      "practice": null
+    }
+  ],
+  "watch_out": [
+    "It can feel worse at first. When you start being kind to yourself, old pain sometimes surfaces. Go slowly, and ease off if it gets too strong.",
+    "Self-compassion is different from letting yourself off. It includes admitting what you did and repairing it.",
+    "Criticizing yourself for being self-critical. When you notice the harsh voice, noticing is enough for that moment."
+  ],
+  "struggles": ["shame-and-self-criticism", "perfectionism", "low-mood", "envy-and-comparison", "loneliness"],
+  "areas": ["3100", "3300"],
+  "film": "not-alone",
+  "sources": [
+    "Neff, K. D. (2003). Self-compassion: An alternative conceptualization of a healthy attitude toward oneself. Self and Identity.",
+    "MacBeth, A., & Gumley, A. (2012). Exploring compassion: A meta-analysis of the association between self-compassion and psychopathology. Clinical Psychology Review.",
+    "Ferrari, M., Hunt, C., Harrysunker, A., Abbott, M. J., Beath, A. P., & Einstein, D. A. (2019). Self-compassion interventions and psychosocial outcomes: A meta-analysis of RCTs. Mindfulness.",
+    "Breines, J. G., & Chen, S. (2012). Self-compassion increases self-improvement motivation. Personality and Social Psychology Bulletin.",
+    "Leary, M. R., Tate, E. B., Adams, C. E., Allen, A. B., & Hancock, J. (2007). Self-compassion and reactions to unpleasant self-relevant events: The implications of treating oneself kindly. Journal of Personality and Social Psychology.",
+    "Neff, K. D., & Germer, C. K. (2013). A pilot study and randomized controlled trial of the mindful self-compassion program. Journal of Clinical Psychology."
+  ]
+}

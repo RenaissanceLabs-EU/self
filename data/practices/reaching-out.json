@@ -1,0 +1,45 @@
+{
+  "slug": "reaching-out",
+  "title": "Reaching out",
+  "minutes": 5,
+  "kind": "connection",
+  "line": "Choose one person, plan the smallest contact you could make with them, do it, and note how it went.",
+  "why": [
+    "Loneliness makes reaching out harder at the very time you need it. The longer the silence with someone, the more awkward a message feels. You start to assume they are busy or that you would be a bother. So you wait for them to write first, and they may be waiting too.",
+    "Research on loneliness, including John Cacioppo's work, shows that it shifts how you read other people: you expect rejection and notice signs of it more readily. Studies of real contact point the other way. People consistently underestimate how much a message out of the blue is appreciated, and how well a conversation will go. A very small contact tests your prediction at low cost. It does not need to lead anywhere. Most relationships are kept going by contacts of about this size, repeated."
+  ],
+  "steps": [
+    "Think of one person you would like more contact with.",
+    "Choose the smallest contact you could make: a short message, a photo, a quick call.",
+    "Decide when, as soon as possible.",
+    "Do it without a long apology for the silence. Thinking of you, how are you doing, is enough.",
+    "Afterwards, note what happened and how you felt.",
+    "Pick the next person or the next small step with the same one."
+  ],
+  "tips": [
+    "A slow or missing reply usually says more about their week than about you. Give it a few days, and contact someone else in the meantime.",
+    "Skip the long explanation of why you have been quiet. Most people are simply glad to hear from you.",
+    "If you can't think of anyone, start with low-stakes contact: a few words with a neighbor or a shop assistant, or a group built around something you like.",
+    "If you notice the thought that they will not want to hear from you, treat it as a prediction and test it."
+  ],
+  "evidence": "Strong social ties are linked to better health and longer life in large meta-analyses, though that evidence is observational. Experiments show that people underestimate how much others appreciate being contacted and how pleasant conversations turn out to be. A meta-analysis of loneliness interventions found that the ones addressing negative expectations about other people helped most. This exact worksheet has not been tested in trials.",
+  "struggles": ["loneliness", "low-mood", "social-anxiety", "grief"],
+  "therapies": ["interpersonal-therapy", "behavioral-activation"],
+  "sources": [
+    "Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social relationships and mortality risk: A meta-analytic review. PLoS Medicine.",
+    "Masi, C. M., Chen, H.-Y., Hawkley, L. C., & Cacioppo, J. T. (2011). A meta-analysis of interventions to reduce loneliness. Personality and Social Psychology Review.",
+    "Epley, N., & Schroeder, J. (2014). Mistakenly seeking solitude. Journal of Experimental Psychology: General.",
+    "Liu, P. J., Rim, S., Min, L., & Min, K. E. (2023). The surprise of reaching out: Appreciated more than we think. Journal of Personality and Social Psychology."
+  ],
+  "widget": {
+    "type": "worksheet",
+    "save": true,
+    "fields": [
+      {"id": "who", "label": "Who could you contact?", "hint": "One person. An old friend, a relative, a colleague you liked, a neighbor.", "type": "text"},
+      {"id": "contact", "label": "What is the smallest contact you could make?", "hint": "A short message, a photo that made you think of them, a reply to something they posted, a two-minute call.", "type": "text"},
+      {"id": "when", "label": "When will you do it?", "hint": "A day and a time, as soon as possible. Today is good.", "type": "text"},
+      {"id": "result", "label": "How did it go?", "hint": "Fill this in afterwards. Note what you did, how they responded and how you felt.", "type": "textarea"}
+    ],
+    "closing": "You made contact, whatever the response. Choose the next person while this is fresh."
+  }
+}

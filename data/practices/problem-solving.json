@@ -1,0 +1,45 @@
+{
+  "slug": "problem-solving",
+  "title": "Problem solving",
+  "minutes": 15,
+  "kind": "thinking",
+  "line": "Turn a problem that keeps circling in your head into one sentence, a list of options and a first step with a date.",
+  "why": [
+    "A problem you can't see a way through tends to turn into a cloud. You think about it constantly without getting anywhere, or you avoid it and it grows. Under stress the mind narrows, so you see one or two options and neither looks good.",
+    "Structured problem solving, developed by Thomas D'Zurilla and Marvin Goldfried and later by Arthur Nezu, breaks the work into steps taken one at a time. You define the problem concretely. You list options without judging them, because judging early cuts the list short. Then you weigh them, pick one and try it. If it fails you have learned something, and you go back to the list. Writing it down gets the problem out of the loop in your head, so you can look at one part at a time."
+  ],
+  "steps": [
+    "Write the problem in one specific sentence about something you can influence.",
+    "List every option you can think of, sensible or not, without judging any of them yet.",
+    "For the most promising options, write what speaks for and against each.",
+    "Choose one and name the first small action.",
+    "Decide when you will do it.",
+    "Afterwards, look at what happened. If it did not work, take the next option."
+  ],
+  "tips": [
+    "If the problem will not fit in one sentence, it is several problems. Split it and take the part you can act on soonest.",
+    "If you can only think of two options, ask what a friend would suggest, or what you would do if you were less afraid.",
+    "Some problems can't be solved, such as a loss or another person's choices. Then the workable problem is how to live with it or what support you need.",
+    "A first step that takes ten minutes is better than a perfect plan you put off."
+  ],
+  "evidence": "Problem-solving therapy has been tested in many randomized trials for depression. Meta-analyses find it more effective than control conditions and about as effective as other psychological treatments. The quality of the trials varies and results differ a lot between studies.",
+  "struggles": ["low-mood", "anxiety-and-worry", "procrastination", "burnout"],
+  "therapies": ["cbt"],
+  "sources": [
+    "D'Zurilla, T. J., & Goldfried, M. R. (1971). Problem solving and behavior modification. Journal of Abnormal Psychology.",
+    "Nezu, A. M., Nezu, C. M., & D'Zurilla, T. J. (2013). Problem-Solving Therapy: A Treatment Manual. Springer Publishing.",
+    "Cuijpers, P., de Wit, L., Kleiboer, A., Karyotaki, E., & Ebert, D. D. (2018). Problem-solving therapy for adult depression: An updated meta-analysis. European Psychiatry."
+  ],
+  "widget": {
+    "type": "worksheet",
+    "save": true,
+    "fields": [
+      {"id": "problem", "label": "What is the problem, in one sentence?", "hint": "Make it specific and about something you can influence. If it is big, split it and take one part.", "type": "text"},
+      {"id": "options", "label": "What could you do?", "hint": "List every option you can think of, at least five. Include odd ones and do not judge them yet.", "type": "textarea"},
+      {"id": "pros_cons", "label": "Pros and cons", "hint": "For the two or three most promising options, write what speaks for and against each.", "type": "textarea"},
+      {"id": "step", "label": "Which step will you take first?", "hint": "Choose one option and name the first action, small enough to do this week.", "type": "text"},
+      {"id": "when", "label": "When will you do it?", "hint": "A day and a time.", "type": "text"}
+    ],
+    "closing": "After you have tried the step, come back and look at what happened. If it did not work, pick the next option on your list."
+  }
+}

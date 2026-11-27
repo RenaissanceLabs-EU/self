@@ -1,0 +1,42 @@
+{
+  "slug": "interpersonal-therapy",
+  "name": "Interpersonal therapy",
+  "abbr": "IPT",
+  "line": "Depression is tied to what is happening in a person's relationships, and working on those relationships lifts the mood.",
+  "idea": [
+    "IPT begins with an observation about timing. Episodes of depression often start around a change in a person's relationships: someone dies, a marriage turns into a standing conflict, a job or a role is lost, a baby arrives, or the person has slowly become isolated. Mood and relationships then affect each other. Low mood makes people withdraw and snap, and strained or missing relationships deepen the low mood.",
+    "IPT does not claim that relationships cause depression. It treats depression as a medical condition that the person is not to blame for, and it picks the interpersonal side as the practical place to work.",
+    "Therapist and client choose one or two problem areas from four: grief after a death, a dispute with someone important, a change of role in life, or a long-standing lack of close relationships. The sessions stay on the present and on that focus. As the person mourns, renegotiates, adapts or connects, the symptoms tend to ease."
+  ],
+  "room": [
+    "The opening sessions review symptoms and build an inventory of the important people in the person's life: who is close, who has drifted, what is given and received.",
+    "The therapist links the start of the depression to recent events in those relationships, and both agree on the focus.",
+    "Most sessions begin by asking how things have been since the last meeting. A change in mood is then traced to something that happened with another person during the week.",
+    "Difficult conversations are replayed in detail: what was said, what was meant, what the person hoped for. Different ways of saying it are practiced, sometimes by role play.",
+    "For grief, the person is helped to talk about the one who died and the full relationship, good and bad. For a role change, they mourn the old role and build skills and support for the new one.",
+    "The end date is set from the start. The last sessions review what changed, name the feelings about ending, and plan for early signs of relapse."
+  ],
+  "for": [
+    "Depression in adults",
+    "Depression in adolescents",
+    "Depression during pregnancy and after birth",
+    "Depression in later life",
+    "Bulimia and binge eating",
+    "Bipolar disorder, in a form that adds regular daily routines"
+  ],
+  "evidence": [
+    "IPT is one of the best-supported therapies for depression. It was one of the two psychotherapies tested in the large United States collaborative depression study published in 1989, and a 2016 meta-analysis of many trials found it effective for acute depression and about equal to other established therapies. Continued monthly sessions can help prevent relapse.",
+    "For bulimia it works, though more slowly than CBT. For anxiety disorders the evidence is thinner, and CBT has generally done better in direct comparisons. Fewer therapists are trained in IPT than in CBT, so access varies by country."
+  ],
+  "length": "Usually 12 to 16 weekly sessions with a fixed end date, sometimes followed by monthly maintenance sessions.",
+  "origins": "Gerald Klerman and Myrna Weissman developed it with colleagues in the 1970s, and published the manual in 1984.",
+  "struggles": ["low-mood", "grief", "relationships-and-attachment", "loneliness", "anger"],
+  "practices": ["reaching-out", "name-the-feeling", "mood-check-in", "problem-solving"],
+  "areas": ["3300"],
+  "sources": [
+    "Klerman, G. L., Weissman, M. M., Rounsaville, B. J., & Chevron, E. S. (1984). Interpersonal Psychotherapy of Depression. Basic Books.",
+    "Weissman, M. M., Markowitz, J. C., & Klerman, G. L. (2018). The Guide to Interpersonal Psychotherapy (updated and expanded ed.). Oxford University Press.",
+    "Elkin, I., Shea, M. T., Watkins, J. T., et al. (1989). National Institute of Mental Health Treatment of Depression Collaborative Research Program: General effectiveness of treatments. Archives of General Psychiatry.",
+    "Cuijpers, P., Donker, T., Weissman, M. M., Ravitz, P., & Cristea, I. A. (2016). Interpersonal psychotherapy for mental health problems: A comprehensive meta-analysis. American Journal of Psychiatry."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "body-basics",
+  "title": "Body basics",
+  "line": "How you sleep, move and get daylight shapes your mood more than most people expect, and each one is within your reach.",
+  "what": [
+    "Your mood is partly a readout of your body. After a short night, small problems look bigger and patience runs out sooner. After a walk, the same problems often look manageable. Sleep, movement and daylight are the base that everything else rests on, and they affect each other. Morning light helps set your body clock, a steady clock helps you sleep, and sleeping well makes it easier to be active the next day.",
+    "None of this is exciting, which is why it is easy to skip. When life gets busy, these are often the first things to go. Getting them roughly right will not solve every difficulty. It does make most difficulties easier to handle, and it is among the more reliable things you can do for your state of mind."
+  ],
+  "science": [
+    {
+      "claim": "Poor sleep raises the risk of later depression",
+      "detail": "A meta-analysis of long-term studies found that people with insomnia who were not depressed at the start had about twice the risk of developing depression later, compared with people who slept well. The link runs both ways, since low mood also disturbs sleep. Trials suggest that treating insomnia improves mood as well.",
+      "status": "robust",
+      "source": "Baglioni, C., Battagliese, G., Feige, B., et al. (2011). Insomnia as a predictor of depression: A meta-analytic evaluation of longitudinal epidemiological studies. Journal of Affective Disorders."
+    },
+    {
+      "claim": "Physically active people are less likely to become depressed",
+      "detail": "A meta-analysis of cohort studies following people over time found that those with higher levels of physical activity had lower odds of developing depression. This held across age groups and regions. The studies are observational, so other differences between active and inactive people may explain part of it.",
+      "status": "robust",
+      "source": "Schuch, F. B., Vancampfort, D., Firth, J., et al. (2018). Physical activity and incident depression: A meta-analysis of prospective cohort studies. American Journal of Psychiatry."
+    },
+    {
+      "claim": "Exercise helps as a treatment for depression, though the size of the effect is debated",
+      "detail": "Meta-analyses of randomized trials find that exercise programs reduce depressive symptoms. Some analyses report large effects. When only the most rigorous trials are counted, the benefit is smaller. Exercise is a reasonable part of treatment and should not be presented as a replacement for it.",
+      "status": "mixed",
+      "source": "Schuch, F. B., Vancampfort, D., Richards, J., Rosenbaum, S., Ward, P. B., & Stubbs, B. (2016). Exercise as a treatment for depression: A meta-analysis adjusting for publication bias. Journal of Psychiatric Research."
+    },
+    {
+      "claim": "Bright light treats seasonal depression",
+      "detail": "A meta-analysis of randomized trials found that bright light therapy reduces symptoms of seasonal depression, with effects similar in size to other treatments. This applies to a clinical treatment with a bright lamp used at a set time.",
+      "status": "robust",
+      "source": "Golden, R. N., Gaynes, B. N., Ekstrom, R. D., et al. (2005). The efficacy of light therapy in the treatment of mood disorders: A review and meta-analysis of the evidence. American Journal of Psychiatry."
+    },
+    {
+      "claim": "More time in outdoor daylight goes with better mood and sleep",
+      "detail": "In a study of several hundred thousand British adults, each extra hour spent outdoors in daylight was associated with lower odds of depression, easier waking and less tiredness. The data are observational and based on self-report, so the direction of cause is uncertain.",
+      "status": "mixed",
+      "source": "Burns, A. C., Saxena, R., Vetter, C., Phillips, A. J. K., Lane, J. M., & Cain, S. W. (2021). Time spent in outdoor light is associated with mood, sleep, and circadian rhythm-related outcomes: A cross-sectional and longitudinal study in over 400,000 UK Biobank participants. Journal of Affective Disorders."
+    }
+  ],
+  "do": [
+    {
+      "title": "Get up at the same time every day",
+      "text": "A fixed rising time, weekends included, is the anchor for your body clock. Bedtime can then follow sleepiness. If you change only one thing about your sleep, change this.",
+      "practice": "sleep-window"
+    },
+    {
+      "title": "Get outside in the first part of the day",
+      "text": "Spend some time outdoors in the morning, for example by walking part of your commute or having your coffee outside. Outdoor light is far brighter than indoor lighting even on an overcast day. In dark winters this takes more planning, and a midday walk helps.",
+      "practice": null
+    },
+    {
+      "title": "Move in a way you will repeat",
+      "text": "Health guidelines suggest about 150 minutes a week of moderate activity such as brisk walking, and any amount is better than none. Choose something you do not dread and schedule it. A ten-minute walk on a bad day still counts.",
+      "practice": "activity-plan"
+    },
+    {
+      "title": "Protect the last hour before bed",
+      "text": "Dim the lights and stop work. Do something quiet that you like. Caffeine taken even six hours before bedtime can cut into sleep, so set a cutoff in the early afternoon. Alcohol may help you fall asleep and then disturbs sleep later in the night.",
+      "practice": null
+    },
+    {
+      "title": "Track the link for two weeks",
+      "text": "Each day, note your sleep, your movement, your time outdoors and a simple mood rating. After two weeks, look at which of them tracks your mood most closely. Start with that one.",
+      "practice": "mood-check-in"
+    }
+  ],
+  "watch_out": [
+    "Chasing perfect sleep. Worrying about sleep numbers keeps people awake. Aim for regular habits and accept that some nights will be poor.",
+    "Starting too big. An ambitious training plan that lasts two weeks does less for you than a daily walk that lasts years.",
+    "Treating lifestyle as the whole answer. If your mood stays low or your sleep stays broken for weeks despite good habits, that is a reason to talk to a doctor or psychologist."
+  ],
+  "struggles": ["sleep", "low-mood", "burnout", "anxiety-and-worry", "attention-and-focus"],
+  "areas": ["2500", "3300"],
+  "film": null,
+  "sources": [
+    "Baglioni, C., Battagliese, G., Feige, B., et al. (2011). Insomnia as a predictor of depression: A meta-analytic evaluation of longitudinal epidemiological studies. Journal of Affective Disorders.",
+    "Schuch, F. B., Vancampfort, D., Firth, J., et al. (2018). Physical activity and incident depression: A meta-analysis of prospective cohort studies. American Journal of Psychiatry.",
+    "Schuch, F. B., Vancampfort, D., Richards, J., Rosenbaum, S., Ward, P. B., & Stubbs, B. (2016). Exercise as a treatment for depression: A meta-analysis adjusting for publication bias. Journal of Psychiatric Research.",
+    "Golden, R. N., Gaynes, B. N., Ekstrom, R. D., et al. (2005). The efficacy of light therapy in the treatment of mood disorders: A review and meta-analysis of the evidence. American Journal of Psychiatry.",
+    "Burns, A. C., Saxena, R., Vetter, C., Phillips, A. J. K., Lane, J. M., & Cain, S. W. (2021). Time spent in outdoor light is associated with mood, sleep, and circadian rhythm-related outcomes: A cross-sectional and longitudinal study in over 400,000 UK Biobank participants. Journal of Affective Disorders.",
+    "Drake, C., Roehrs, T., Shambroom, J., & Roth, T. (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. Journal of Clinical Sleep Medicine."
+  ]
+}

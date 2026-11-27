@@ -1,0 +1,116 @@
+# Renaissance Labs · Self
+
+> All of psychology in one place: what hurts and what helps, practices to do in the browser, therapies explained, and the areas of the science with findings graded by how well they held up.
+
+## Heal
+
+- [Anxiety and worry](https://self.renaissancelabs.eu/heal/anxiety-and-worry/): Your mind keeps running ahead to what could go wrong, and your body stays braced for it.
+- [Panic](https://self.renaissancelabs.eu/heal/panic/): A wave of fear hits your body out of nowhere, and for a few minutes you are sure something terrible is happening.
+- [Low mood](https://self.renaissancelabs.eu/heal/low-mood/): Everything feels heavy and flat, and the things that used to lift you have stopped working.
+- [Burnout](https://self.renaissancelabs.eu/heal/burnout/): You have been running on empty for so long that rest no longer fills you back up.
+- [Shame and self-criticism](https://self.renaissancelabs.eu/heal/shame-and-self-criticism/): A voice inside keeps telling you that something is wrong with you, and you work hard to keep others from seeing it.
+- [Loneliness](https://self.renaissancelabs.eu/heal/loneliness/): You can be surrounded by people and still feel that nobody really knows you or would notice if you were gone.
+- [Grief](https://self.renaissancelabs.eu/heal/grief/): Someone or something you loved is gone, and the world keeps going as if nothing happened.
+- [Trauma](https://self.renaissancelabs.eu/heal/trauma/): Something terrible happened, and part of you keeps reacting as if it is still happening.
+- [Sleep](https://self.renaissancelabs.eu/heal/sleep/): You are exhausted all day, and then you lie awake at night watching the clock.
+- [Anger](https://self.renaissancelabs.eu/heal/anger/): It rises fast, you say or do something sharp, and afterwards you wish you could take it back.
+- [Social anxiety](https://self.renaissancelabs.eu/heal/social-anxiety/): Around other people you feel watched and judged, and afterwards you replay everything you said.
+- [Procrastination](https://self.renaissancelabs.eu/heal/procrastination/): You know what you need to do, you want to have done it, and you still find yourself doing something else.
+- [Relationships and attachment](https://self.renaissancelabs.eu/heal/relationships-and-attachment/): You want to be close, and closeness keeps setting off the same fear, the same fight or the same retreat.
+- [Rumination](https://self.renaissancelabs.eu/heal/rumination/): Your mind keeps circling the same painful questions and never lands on an answer.
+- [Attention and focus](https://self.renaissancelabs.eu/heal/attention-and-focus/): You sit down to do one thing and find yourself, twenty minutes later, in the middle of four others.
+- [Obsessions and compulsions](https://self.renaissancelabs.eu/heal/obsessions-and-compulsions/): A thought you never asked for keeps coming back, and you feel you have to do something to make it safe.
+- [Health anxiety](https://self.renaissancelabs.eu/heal/health-anxiety/): A sensation in your body catches your attention, and within minutes you are sure it is something serious.
+- [Habits and cravings](https://self.renaissancelabs.eu/heal/habits-and-cravings/): You have decided to stop many times, and then the urge comes and you watch yourself do it again.
+- [Perfectionism](https://self.renaissancelabs.eu/heal/perfectionism/): Whatever you achieve, it never feels like enough, and one mistake can cancel a hundred things done well.
+- [Envy and comparison](https://self.renaissancelabs.eu/heal/envy-and-comparison/): Someone else's good news lands like a small blow, and you feel ashamed for not being happy for them.
+
+## Practices
+
+- [Slow breathing](https://self.renaissancelabs.eu/practices/slow-breathing/): Breathe in for four counts and out for six for a few minutes, to slow your body down when it is running fast.
+- [5-4-3-2-1 grounding](https://self.renaissancelabs.eu/practices/grounding-54321/): Count your way through your five senses to come back into the room when fear or a memory has pulled you away.
+- [Progressive muscle relaxation](https://self.renaissancelabs.eu/practices/muscle-relaxation/): Tense and release one muscle group at a time, to learn what tension feels like and how to let it go.
+- [Body scan](https://self.renaissancelabs.eu/practices/body-scan/): Move your attention slowly through your body from feet to head, noticing what is there without trying to change it.
+- [Three-minute breathing space](https://self.renaissancelabs.eu/practices/breathing-space/): Take three minutes to check what is going on in you, settle on the breath, and widen out again before you carry on.
+- [Self-compassion break](https://self.renaissancelabs.eu/practices/self-compassion-break/): In a hard moment, acknowledge that it hurts, remember that others feel this too, and offer yourself some kindness.
+- [Loving-kindness](https://self.renaissancelabs.eu/practices/loving-kindness/): Silently repeat good wishes for someone you care about, for yourself and for people further out, to practice warmth.
+- [Compassionate letter](https://self.renaissancelabs.eu/practices/compassionate-letter/): Write a letter to yourself from the point of view of a friend who knows everything about you and cares about you anyway.
+- [Leaves on a stream](https://self.renaissancelabs.eu/practices/leaves-on-a-stream/): Picture a stream and place each thought on a leaf as it comes, to practice watching thoughts without being carried off by them.
+- [Urge surfing](https://self.renaissancelabs.eu/practices/urge-surfing/): Watch an urge rise and fall in your body for five minutes without acting on it.
+- [Name the feeling](https://self.renaissancelabs.eu/practices/name-the-feeling/): Find the most exact word for what you feel right now, so you know what you are dealing with.
+- [Thought record](https://self.renaissancelabs.eu/practices/thought-record/): Write down an upsetting thought, weigh the evidence for and against it, and arrive at a more balanced view.
+- [Worry time](https://self.renaissancelabs.eu/practices/worry-time/): Give your worries one fixed slot a day, postpone them until then, and sort each one into act on it or let it wait.
+- [Problem solving](https://self.renaissancelabs.eu/practices/problem-solving/): Turn a problem that keeps circling in your head into one sentence, a list of options and a first step with a date.
+- [Activity plan](https://self.renaissancelabs.eu/practices/activity-plan/): Plan one small activity, predict how you will feel afterwards, do it, and compare the prediction with what happened.
+- [Fear ladder](https://self.renaissancelabs.eu/practices/fear-ladder/): List the situations you avoid, rank them from easiest to hardest, and approach them one rung at a time.
+- [Opposite action](https://self.renaissancelabs.eu/practices/opposite-action/): When an emotion does not fit the facts, do the opposite of what it urges you to do, and watch what happens to the emotion.
+- [Values compass](https://self.renaissancelabs.eu/practices/values-compass/): Go through the main areas of your life, rate how much each matters and how closely you are living by it, and pick one step.
+- [If-then plans](https://self.renaissancelabs.eu/practices/if-then-plans/): Decide in advance exactly when and where you will act, and what you will do when the usual obstacle shows up.
+- [Three good things](https://self.renaissancelabs.eu/practices/three-good-things/): Each evening, write down three things that went well and why each one happened.
+- [Expressive writing](https://self.renaissancelabs.eu/practices/expressive-writing/): Write privately for 15 minutes about something that weighs on you, putting your deepest thoughts and feelings into words.
+- [Best possible self](https://self.renaissancelabs.eu/practices/best-possible-self/): Write for ten minutes about a future in which things have gone as well as they could, to see more clearly what you hope for.
+- [Sleep window](https://self.renaissancelabs.eu/practices/sleep-window/): Match your time in bed to the hours you really sleep, with a fixed rise time, so that sleep becomes deeper and more solid.
+- [Mood check-in](https://self.renaissancelabs.eu/practices/mood-check-in/): Rate your mood from 1 to 10 once a day with a short note, and let the chart show you patterns that memory hides.
+- [Reaching out](https://self.renaissancelabs.eu/practices/reaching-out/): Choose one person, plan the smallest contact you could make with them, do it, and note how it went.
+
+## Grow
+
+- [Values and meaning](https://self.renaissancelabs.eu/grow/values-and-meaning/): You want your days to add up to something you would choose, and knowing what you care about is where that starts.
+- [Self-compassion](https://self.renaissancelabs.eu/grow/self-compassion/): You can learn to treat yourself, when you fail or hurt, the way you would treat a friend in the same spot.
+- [Habits](https://self.renaissancelabs.eu/grow/habits/): You can make the things you want to do regularly take less effort, by tying them to cues and repeating them in the same setting.
+- [Attention and flow](https://self.renaissancelabs.eu/grow/attention-and-flow/): You can get better at putting your attention where you want it, and at the deep absorption that makes time disappear.
+- [Courage](https://self.renaissancelabs.eu/grow/courage/): You can act while afraid, and each time you move toward what matters with the fear still there, it gets more doable.
+- [Secure relationships](https://self.renaissancelabs.eu/grow/secure-relationships/): You can build relationships where you feel safe to lean on someone and safe to be yourself, whatever your starting point.
+- [Emotional skill](https://self.renaissancelabs.eu/grow/emotional-skill/): You can get better at knowing what you feel, letting it inform you, and choosing what to do with it.
+- [Body basics](https://self.renaissancelabs.eu/grow/body-basics/): How you sleep, move and get daylight shapes your mood more than most people expect, and each one is within your reach.
+- [Goals and motivation](https://self.renaissancelabs.eu/grow/goals-and-motivation/): You can choose goals that fit you and set them up so that you keep going after the first burst of enthusiasm fades.
+- [Gratitude and savoring](https://self.renaissancelabs.eu/grow/gratitude-and-savoring/): You can train yourself to notice what is good in your life and to stay with it a little longer before moving on.
+- [Learning how to learn](https://self.renaissancelabs.eu/grow/learning-how-to-learn/): You can learn more in less time by using methods that feel harder while you study and hold better afterward.
+- [Creativity](https://self.renaissancelabs.eu/grow/creativity/): You can have more and better ideas by making lots of them, stepping away at the right moments, and judging them later.
+- [Strengths](https://self.renaissancelabs.eu/grow/strengths/): You can get to know what you are good at and what energizes you, and use it more deliberately in your work and relationships.
+- [Perspective and wisdom](https://self.renaissancelabs.eu/grow/perspective-and-wisdom/): You can learn to step back from your first reading of a situation and see more of it before you decide what it means.
+
+## Therapies
+
+- [Cognitive behavioral therapy](https://self.renaissancelabs.eu/therapies/cbt/): How a person reads a situation and what they do next shape how they feel, and both can be changed with practice.
+- [Behavioral activation](https://self.renaissancelabs.eu/therapies/behavioral-activation/): Depression shrinks a life, and rebuilding activity that matters, before the mood improves, is what lifts it.
+- [Exposure therapy](https://self.renaissancelabs.eu/therapies/exposure-therapy/): Fear fades when a person stays with what they fear, in planned steps, long enough to learn what really happens.
+- [Acceptance and commitment therapy](https://self.renaissancelabs.eu/therapies/act/): Pain is part of a full life, and the struggle to get rid of it often costs more than the pain itself.
+- [Dialectical behavior therapy](https://self.renaissancelabs.eu/therapies/dbt/): People with very intense emotions need both full acceptance as they are and concrete skills for changing what they do.
+- [Compassion focused therapy](https://self.renaissancelabs.eu/therapies/compassion-focused-therapy/): Shame and self-attack keep the mind in threat mode, and the capacity to feel safe and cared for can be trained.
+- [Mindfulness-based cognitive therapy](https://self.renaissancelabs.eu/therapies/mindfulness-based-cognitive-therapy/): People who have been depressed before can learn to notice the early pull of low mood and rumination and step out of it.
+- [Eye movement desensitization and reprocessing](https://self.renaissancelabs.eu/therapies/emdr/): A traumatic memory is held in mind in short bursts while the eyes follow a moving target, until it loses its charge.
+- [Trauma-focused cognitive behavioral therapy](https://self.renaissancelabs.eu/therapies/trauma-focused-cbt/): Going back to the trauma memory in a safe setting, and rethinking what it has come to mean, lets it settle into the past.
+- [Psychodynamic therapy](https://self.renaissancelabs.eu/therapies/psychodynamic-therapy/): Patterns learned early in life keep repeating outside awareness, and seeing them clearly in a close relationship makes new choices possible.
+- [Interpersonal therapy](https://self.renaissancelabs.eu/therapies/interpersonal-therapy/): Depression is tied to what is happening in a person's relationships, and working on those relationships lifts the mood.
+- [Schema therapy](https://self.renaissancelabs.eu/therapies/schema-therapy/): Unmet childhood needs leave deep patterns of feeling and expectation, which can be healed through new emotional experiences.
+- [Emotionally focused therapy](https://self.renaissancelabs.eu/therapies/emotionally-focused-therapy/): Couples get stuck in cycles driven by fear of losing each other, and sharing that fear openly rebuilds the bond.
+- [Motivational interviewing](https://self.renaissancelabs.eu/therapies/motivational-interviewing/): People are more likely to change when they hear their own reasons for it spoken aloud than when someone else argues the case.
+- [Cognitive behavioral therapy for insomnia](https://self.renaissancelabs.eu/therapies/cbt-for-insomnia/): Chronic insomnia is kept going by the things people do to cope with it, and changing those habits lets sleep recover.
+- [Family and systemic therapy](https://self.renaissancelabs.eu/therapies/family-and-systemic-therapy/): A person's difficulties make more sense, and shift more easily, when the relationships around them are part of the work.
+- [Person-centered therapy](https://self.renaissancelabs.eu/therapies/person-centered-therapy/): People move toward growth on their own when they are met with real understanding and acceptance, without judgment.
+
+## The field
+
+- [General Psychology](https://self.renaissancelabs.eu/map/2100/): General psychology looks at the field as a whole: where it came from, the schools of thought that shaped it, and how far its findings can be trusted.
+- [Psychometrics & Statistics & Methodology](https://self.renaissancelabs.eu/map/2200/): This area studies how to measure things that cannot be seen directly, such as ability, mood or personality, and how to draw sound conclusions from data.
+- [Human Experimental Psychology](https://self.renaissancelabs.eu/map/2300/): Human experimental psychology uses controlled experiments to study how people perceive, attend, learn, remember, think, want and feel.
+- [Animal Experimental & Comparative Psychology](https://self.renaissancelabs.eu/map/2400/): This area studies how animals learn, behave and think, both to understand other species and to find principles that also hold for humans.
+- [Physiological Psychology & Neuroscience](https://self.renaissancelabs.eu/map/2500/): This area studies how the brain, the nervous system, hormones and genes give rise to perception, memory, emotion and behavior.
+- [Psychology & the Humanities](https://self.renaissancelabs.eu/map/2600/): This area is where psychology meets philosophy, literature and the arts, and asks about meaning, experience, creativity and the stories people live by.
+- [Communication Systems](https://self.renaissancelabs.eu/map/2700/): This area studies how people learn, produce and understand language, how they communicate with and without words, and how media affect them.
+- [Developmental Psychology](https://self.renaissancelabs.eu/map/2800/): Developmental psychology studies how people grow and change across the whole of life, in thinking, feeling, relationships and identity.
+- [Social Processes & Social Issues](https://self.renaissancelabs.eu/map/2900/): This area studies how the larger settings of life, such as culture, family, gender, religion, work and social position, shape people's minds and well-being.
+- [Social Psychology](https://self.renaissancelabs.eu/map/3000/): Social psychology studies how people's thoughts, feelings and actions are shaped by other people, whether those others are present, imagined or implied.
+- [Personality Psychology](https://self.renaissancelabs.eu/map/3100/): Personality psychology studies the lasting ways in which people differ from one another in feeling, thinking and behaving, and where those differences come from.
+- [Psychological & Physical Disorders](https://self.renaissancelabs.eu/map/3200/): The study of the forms psychological suffering takes, how those forms are named and sorted, and what causes and maintains them.
+- [Health & Mental Health Treatment & Prevention](https://self.renaissancelabs.eu/map/3300/): The study of how psychological suffering and illness are treated and prevented, and of how behavior shapes physical health.
+- [Professional Psychological & Health Personnel Issues](https://self.renaissancelabs.eu/map/3400/): The study of how psychologists and other helping professionals are trained, supervised and held to ethical standards, and how much the individual helper matters.
+- [Educational Psychology](https://self.renaissancelabs.eu/map/3500/): The study of how people learn, what helps or hinders learning, and how teaching, motivation and assessment can be arranged to support it.
+- [Industrial & Organizational Psychology](https://self.renaissancelabs.eu/map/3600/): The study of people at work: how they are selected and led, what motivates them, and what makes work healthy or harmful.
+- [Sport Psychology & Leisure](https://self.renaissancelabs.eu/map/3700/): The study of the mind in sport, exercise and free time: performing under pressure, building skill, staying motivated and recovering.
+- [Military Psychology](https://self.renaissancelabs.eu/map/3800/): The study of people in military service: how they are selected and trained, how they function under extreme stress, and how they recover afterward.
+- [Consumer Psychology](https://self.renaissancelabs.eu/map/3900/): The study of how people decide what to buy and use, how they are persuaded, and how spending relates to satisfaction.
+- [Engineering & Environmental Psychology](https://self.renaissancelabs.eu/map/4000/): The study of how people interact with tools, machines and systems, and of how physical surroundings affect thought, mood and behavior.
+- [Intelligent Systems](https://self.renaissancelabs.eu/map/4100/): The study of artificial intelligence and computer models of the mind from psychology's side, and of how people think and act with intelligent machines.
+- [Forensic Psychology & Legal Issues](https://self.renaissancelabs.eu/map/4200/): The study of psychology in the legal system: witnesses and memory, interrogation and confession, assessment for the courts, and the treatment of offenders.

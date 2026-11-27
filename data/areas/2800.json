@@ -1,0 +1,167 @@
+{
+  "code": "2800",
+  "name": "Developmental Psychology",
+  "short": "Change from birth to old age",
+  "line": "Developmental psychology studies how people grow and change across the whole of life, in thinking, feeling, relationships and identity.",
+  "summary": [
+    "A newborn cannot focus on a face across the room. A few years later the same child argues about fairness and tells jokes. Developmental psychology studies how such changes come about. It began with childhood and now covers the whole lifespan, from prenatal development through adolescence and adulthood to old age. Its subjects include thinking, language, emotion, moral sense, attachment to caregivers, friendship, identity and the gains and losses of aging.",
+    "The central method is to follow the same people over time, sometimes for decades. Researchers also compare age groups, watch parents and children in structured situations, and devise tasks that let infants show what they know before they can speak. Studies of twins and adopted children separate the contributions of genes and upbringing. Occasionally history provides a natural experiment, as when children raised in institutions were later adopted into families.",
+    "The findings shape how children are raised and taught and how hospitals and childcare are run. They also help adults understand themselves, since many patterns in close relationships have roots in early experience. The research is clear that early life matters and equally clear that it does not fix the outcome. People keep developing, and relationships later in life can change patterns laid down earlier."
+  ],
+  "questions": [
+    "How do genes and experience work together to produce development?",
+    "Does development move through distinct stages, or by gradual change?",
+    "How much do early experiences determine later life, and how much can change?",
+    "What do infants know before they can speak?",
+    "Why do some children do well despite serious adversity?",
+    "What improves with age, and what declines?"
+  ],
+  "ideas": [
+    {
+      "name": "Nature and nurture together",
+      "text": "Children inherit tendencies and grow up in environments, and the two are tangled from the start. A child's temperament affects how adults respond, and those responses affect the child. Genetic influence on a trait does not mean the trait is fixed, and family influence does not mean parents are its sole cause."
+    },
+    {
+      "name": "Piaget's stages",
+      "text": "Jean Piaget proposed that children's thinking develops through a series of stages, each with its own logic, from learning through the senses in infancy to abstract reasoning in adolescence. He showed that children think differently from adults and build their understanding actively. Later research found that he underestimated young children and that development is more gradual and uneven than strict stages suggest."
+    },
+    {
+      "name": "Attachment",
+      "text": "Infants are born ready to form a strong bond with the people who care for them, and they use those people as a base for exploring and a haven when distressed. John Bowlby argued that this bond is a basic need shaped by evolution. The quality of early care influences what a child expects from close relationships."
+    },
+    {
+      "name": "Temperament",
+      "text": "Babies differ from birth in how active they are, how strongly they react and how easily they are soothed. These differences are partly inherited and moderately stable. What matters for development is the fit between a child's temperament and the demands and style of the people around them."
+    },
+    {
+      "name": "The zone of proximal development",
+      "text": "Lev Vygotsky pointed to the gap between what a child can do alone and what the child can do with help from someone more skilled. Learning happens in that gap. Good teaching gives just enough support for the next step and withdraws it as the child takes over, a process later called scaffolding."
+    },
+    {
+      "name": "Theory of mind",
+      "text": "Theory of mind is the understanding that other people have their own beliefs, wants and knowledge, which can differ from one's own and from reality. Around age four, children start to pass tests that require predicting what someone with a mistaken belief will do. This understanding underlies teaching, deception, empathy and much of social life."
+    },
+    {
+      "name": "Sensitive periods",
+      "text": "For some abilities there are windows in development when the brain is especially ready to learn from experience. Vision, the sounds of language and early attachment are the clearest cases. Missing experience in these windows has larger effects than the same deprivation later, though some recovery is usually possible."
+    },
+    {
+      "name": "Self-regulation",
+      "text": "Over childhood, children get better at holding back impulses, keeping goals in mind and managing strong feelings. These abilities depend on brain systems that mature slowly, into the twenties. They develop first with a caregiver's help and gradually become the child's own."
+    },
+    {
+      "name": "Adolescence and identity",
+      "text": "Adolescence brings puberty, a growing weight on friends, and new capacity for abstract thought. Erik Erikson saw its central task as forming an identity, a workable sense of who one is and where one is going. Risk-taking peaks in these years, especially in the company of peers."
+    },
+    {
+      "name": "Lifespan development",
+      "text": "Development continues after childhood. Paul Baltes described it as a mix of gains and losses at every age. In later life, speed of thinking declines while knowledge is kept, and emotional life often becomes steadier as people focus on what matters most to them."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Infants show distinct patterns of attachment that reflect the care they have received.",
+      "detail": "Ainsworth observed mothers and infants at home and then in a laboratory procedure with brief separations and reunions. Most infants were secure, seeking comfort and then returning to play. Others avoided the mother or were hard to soothe, and these patterns were related to how sensitively the mother had responded during the first year.",
+      "status": "robust",
+      "note": "The patterns are well replicated, though early attachment predicts later outcomes only modestly and the proportions vary across cultures.",
+      "source": "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of attachment: A psychological study of the strange situation. Lawrence Erlbaum."
+    },
+    {
+      "claim": "Around age four, children come to understand that others can hold false beliefs.",
+      "detail": "Children watched a story in which a boy puts chocolate in one place and it is moved while he is away. Asked where he will look, three-year-olds usually pointed to where the chocolate really was, and older children pointed to where he had left it. A meta-analysis of many such studies confirmed the shift.",
+      "status": "robust",
+      "note": "Claims that infants under two already track false beliefs in looking-time tasks have replicated inconsistently.",
+      "source": "Wimmer, H., & Perner, J. (1983). Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception. Cognition."
+    },
+    {
+      "claim": "Children imitate aggression they have seen an adult perform.",
+      "detail": "Preschool children watched an adult hit and shout at an inflatable doll, or play quietly, or saw no adult. Left with the doll afterward, the children who had seen the aggressive adult copied the specific actions and words far more than the others.",
+      "status": "robust",
+      "note": "The study shows imitation of new behavior in a play setting, and it says less about lasting aggression toward people.",
+      "source": "Bandura, A., Ross, D., & Ross, S. A. (1961). Transmission of aggression through imitation of aggressive models. Journal of Abnormal and Social Psychology."
+    },
+    {
+      "claim": "Children moved from institutions into families recover much lost ground, more so when moved early.",
+      "detail": "In Bucharest, young children living in institutions were randomly assigned either to foster families set up by the study or to remain in institutional care. Those placed in foster care later scored higher on cognitive tests, and the gain was largest for children placed before about age two.",
+      "status": "robust",
+      "source": "Nelson, C. A., et al. (2007). Cognitive recovery in socially deprived young children: The Bucharest Early Intervention Project. Science."
+    },
+    {
+      "claim": "Adversity in childhood is linked to poorer health in adulthood.",
+      "detail": "More than 9,000 adults in a California health plan reported whether they had experienced abuse, or grown up with household problems such as violence or addiction. The more categories they reported, the higher their rates of depression, substance problems and several physical diseases.",
+      "status": "robust",
+      "note": "The link holds across many studies, but it rests largely on adults' recollections, it is correlational, and an adversity score predicts poorly for any one person.",
+      "source": "Felitti, V. J., et al. (1998). Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults: The Adverse Childhood Experiences (ACE) Study. American Journal of Preventive Medicine."
+    },
+    {
+      "claim": "Emotional well-being tends to improve from early adulthood into later life.",
+      "detail": "Adults of different ages reported their feelings at random moments over a week, and the sampling was repeated twice over ten years. As people aged, their emotional experience became more positive and more stable, into their sixties.",
+      "status": "robust",
+      "source": "Carstensen, L. L., et al. (2011). Emotional experience improves with age: Evidence based on over 10 years of experience sampling. Psychology and Aging."
+    },
+    {
+      "claim": "Preschoolers who can wait for a larger treat do better later in life.",
+      "detail": "Children were offered one treat now or two if they waited alone with the treat in front of them. In follow-ups of a small group, those who had waited longer had better school results and coping as adolescents. The 'marshmallow test' became a symbol of the importance of self-control.",
+      "status": "mixed",
+      "note": "A 2018 replication with a larger and more varied sample found a link about half as large, most of which disappeared after accounting for family background and early ability.",
+      "source": "Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. Science."
+    },
+    {
+      "claim": "Children of warm and firm parents tend to be more competent and self-reliant.",
+      "detail": "Baumrind observed preschoolers and their parents and described three parenting patterns. Children whose parents combined warmth with clear expectations, which she called authoritative, were the most self-reliant and content. Many later studies report similar associations.",
+      "status": "mixed",
+      "note": "The evidence is correlational, children also shape their parents' behavior, shared genes play a part, and the pattern varies across cultures.",
+      "source": "Baumrind, D. (1967). Child care practices anteceding three patterns of preschool behavior. Genetic Psychology Monographs."
+    }
+  ],
+  "people": [
+    {"name": "Jean Piaget", "years": "1896-1980", "for": "Showed that children build their understanding actively and think differently from adults."},
+    {"name": "Lev Vygotsky", "years": "1896-1934", "for": "Argued that thinking develops through interaction with more skilled people and through language."},
+    {"name": "John Bowlby", "years": "1907-1990", "for": "Developed attachment theory, the account of the child's tie to caregivers."},
+    {"name": "Mary Ainsworth", "years": "1913-1999", "for": "Identified patterns of infant attachment and linked them to sensitive care."},
+    {"name": "Erik Erikson", "years": "1902-1994", "for": "Described development across the whole lifespan as a sequence of psychosocial tasks."},
+    {"name": "Urie Bronfenbrenner", "years": "1917-2005", "for": "Placed the child within nested settings, from family and school to culture and policy."},
+    {"name": "Michael Rutter", "years": "1933-2021", "for": "Studied resilience and the effects of early deprivation, including in adopted Romanian children."},
+    {"name": "Paul Baltes", "years": "1939-2006", "for": "Established lifespan psychology and the study of gains and losses in aging."}
+  ],
+  "methods": [
+    "Longitudinal studies following people over years",
+    "Comparisons between age groups",
+    "Looking-time studies with infants",
+    "Structured observation of parents and children",
+    "Twin and adoption studies",
+    "Natural experiments, such as adoption from institutions",
+    "Randomized trials of early interventions"
+  ],
+  "use": [
+    {
+      "title": "Aim for responsive, and repair the misses",
+      "text": "Secure attachment grows from a caregiver who notices and responds to a child's signals most of the time. Observations of parents and infants show that they are often out of step and then find each other again. Coming back after a misstep, with a hug or an apology, is part of good care."
+    },
+    {
+      "title": "Help just beyond what the child can do alone",
+      "text": "Children learn most from tasks they can manage with a little support. Doing the task for them teaches little, and leaving them with something far too hard teaches frustration. The useful move is a hint or a first step, then stepping back."
+    },
+    {
+      "title": "Early patterns can be revised",
+      "text": "Ways of relating that were learned in childhood tend to continue, and studies following people over time show they are only moderately stable. A steady partner, a good friend or a therapist can give new experiences that shift what a person expects from closeness."
+    },
+    {
+      "title": "Fit the approach to the child",
+      "text": "A cautious child and a bold child need different handling to reach the same place. Adjusting pace and expectations to a child's temperament works better than applying one method to all."
+    }
+  ],
+  "related": {
+    "struggles": ["relationships-and-attachment", "trauma", "loneliness"],
+    "practices": ["reaching-out", "name-the-feeling"],
+    "therapies": ["family-and-systemic-therapy", "emotionally-focused-therapy", "schema-therapy", "trauma-focused-cbt"],
+    "grow": ["secure-relationships", "emotional-skill", "perspective-and-wisdom", "learning-how-to-learn"]
+  },
+  "reading": [
+    "Erikson, E. H. (1950). Childhood and society. W. W. Norton.",
+    "Bowlby, J. (1988). A secure base: Parent-child attachment and healthy human development. Basic Books.",
+    "Gopnik, A., Meltzoff, A. N., & Kuhl, P. K. (1999). The scientist in the crib: Minds, brains, and how children learn. William Morrow.",
+    "Steinberg, L. (2014). Age of opportunity: Lessons from the new science of adolescence. Houghton Mifflin Harcourt.",
+    "Gopnik, A. (2016). The gardener and the carpenter. Farrar, Straus and Giroux."
+  ]
+}

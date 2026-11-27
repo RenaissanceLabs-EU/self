@@ -1,0 +1,53 @@
+{
+  "slug": "habits-and-cravings",
+  "title": "Habits and cravings",
+  "line": "You have decided to stop many times, and then the urge comes and you watch yourself do it again.",
+  "feels": [
+    "An urge that seems to come from nowhere and fills your whole mind",
+    "Bargaining with yourself: just this once, starting again on Monday",
+    "Doing it on autopilot and noticing only afterwards",
+    "Relief or pleasure that lasts a short time",
+    "Regret afterwards, and hiding it from others",
+    "Thinking that since you have slipped, you may as well go all the way",
+    "Needing more than before to get the same effect"
+  ],
+  "sense": [
+    "The brain learns to repeat whatever brought reward or relief. When a drink, a cigarette, a snack, a game or a scroll through your phone changes how you feel, the brain links that change to everything around it: the time of day, the place, the mood, the people. After enough repetitions the cue alone sets off the wanting. Wendy Wood's research shows that much of daily behavior runs on such cue-driven habits, with little conscious decision.",
+    "Cravings are the felt side of this learning. They are strongest when you are stressed, tired, lonely or in a place where you used to indulge. A craving feels as if it will grow until you give in. In fact it behaves like a wave: it rises, peaks and falls, usually within minutes. Giving in ends the craving fastest, which teaches the brain to send a stronger one next time.",
+    "Alan Marlatt studied why people return to old habits after stopping. He found that lapses usually follow predictable high-risk situations, and that what happens after the first slip matters a great deal. People who read a slip as proof of failure tend to give up and go all the way, which he called the abstinence violation effect. People who treat it as a signal to learn from tend to get back on course."
+  ],
+  "loop": [
+    {"label": "Cue", "text": "A place, a time of day, a feeling or a person your brain has linked to the habit shows up.", "practice": "if-then-plans"},
+    {"label": "Craving", "text": "Wanting rises in your body and mind, along with reasons why this time is fine.", "practice": "urge-surfing"},
+    {"label": "Doing it", "text": "You act, often on autopilot.", "practice": null},
+    {"label": "Short reward", "text": "You get pleasure or relief, and your brain strengthens the link.", "practice": null},
+    {"label": "Regret and giving up", "text": "You feel bad, tell yourself you have blown it, and the bad feeling becomes the next cue.", "practice": "self-compassion-break"}
+  ],
+  "helps": [
+    {"title": "Map your high-risk situations", "text": "For a week, note each time the urge comes: where you were, the time, who was there and what you felt. A handful of situations usually account for most of it. Those are the ones to plan for.", "practice": "mood-check-in"},
+    {"title": "Surf the urge", "text": "When a craving comes, set a timer for ten minutes. Notice where it sits in your body and follow it as it rises, peaks and fades, the way you would watch a wave. You are neither fighting it nor obeying it. Each urge you ride out weakens the link a little.", "practice": "urge-surfing"},
+    {"title": "Make if-then plans for the hard moments", "text": "Write a specific plan for each high-risk situation: if I get home stressed after work, then I will change clothes and go for a walk before anything else. Deciding in advance spares you from deciding in the moment, when the craving is doing the arguing.", "practice": "if-then-plans"},
+    {"title": "Change the surroundings", "text": "Take the thing out of your home, change your route, delete the app, or keep your phone outside the bedroom. Adding even a little effort between you and the habit reduces how often it happens.", "practice": null},
+    {"title": "Plan for a slip", "text": "Decide now what you will do if you lapse: stop, leave the situation, tell someone, and look at what led up to it. A slip is one event. Treating yourself kindly afterwards makes it more likely that you return to your plan.", "practice": "self-compassion-break"},
+    {"title": "Know what you want instead", "text": "Write down what the habit costs you and what you want more of, such as energy for your children or mornings without regret. Habits are easier to leave when you are moving toward something you care about.", "practice": "values-compass"}
+  ],
+  "someone": [
+    "Arguments, lectures and ultimatums given in anger usually increase defensiveness. Motivational interviewing research shows that people are more likely to change when they hear themselves state their own reasons. Ask what they like about the habit and what worries them about it, and listen to both answers.",
+    "Show warmth and interest when they are doing well, and step back from covering up or cleaning up the consequences when they are not. Look after your own limits and get support for yourself. Many places have services and groups for family members."
+  ],
+  "more_help": [
+    "See a professional if you have tried to cut down several times and cannot, if you need more to get the same effect, or if the habit is harming your health, money, work or relationships. If you drink heavily every day or take sedatives regularly, do not stop suddenly on your own. Withdrawal from alcohol and from some medications can be dangerous, and a doctor can make it safe.",
+    "Effective help exists. Motivational interviewing helps you sort out your own reasons for change. Cognitive behavioral therapy with relapse prevention teaches you to handle cues, cravings and slips. Acceptance and commitment therapy and mindfulness-based relapse prevention train you to make room for urges without acting on them. For alcohol, opioids and nicotine there are medications, which are a decision to take with a doctor. Mutual support groups help many people stay on course."
+  ],
+  "therapies": ["motivational-interviewing", "cbt", "act", "dbt"],
+  "grow": ["habits", "goals-and-motivation", "values-and-meaning", "self-compassion"],
+  "areas": ["3200", "3300", "2500"],
+  "film": null,
+  "sources": [
+    "Marlatt, G. A., & Gordon, J. R. (Eds.). (1985). Relapse prevention: Maintenance strategies in the treatment of addictive behaviors. Guilford Press.",
+    "Bowen, S., Chawla, N., & Marlatt, G. A. (2011). Mindfulness-based relapse prevention for addictive behaviors: A clinician's guide. Guilford Press.",
+    "Miller, W. R., & Rollnick, S. (2013). Motivational interviewing: Helping people change (3rd ed.). Guilford Press.",
+    "Wood, W., & Neal, D. T. (2007). A new look at habits and the habit-goal interface. Psychological Review.",
+    "Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. American Psychologist."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "breathing-space",
+  "title": "Three-minute breathing space",
+  "minutes": 3,
+  "kind": "attention",
+  "line": "Take three minutes to check what is going on in you, settle on the breath, and widen out again before you carry on.",
+  "why": [
+    "On a busy or bad day you run on automatic. One task leads to the next, a mood builds in the background, and you react before you have noticed what you are reacting to. Old habits of worry or self-criticism get going most easily in that state.",
+    "The three-minute breathing space comes from mindfulness-based cognitive therapy. It has the shape of an hourglass. First you take a wide look at what is going on in your thoughts, feelings and body. Then you narrow down to the breath alone. Then you widen out again to the whole body. This puts a short pause between what happens and what you do next, so that you choose the next step with more of the picture in view."
+  ],
+  "steps": [
+    "Stop what you are doing and sit or stand a little straighter.",
+    "For about a minute, notice what is here: your thoughts, your feelings, the sensations in your body. Acknowledge them as they are.",
+    "For about a minute, rest your attention on the breath in your belly, following each breath in and out.",
+    "For about a minute, widen your attention to the whole body, breathing with any tension you find.",
+    "Carry on with your day."
+  ],
+  "tips": [
+    "Start by doing it at set times, such as three times a day. Later, use it when you notice stress rising.",
+    "Its job is to show you what is here, and some days what is here is unpleasant. You have done it right even if you feel no calmer.",
+    "If three minutes is not possible, do three breaths: one for noticing, one for the breath, one for the whole body."
+  ],
+  "evidence": "The breathing space is one part of mindfulness-based cognitive therapy, an eight-week course. A meta-analysis of individual patient data from randomized trials found that the course lowers the risk of relapse in people who have had recurrent depression. The three-minute practice has been tested very little alone, and it was designed to go together with longer practice.",
+  "struggles": ["rumination", "low-mood", "anxiety-and-worry", "burnout"],
+  "therapies": ["mindfulness-based-cognitive-therapy"],
+  "sources": [
+    "Segal, Z. V., Williams, J. M. G., & Teasdale, J. D. (2013). Mindfulness-Based Cognitive Therapy for Depression (2nd ed.). Guilford Press.",
+    "Kuyken, W., Warren, F. C., Taylor, R. S., Whalley, B., Crane, C., Bondolfi, G., et al. (2016). Efficacy of mindfulness-based cognitive therapy in prevention of depressive relapse: An individual patient data meta-analysis from randomized trials. JAMA Psychiatry."
+  ],
+  "widget": {
+    "type": "guided",
+    "steps": [
+      {"text": "Sit or stand a little straighter. Close your eyes if you like.", "seconds": 10},
+      {"text": "Step one: notice what is here. Start with your thoughts. See what is going through your mind right now.", "seconds": 20},
+      {"text": "Notice what you are feeling. If something is unpleasant, acknowledge that it is here.", "seconds": 20},
+      {"text": "Notice your body. Check for tightness or bracing, and let it be for now.", "seconds": 20},
+      {"text": "Step two: gather your attention on the breath. Feel it in your belly as it moves in and out.", "seconds": 30},
+      {"text": "Follow each breath all the way in and all the way out. When your mind drifts, return to the next breath.", "seconds": 30},
+      {"text": "Step three: widen your attention to your whole body, including your posture and your face.", "seconds": 25},
+      {"text": "If you find tension or discomfort, breathe with it. Let it be here while you keep the rest of your body in view.", "seconds": 15},
+      {"text": "Open your eyes. Bring this wider attention with you into the next thing you do.", "seconds": 10}
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "code": "3600",
+  "name": "Industrial & Organizational Psychology",
+  "short": "People at work",
+  "line": "The study of people at work: how they are selected and led, what motivates them, and what makes work healthy or harmful.",
+  "summary": [
+    "Industrial and organizational psychology studies working life. The industrial side deals with matching people to jobs: analyzing what a job requires, selecting and training people, and judging performance fairly. The organizational side deals with what happens once people work together: motivation, leadership, teams, fairness, stress and the culture of a workplace. Most adults spend a large share of their waking hours at work, so the subject touches nearly everyone.",
+    "The field relies on field studies inside real organizations, on surveys repeated over time, and on meta-analyses that pool many small studies of the same question. It has a long tradition of testing whether a hiring method predicts later performance. Experiments are harder to run in workplaces than in laboratories, so much of the evidence is correlational, and researchers put effort into ruling out other explanations. Some of the field's founding stories, such as the Hawthorne studies, have turned out weaker than the textbooks long claimed.",
+    "The area matters for employers who want sound decisions and for employees who want work that does not wear them down. It shows that common practices, such as the unstructured job interview, are less accurate than people believe. It also shows which features of a job protect health: a manageable workload, some control over how the work is done, support from colleagues and fair treatment."
+  ],
+  "questions": [
+    "Which methods best predict who will do a job well, and how fair are they to different groups?",
+    "What makes goals motivating, and when do they push people into cutting corners?",
+    "Which features of a job cause lasting strain, and which protect against it?",
+    "How much does a leader change how a team performs?",
+    "What allows people in a team to speak up about problems and mistakes?",
+    "How do remote work and automation change what people need from their jobs?"
+  ],
+  "ideas": [
+    {"name": "Validity in selection", "text": "A selection method is valid to the degree that scores on it predict later performance in the job. Validity is measured by following people who were hired and comparing their scores with how they did. Methods differ widely. A work sample, where the candidate does part of the real job, predicts far better than a handshake and a chat."},
+    {"name": "Structured interviews", "text": "In a structured interview, every candidate gets the same job-related questions and the answers are rated against a set scale. Unstructured interviews, where the conversation goes wherever it goes, feel more informative to the interviewer and predict less. Structure also reduces the room for bias."},
+    {"name": "Job analysis", "text": "Before selecting or training anyone, the job itself is studied: the tasks, the conditions and the knowledge and skills it requires. Everything else rests on this description. A hiring test that cannot be traced back to something the job requires is hard to defend, scientifically and legally."},
+    {"name": "Goal setting", "text": "Edwin Locke and Gary Latham showed that specific, difficult goals lead to higher performance than vague ones such as doing your best. Goals direct attention, increase effort and encourage persistence. They work best when the person accepts the goal and gets feedback on progress."},
+    {"name": "Job characteristics", "text": "Richard Hackman and Greg Oldham proposed that work is motivating when it uses a variety of skills, produces a whole piece of work that one can identify with, matters to others, allows autonomy and gives feedback. Jobs can be redesigned along these lines. Employees also reshape their own jobs in small ways, which is called job crafting."},
+    {"name": "Demands and resources", "text": "Every job has demands, such as workload and emotional strain, and resources, such as control over the work, support and chances to learn. Sustained high demands with few resources lead toward exhaustion. Resources feed engagement and soften the effect of demands."},
+    {"name": "Organizational justice", "text": "People judge fairness at work in more than one way. They look at outcomes such as pay, at whether the procedures behind a decision were consistent and unbiased, and at whether they were treated with respect and given an honest explanation. Fair procedures make even unwelcome outcomes easier to accept."},
+    {"name": "Psychological safety", "text": "Psychological safety is a shared belief in a team that one can ask a question, admit a mistake or raise a concern without being punished or humiliated. Amy Edmondson found that it supports learning in teams. It is compatible with high standards and candid disagreement."},
+    {"name": "Leadership", "text": "Research separates several things a leader does: setting direction, organizing the work, supporting people and representing the team to the outside. Transformational leadership, which works through a shared purpose and attention to each individual, is related to satisfaction and performance in many studies. Much of this evidence rests on ratings by subordinates, which limits what can be concluded about cause."},
+    {"name": "Burnout", "text": "Burnout is a response to chronic work stress marked by exhaustion, growing cynicism about the job and a sense of reduced effectiveness. Research points mainly to conditions of work as the cause, including overload, lack of control, insufficient recognition and unfair treatment. Recovery usually requires changes to the work as well as rest."}
+  ],
+  "findings": [
+    {"claim": "Hiring methods differ greatly in how well they predict job performance", "detail": "Schmidt and Hunter summarized 85 years of research on 19 selection methods. General mental ability tests, work samples and structured interviews came out as the strongest predictors. Years of experience, graphology and unstructured interviews did poorly.", "status": "mixed", "note": "A 2022 reanalysis (Sackett et al.) found that earlier statistical corrections had inflated many estimates. Structured interviews now rank highest and mental ability tests markedly lower. The broad lesson that structure beats intuition stands.", "source": "Schmidt, F. L., & Hunter, J. E. (1998). The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings. Psychological Bulletin."},
+    {"claim": "Specific, difficult goals raise performance", "detail": "Summarizing 35 years of laboratory and field studies, Locke and Latham found that specific and challenging goals led to higher performance than easy goals or instructions to do one's best. The effect depends on commitment to the goal and on feedback.", "status": "robust", "note": "Critics have documented side effects of narrow goals, such as neglect of unmeasured work and unethical shortcuts.", "source": "Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. American Psychologist."},
+    {"claim": "Workers become more productive simply because they are being observed", "detail": "In studies at Western Electric's Hawthorne plant near Chicago in the 1920s and 1930s, output was reported to rise whenever working conditions were changed, including when lighting was reduced. The result was explained by the attention workers received and became known as the Hawthorne effect.", "status": "contested", "note": "Reanalyses of the original lighting data (Levitt and List, 2011) found little evidence of the pattern described. The studies were poorly controlled, and reviews of later research find observation effects to be inconsistent.", "source": "Roethlisberger, F. J., & Dickson, W. J. (1939). Management and the worker. Harvard University Press."},
+    {"claim": "Job satisfaction and job performance are moderately related", "detail": "A meta-analysis of more than 300 samples found a moderate positive correlation between how satisfied people are with their jobs and how well they perform. The link was stronger in complex jobs.", "status": "robust", "note": "The direction of cause is unclear. Performing well may produce satisfaction as much as the reverse.", "source": "Judge, T. A., Thoresen, C. J., Bono, J. E., & Patton, G. K. (2001). The job satisfaction-job performance relationship: A qualitative and quantitative review. Psychological Bulletin."},
+    {"claim": "Conscientiousness predicts performance across occupations", "detail": "Barrick and Mount pooled studies relating the Big Five personality traits to job performance in five occupational groups. Conscientiousness was the only trait that predicted performance in all of them. Extraversion predicted performance in sales and management.", "status": "robust", "note": "The effect is consistent and modest in size. Self-report personality tests can be faked in hiring situations.", "source": "Barrick, M. R., & Mount, M. K. (1991). The Big Five personality dimensions and job performance: A meta-analysis. Personnel Psychology."},
+    {"claim": "Teams that feel safe to speak up learn more", "detail": "Edmondson studied 51 work teams in a manufacturing company using surveys, interviews and observation. Teams with higher psychological safety engaged in more learning behavior, such as asking for feedback and discussing errors, and this was associated with better team performance.", "status": "robust", "note": "Later meta-analyses of many studies support the link with learning and performance.", "source": "Edmondson, A. (1999). Psychological safety and learning behavior in work teams. Administrative Science Quarterly."},
+    {"claim": "High demands combined with low control produce the most strain", "detail": "Using national survey data from the United States and Sweden, Karasek found that workers who faced heavy demands and had little say over how they did their work reported the most exhaustion and depression. Demanding jobs with high control looked much healthier.", "status": "mixed", "note": "Both high demands and low control are reliably linked to poorer health. The claim that control specifically buffers the effect of demands has been supported inconsistently.", "source": "Karasek, R. A. (1979). Job demands, job decision latitude, and mental strain: Implications for job redesign. Administrative Science Quarterly."}
+  ],
+  "people": [
+    {"name": "Hugo Münsterberg", "years": "1863-1916", "for": "Wrote one of the first books applying psychology to selection and efficiency at work."},
+    {"name": "Lillian Gilbreth", "years": "1878-1972", "for": "Brought psychology into the study of work methods, fatigue and the worker's well-being."},
+    {"name": "Elton Mayo", "years": "1880-1949", "for": "Interpreted the Hawthorne studies and drew attention to social relations at work."},
+    {"name": "Kurt Lewin", "years": "1890-1947", "for": "Studied group dynamics and leadership styles, and founded action research."},
+    {"name": "Edwin Locke", "years": "born 1938", "for": "Developed goal-setting theory with Gary Latham."},
+    {"name": "Frank Schmidt", "years": "1944-2021", "for": "Developed meta-analytic methods for selection research with John Hunter."},
+    {"name": "Christina Maslach", "years": "born 1946", "for": "Defined burnout and traced it to conditions of work."},
+    {"name": "Amy Edmondson", "years": "contemporary", "for": "Introduced team psychological safety."}
+  ],
+  "methods": [
+    "Validation studies linking selection scores to later performance",
+    "Meta-analysis",
+    "Employee surveys repeated over time",
+    "Field experiments in organizations",
+    "Job analysis",
+    "Structured interviews and work-sample tests",
+    "Diary and experience-sampling studies"
+  ],
+  "use": [
+    {"title": "Make goals specific", "text": "A goal such as writing two pages before lunch does more than a wish to make progress on the report. A clear target, a deadline and a way to see progress are what give a goal its pull. One or two such goals at a time is enough."},
+    {"title": "Look at the job before blaming the person", "text": "Exhaustion at work usually reflects a mismatch between demands and resources. It helps to list what drains and what sustains, then look for one demand that can be reduced and one resource that can be added, such as more say over the schedule or a regular check-in with a colleague."},
+    {"title": "Add structure to decisions about people", "text": "Anyone who hires, even for a small team or a club, can decide in advance what the role requires, ask each candidate the same questions and rate the answers before discussing them. First impressions feel accurate and predict little."},
+    {"title": "Detach after work", "text": "Studies of recovery find that mentally switching off from work in the evening is linked to less fatigue and better mood the next day. A fixed end-of-day routine, such as writing down tomorrow's first task and closing the laptop, makes switching off easier."}
+  ],
+  "related": {
+    "struggles": ["burnout", "procrastination", "perfectionism"],
+    "practices": ["if-then-plans", "problem-solving", "values-compass"],
+    "therapies": [],
+    "grow": ["goals-and-motivation", "strengths", "attention-and-flow"]
+  },
+  "reading": [
+    "Landy, F. J., & Conte, J. M. (2016). Work in the 21st century: An introduction to industrial and organizational psychology (5th ed.). Wiley.",
+    "Locke, E. A., & Latham, G. P. (1990). A theory of goal setting and task performance. Prentice Hall.",
+    "Maslach, C., & Leiter, M. P. (1997). The truth about burnout. Jossey-Bass.",
+    "Edmondson, A. C. (2018). The fearless organization. Wiley.",
+    "Hackman, J. R., & Oldham, G. R. (1980). Work redesign. Addison-Wesley."
+  ]
+}

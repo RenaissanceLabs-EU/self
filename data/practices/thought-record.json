@@ -1,0 +1,48 @@
+{
+  "slug": "thought-record",
+  "title": "Thought record",
+  "minutes": 10,
+  "kind": "thinking",
+  "line": "Write down an upsetting thought, weigh the evidence for and against it, and arrive at a more balanced view.",
+  "why": [
+    "A shift in mood often comes with a thought so fast you barely catch it: she's annoyed with me, I'll never manage this. In the moment it feels like plain fact, and your feelings and actions follow from it. You rarely stop to check whether it is true, because it does not present itself as a thought at all.",
+    "Cognitive therapy treats such automatic thoughts as guesses that can be checked. A thought record slows the process down on paper. You separate what happened from what you told yourself about it, weigh the evidence on both sides as fairly as you can, and write a version that fits all of it. The aim is accuracy. Sometimes the first thought turns out to be partly true, and then the record shows you a problem to work on."
+  ],
+  "steps": [
+    "Describe the situation in a sentence or two, sticking to facts.",
+    "Name the feeling and rate its strength from 0 to 100.",
+    "Write the thought that went through your mind, word for word.",
+    "List the evidence that supports the thought, then the evidence that does not fit it.",
+    "Write a balanced thought that takes both lists into account.",
+    "Rate the feeling again."
+  ],
+  "tips": [
+    "Do it as soon as you can after the mood shift, while the thought is still fresh.",
+    "If the evidence-against list stays empty, write down what you would point out to a friend who had this thought.",
+    "A balanced thought you don't believe will not help. Make it something you can accept as true, even if it is less comforting.",
+    "If you fill in record after record about the same fear to feel reassured, stop. Repeated checking keeps obsessive doubts going, and other methods fit better."
+  ],
+  "evidence": "Thought records are a standard part of cognitive behavioral therapy, which has strong trial evidence for depression and anxiety disorders. Studies that take the treatment apart are less clear: in a well-known component analysis, behavioral activation alone did as well as the full package that included work on thoughts. The record is one part of a treatment that works, and its own contribution is unproven.",
+  "struggles": ["low-mood", "anxiety-and-worry", "social-anxiety", "shame-and-self-criticism", "perfectionism"],
+  "therapies": ["cbt"],
+  "sources": [
+    "Beck, A. T., Rush, A. J., Shaw, B. F., & Emery, G. (1979). Cognitive Therapy of Depression. Guilford Press.",
+    "Greenberger, D., & Padesky, C. A. (2015). Mind Over Mood: Change How You Feel by Changing the Way You Think (2nd ed.). Guilford Press.",
+    "Jacobson, N. S., Dobson, K. S., Truax, P. A., Addis, M. E., Koerner, K., Gollan, J. K., et al. (1996). A component analysis of cognitive-behavioral treatment for depression. Journal of Consulting and Clinical Psychology."
+  ],
+  "widget": {
+    "type": "worksheet",
+    "save": true,
+    "fields": [
+      {"id": "situation", "label": "What happened?", "hint": "Where you were and what was going on just before your mood shifted. Facts only, as a camera would record them.", "type": "textarea"},
+      {"id": "feeling", "label": "What did you feel?", "hint": "One or two feeling words, such as anxious or ashamed.", "type": "text"},
+      {"id": "strength_before", "label": "How strong was the feeling?", "hint": "0 is not at all. 100 is the strongest you have ever felt it.", "type": "scale", "min": 0, "max": 100},
+      {"id": "thought", "label": "What went through your mind?", "hint": "Write the thought as it sounded in your head. If there were several, choose the one that stings most.", "type": "textarea"},
+      {"id": "evidence_for", "label": "What supports this thought?", "hint": "Facts that would hold up if someone else looked at them. Leave out feelings and guesses.", "type": "textarea"},
+      {"id": "evidence_against", "label": "What does not fit this thought?", "hint": "Things you may have overlooked, times it turned out differently, what you would point out to a friend who thought this.", "type": "textarea"},
+      {"id": "balanced", "label": "What is a more balanced way to see it?", "hint": "One or two sentences that take both lists into account. Write something you can believe.", "type": "textarea"},
+      {"id": "strength_after", "label": "How strong is the feeling now?", "hint": "Same scale, 0 to 100. A small drop counts.", "type": "scale", "min": 0, "max": 100}
+    ],
+    "closing": "Read your balanced thought once more, and come back to this record the next time the same thought shows up."
+  }
+}

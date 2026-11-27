@@ -1,0 +1,52 @@
+{
+  "slug": "loneliness",
+  "title": "Loneliness",
+  "line": "You can be surrounded by people and still feel that nobody really knows you or would notice if you were gone.",
+  "feels": [
+    "An ache or emptiness, often worst in the evening or on weekends",
+    "Feeling invisible in a group, as if you are watching from outside",
+    "Assuming people are busy or would not want to hear from you",
+    "Scrolling through other people's lives and feeling further away",
+    "Reading a short reply or a missed invitation as rejection",
+    "Losing the habit of reaching out, so that it feels harder each time"
+  ],
+  "sense": [
+    "Loneliness is a signal, in the same family as hunger and thirst. John Cacioppo, who studied it for most of his career, argued that it evolved to push us back toward other people, because for most of human history being alone meant being in danger. It measures the gap between the connection you have and the connection you need. That is why a person with many contacts can be lonely and a person with two close friends may not be.",
+    "The same research found a catch. When the brain registers isolation, it also shifts into self-protection. Lonely people become more watchful for signs of rejection, remember more of the negative social moments, and expect less from others. This made sense for an ancestor alone at the edge of the group. Today it means the state that should drive you toward people also makes them look less safe.",
+    "So loneliness can last even when chances for contact exist. You hold back to avoid being hurt, others read that as a lack of interest, and the distance grows. Many lonely people have good social skills and are well liked. The feeling shows that a basic need is unmet and that your mind has become cautious in response."
+  ],
+  "loop": [
+    {"label": "Feeling disconnected", "text": "You sense a gap between the closeness you have and the closeness you need.", "practice": "name-the-feeling"},
+    {"label": "On guard", "text": "Your mind starts watching for signs that people do not want you around.", "practice": null},
+    {"label": "Negative reading", "text": "A slow reply or a neutral face gets read as rejection.", "practice": "thought-record"},
+    {"label": "Holding back", "text": "You stop inviting, answer briefly or stay home to avoid being hurt.", "practice": "reaching-out"},
+    {"label": "Less contact", "text": "Others take your distance as a lack of interest and reach out less.", "practice": null}
+  ],
+  "helps": [
+    {"title": "Send one message today", "text": "Pick one person you have lost touch with and send a short, specific message, such as a memory or a question about something in their life. People tend to underestimate how much others appreciate being contacted.", "practice": "reaching-out"},
+    {"title": "Check the reading", "text": "When you catch yourself thinking that someone does not want you around, write down what happened and list two other explanations. A review of loneliness interventions found that working on these automatic negative readings helped more than simply adding social contact.", "practice": "thought-record"},
+    {"title": "Choose something that repeats", "text": "Friendship grows from seeing the same people many times with little pressure. Join one thing that meets weekly, such as a class, a choir or a volunteer shift, and give it at least a couple of months before you judge it.", "practice": "activity-plan"},
+    {"title": "Go a little deeper with someone you already know", "text": "Closeness builds when two people take turns sharing a bit more than usual. Next time someone asks how you are, give one true sentence beyond \"fine\", and ask them a real question back.", "practice": null},
+    {"title": "Be kind to yourself about it", "text": "Many people feel ashamed of being lonely, and the shame makes them hide. Remind yourself that this is a common human state and a sign of a need, the same as hunger.", "practice": "self-compassion-break"},
+    {"title": "Warm up the wish for connection", "text": "Spend a few minutes wishing well to yourself, to someone you like and to a stranger. Studies of loving-kindness practice suggest it can increase feelings of social connection, though the evidence is still modest.", "practice": "loving-kindness"}
+  ],
+  "someone": [
+    "Regular, low-key contact helps more than one big gesture. A weekly call or a standing walk gives them something to count on. Invite them to specific things and keep inviting even after a few refusals, because turning down invitations is often part of the self-protection.",
+    "Avoid telling them to just get out more. Ask about their life and let them be useful to you too. Being asked for help or an opinion tells a person that they count."
+  ],
+  "more_help": [
+    "Loneliness is a normal human state and has no diagnosis of its own. It is worth talking to a professional if it has lasted for months, if it comes with low mood or anxiety around people, or if you have started to feel that life is not worth living. If you have thoughts of ending your life, contact a crisis line or emergency services now.",
+    "Cognitive behavioral therapy can help with the guarded, negative expectations that keep loneliness going, and with social anxiety if that is part of it. Interpersonal therapy focuses directly on relationships and life changes such as moving, loss or retirement. Group therapy has the added benefit of being with others. Many doctors and community services can also point you to local groups and activities."
+  ],
+  "therapies": ["cbt", "interpersonal-therapy", "compassion-focused-therapy"],
+  "grow": ["secure-relationships", "courage", "self-compassion"],
+  "areas": ["3000", "2900", "3200"],
+  "film": "not-alone",
+  "sources": [
+    "Cacioppo, J. T., & Patrick, W. (2008). Loneliness: Human nature and the need for social connection. W. W. Norton.",
+    "Cacioppo, J. T., & Hawkley, L. C. (2009). Perceived social isolation and cognition. Trends in Cognitive Sciences.",
+    "Hawkley, L. C., & Cacioppo, J. T. (2010). Loneliness matters: A theoretical and empirical review of consequences and mechanisms. Annals of Behavioral Medicine.",
+    "Masi, C. M., Chen, H.-Y., Hawkley, L. C., & Cacioppo, J. T. (2011). A meta-analysis of interventions to reduce loneliness. Personality and Social Psychology Review.",
+    "Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social relationships and mortality risk: A meta-analytic review. PLoS Medicine."
+  ]
+}

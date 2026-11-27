@@ -1,0 +1,79 @@
+{
+  "code": "3500",
+  "name": "Educational Psychology",
+  "short": "How people learn and are taught",
+  "line": "The study of how people learn, what helps or hinders learning, and how teaching, motivation and assessment can be arranged to support it.",
+  "summary": [
+    "Educational psychology studies learning wherever it is meant to happen: classrooms, lecture halls, workplaces, a kitchen table with homework on it. It asks how knowledge and skill are built, why some study methods work much better than others, what keeps students motivated, and how teachers can tell what a student has understood. It also covers learning difficulties such as dyslexia, giftedness, and the measurement of achievement.",
+    "The field draws on laboratory research into memory and attention and tests those ideas in real schools. Typical studies compare two ways of teaching the same material and test students days or weeks later. Large trials assign whole classes or schools to a program. Results are pooled in meta-analyses. A recurring lesson is that what feels like effective learning and what produces lasting learning are often different. Rereading feels smooth and productive. Testing oneself feels harder and works better.",
+    "The area matters because most people spend well over a decade in school and go on learning for the rest of their lives. Good evidence can save students a great deal of wasted effort. The field has also had to correct popular beliefs that spread faster than the evidence, such as the idea that each person has a learning style that teaching must match. Its most practical findings concern how to study, and anyone can apply them."
+  ],
+  "questions": [
+    "Which teaching methods produce learning that lasts and transfers to new problems?",
+    "When should learners be shown how to do something, and when should they work it out for themselves?",
+    "Why do students so often prefer study methods that work poorly?",
+    "What sustains a student's motivation over years, and what erodes it?",
+    "How much can brief motivational programs change achievement, and for whom?",
+    "How can findings from controlled studies be made to work in ordinary classrooms?"
+  ],
+  "ideas": [
+    {"name": "Retrieval practice", "text": "Pulling information out of memory strengthens it more than putting it in again. A student who closes the book and tries to recall what it said will remember more a week later than one who reads it twice. Quizzes, flashcards and writing down everything one can remember all count. The benefit is largest when the retrieval takes some effort."},
+    {"name": "Spacing", "text": "Study spread over several sessions produces longer-lasting memory than the same amount of study packed into one. Some forgetting between sessions is part of why it works, because recalling half-forgotten material strengthens it. Cramming can get a student through tomorrow's test and leaves little behind a month later."},
+    {"name": "Desirable difficulties", "text": "Robert Bjork's term for conditions that slow learning down in the short run and improve it in the long run. Spacing, self-testing and mixing different kinds of problems are the main examples. They feel less fluent than rereading or repeating one type of problem, which is why learners and teachers often avoid them."},
+    {"name": "Cognitive load", "text": "Working memory can hold only a few new items at once. When a task demands more than that, learning stalls. Good instruction reduces load that has nothing to do with the material, such as cluttered slides or instructions split across a page, and builds up complex ideas in steps."},
+    {"name": "Prior knowledge", "text": "What a learner already knows is one of the strongest influences on what they can learn next. New information sticks when it connects to an existing structure of knowledge. This is why experts learn new material in their field quickly, and why checking what students already know is a sound first step in teaching."},
+    {"name": "The zone of proximal development", "text": "Lev Vygotsky described the gap between what a learner can do alone and what they can do with help. Teaching works best inside that gap. The temporary help a teacher or peer provides is called scaffolding, and it is withdrawn as the learner becomes able to manage alone."},
+    {"name": "Feedback", "text": "Feedback tells a learner how their work compares with the goal and what to do next. It helps most when it is specific and about the task. Feedback aimed at the person, such as praise for being clever, tends to help less and can backfire."},
+    {"name": "Metacognition", "text": "Metacognition is knowledge about one's own learning: judging what one knows, planning how to study and checking whether it worked. Learners are often poor judges here. A text that has just been read feels familiar, and familiarity is easily mistaken for understanding."},
+    {"name": "Self-efficacy", "text": "Albert Bandura's term for a person's belief that they can succeed at a specific task. Students who believe they can do a thing try harder and persist longer. The most dependable source of self-efficacy is real experience of mastering something difficult."},
+    {"name": "Motivation from within and from outside", "text": "Self-determination theory holds that people are most engaged when they feel they have a choice, feel capable and feel connected to others. Rewards and grades can motivate, and they can also crowd out interest in an activity a student already enjoyed. The practical question for a teacher is how to give structure without removing the student's sense of ownership."}
+  ],
+  "findings": [
+    {"claim": "Testing yourself beats rereading for long-term retention", "detail": "Students read prose passages and then either studied them again or tried to recall them without feedback. After five minutes the restudy group remembered more. After two days and after a week, the group that had practiced recall remembered clearly more.", "status": "robust", "note": "The testing effect has been replicated many times, in laboratories and in classrooms.", "source": "Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science."},
+    {"claim": "Spaced study produces better memory than massed study", "detail": "A review of several hundred experiments on verbal learning found that spreading study sessions apart improved later recall compared with massing them together. The best gap between sessions grew longer as the delay before the final test grew longer.", "status": "robust", "note": "The spacing effect dates back to Ebbinghaus in 1885 and is one of the most replicated results in the study of learning.", "source": "Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin."},
+    {"claim": "The most popular study methods are among the least effective", "detail": "A review of ten common learning techniques rated practice testing and distributed practice as high in usefulness. Highlighting, rereading and summarizing were rated low, though students use them most.", "status": "robust", "source": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology. Psychological Science in the Public Interest."},
+    {"claim": "Novices learn more from worked examples than from solving problems unaided", "detail": "Students learning algebra either solved practice problems or studied step-by-step worked solutions paired with similar problems. Those who studied worked examples learned faster and made fewer errors on later problems.", "status": "robust", "note": "The advantage fades and can reverse as learners gain expertise, a pattern known as the expertise reversal effect.", "source": "Sweller, J., & Cooper, G. A. (1985). The use of worked examples as a substitute for problem solving in learning algebra. Cognition and Instruction."},
+    {"claim": "Feedback helps on average, and often makes performance worse", "detail": "A meta-analysis of feedback interventions found a moderate positive effect overall. In more than a third of the comparisons, feedback lowered performance. Feedback that drew attention to the self tended to do worse than feedback that kept attention on the task.", "status": "robust", "source": "Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin."},
+    {"claim": "Matching teaching to a student's learning style improves learning", "detail": "The idea is that visual learners learn best from pictures, auditory learners from listening, and so on. A review commissioned to examine the evidence found almost no studies with a design capable of testing the claim, and those that had one mostly contradicted it.", "status": "contested", "note": "People do have preferences for how they like to receive information. There is no good evidence that teaching to those preferences improves results.", "source": "Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. Psychological Science in the Public Interest."},
+    {"claim": "Teaching students that ability can grow raises their achievement", "detail": "A short online program taught US ninth graders that intellectual ability can be developed. In a nationally representative trial, it raised grades among lower-achieving students by a small amount, and more so in schools where peers supported taking on challenges.", "status": "mixed", "note": "Early studies reported much larger effects. Meta-analyses (Sisk et al., 2018) find weak average effects, and several large replications outside the United States found none.", "source": "Yeager, D. S., Hanselman, P., Walton, G. M., Murray, J. S., Crosnoe, R., Muller, C., et al. (2019). A national experiment reveals where a growth mindset improves achievement. Nature."},
+    {"claim": "A teacher's expectations shape how much a student learns", "detail": "Teachers in one elementary school were told that certain children, in fact chosen at random, were about to bloom intellectually. At the end of the year those children showed larger gains on an IQ test, mainly in the youngest grades.", "status": "mixed", "note": "The original study had measurement problems and its large effects did not replicate. Later reviews (Jussim and Harber, 2005) conclude that expectancy effects are real and usually small.", "source": "Rosenthal, R., & Jacobson, L. (1968). Pygmalion in the classroom: Teacher expectation and pupils' intellectual development. Holt, Rinehart & Winston."}
+  ],
+  "people": [
+    {"name": "Edward Thorndike", "years": "1874-1949", "for": "Brought measurement and experiment to education and stated the law of effect."},
+    {"name": "Jean Piaget", "years": "1896-1980", "for": "Described how children's thinking develops through stages of active construction."},
+    {"name": "Lev Vygotsky", "years": "1896-1934", "for": "Showed how learning grows out of social interaction, and defined the zone of proximal development."},
+    {"name": "Benjamin Bloom", "years": "1913-1999", "for": "Created the taxonomy of educational objectives and championed mastery learning."},
+    {"name": "Albert Bandura", "years": "1925-2021", "for": "Developed the concepts of self-efficacy and learning by observation."},
+    {"name": "Robert Bjork", "years": "born 1939", "for": "Introduced desirable difficulties and the distinction between performance and learning."},
+    {"name": "John Sweller", "years": "born 1946", "for": "Developed cognitive load theory."},
+    {"name": "Carol Dweck", "years": "born 1946", "for": "Studied how beliefs about ability affect motivation and response to failure."}
+  ],
+  "methods": [
+    "Learning experiments with delayed tests",
+    "Randomized trials in classrooms and schools",
+    "Meta-analysis",
+    "Longitudinal studies of achievement",
+    "Classroom observation",
+    "Standardized achievement and ability testing",
+    "Think-aloud studies of problem solving"
+  ],
+  "use": [
+    {"title": "Close the book and recall", "text": "After reading a section, a learner can put the material away and write or say what they remember, then check. It feels harder than rereading and leaves a stronger memory. Flashcards and practice questions do the same job."},
+    {"title": "Spread it out", "text": "Four half-hour sessions across a week do more than two hours in one evening. Returning to material once it has started to fade is the point at which review pays off most. A simple calendar of short reviews is enough."},
+    {"title": "Study a worked example first", "text": "When a topic is new, it helps to read through a fully solved example and then try a similar problem straight after. Struggling alone with a problem type one has never seen uses up attention that could go to understanding the method."},
+    {"title": "Distrust the feeling of knowing", "text": "A page that has just been read feels familiar, and that feeling is a poor guide to what will be remembered next week. A better check is to explain the idea aloud without notes, or to answer a question about it a day later."}
+  ],
+  "related": {
+    "struggles": ["procrastination", "attention-and-focus", "perfectionism"],
+    "practices": ["if-then-plans", "problem-solving"],
+    "therapies": [],
+    "grow": ["learning-how-to-learn", "goals-and-motivation", "attention-and-flow", "habits"]
+  },
+  "reading": [
+    "Brown, P. C., Roediger, H. L., & McDaniel, M. A. (2014). Make it stick: The science of successful learning. Harvard University Press.",
+    "Willingham, D. T. (2009). Why don't students like school? Jossey-Bass.",
+    "Bransford, J. D., Brown, A. L., & Cocking, R. R. (Eds.) (2000). How people learn: Brain, mind, experience, and school. National Academy Press.",
+    "Hattie, J. (2009). Visible learning: A synthesis of over 800 meta-analyses relating to achievement. Routledge.",
+    "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. Psychological Science in the Public Interest."
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "habits",
+  "title": "Habits",
+  "line": "You can make the things you want to do regularly take less effort, by tying them to cues and repeating them in the same setting.",
+  "what": [
+    "A habit is an action your surroundings set off with little thought. You walk into the kitchen in the morning and your hand is already on the kettle. Habits form when you repeat the same action in the same context and it pays off in some way. Over time the context itself starts the action, and you no longer have to decide.",
+    "This is useful because deciding takes effort and willpower is unreliable. Whatever runs on habit gets done on tired days as well as good ones. The same mechanism keeps unwanted habits alive, which is why they are hard to drop by intention alone. Working with cues and context usually goes better than trying harder."
+  ],
+  "science": [
+    {
+      "claim": "A new habit took a median of about 66 days to form, with wide variation",
+      "detail": "In a study of 96 volunteers who each chose a daily eating, drinking or exercise behavior, the time for the behavior to feel automatic ranged from 18 to 254 days. Missing a single day did not noticeably set people back. This was one fairly small study, and the popular claim that a habit takes 21 days has no research behind it.",
+      "status": "mixed",
+      "source": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology."
+    },
+    {
+      "claim": "Habits are triggered by context more than by goals",
+      "detail": "Once a behavior is habitual, the place, time or preceding action sets it off even when your intentions have changed. This explains why habits often shift when the context does, for example after moving house or changing jobs.",
+      "status": "robust",
+      "source": "Wood, W., & Neal, D. T. (2007). A new look at habits and the habit-goal interface. Psychological Review."
+    },
+    {
+      "claim": "If-then plans help people follow through",
+      "detail": "Deciding in advance 'when X happens, I will do Y' links a specific cue to the action. A meta-analysis of 94 studies found a medium-to-large effect on goal achievement. Effects are smaller in some later studies outside the laboratory, and the method works best when you already want the goal.",
+      "status": "robust",
+      "source": "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology."
+    },
+    {
+      "claim": "People with good self-control rely on habits",
+      "detail": "Across several studies, people who score high on self-control were found to have stronger habits for things like studying, exercise and sleep, and the habits accounted for much of their success. They seem to resist temptation less often because they arrange life so that less resisting is needed.",
+      "status": "robust",
+      "source": "Galla, B. M., & Duckworth, A. L. (2015). More than resisting temptation: Beneficial habits mediate the relationship between self-control and positive life outcomes. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Willpower as a fuel that runs out is in doubt",
+      "detail": "The idea that self-control draws on a limited supply that gets used up, called ego depletion, was once widely taught. A large preregistered replication across many laboratories found an effect close to zero. Whether any version of the effect holds is still argued.",
+      "status": "contested",
+      "source": "Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., et al. (2016). A multilab preregistered replication of the ego-depletion effect. Perspectives on Psychological Science."
+    }
+  ],
+  "do": [
+    {
+      "title": "Attach it to something you already do",
+      "text": "Pick a stable event in your day, such as pouring your morning coffee or locking the front door. Do the new behavior right after it, every time, in the same place. The existing routine becomes the cue.",
+      "practice": "if-then-plans"
+    },
+    {
+      "title": "Start smaller than seems worthwhile",
+      "text": "Choose a version you can do on your worst day: two minutes of stretching, one page, one glass of water. Repetition in a steady context builds the habit, and you can raise the amount once it runs by itself.",
+      "practice": null
+    },
+    {
+      "title": "Change the room",
+      "text": "Make the wanted action easy to start and the unwanted one harder. Put the running shoes by the door and the phone charger outside the bedroom. Small amounts of added or removed effort change behavior more than people expect.",
+      "practice": null
+    },
+    {
+      "title": "Plan for the obstacle",
+      "text": "Name the most likely thing that will get in the way, and decide now what you will do when it happens. For example: if it is raining at seven, I will do the indoor routine.",
+      "practice": "if-then-plans"
+    },
+    {
+      "title": "Swap the response to an old cue",
+      "text": "An unwanted habit has a trigger. Find it, and plan a specific replacement action for that moment. When an urge comes, you can also watch it rise and fall without acting on it.",
+      "practice": "urge-surfing"
+    },
+    {
+      "title": "Miss once and carry on",
+      "text": "A skipped day does little harm. The bigger risk is deciding that the whole effort is ruined and stopping. Do the next repetition at the usual cue.",
+      "practice": null
+    }
+  ],
+  "watch_out": [
+    "Starting five habits at once. Each one needs attention until it runs by itself, so build one or two at a time.",
+    "Relying on motivation. It is high on the day you decide and low three weeks later, which is when cues and an easy start carry you.",
+    "Expecting a deadline. Some habits settle in a few weeks and others take most of a year, so slow progress is no reason to stop."
+  ],
+  "struggles": ["habits-and-cravings", "procrastination", "attention-and-focus", "sleep"],
+  "areas": ["2300", "3300"],
+  "film": null,
+  "sources": [
+    "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology.",
+    "Wood, W., & Neal, D. T. (2007). A new look at habits and the habit-goal interface. Psychological Review.",
+    "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology.",
+    "Galla, B. M., & Duckworth, A. L. (2015). More than resisting temptation: Beneficial habits mediate the relationship between self-control and positive life outcomes. Journal of Personality and Social Psychology.",
+    "Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., et al. (2016). A multilab preregistered replication of the ego-depletion effect. Perspectives on Psychological Science.",
+    "Wood, W. (2019). Good Habits, Bad Habits: The Science of Making Positive Changes That Stick. Farrar, Straus and Giroux."
+  ]
+}

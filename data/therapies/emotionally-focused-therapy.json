@@ -1,0 +1,41 @@
+{
+  "slug": "emotionally-focused-therapy",
+  "name": "Emotionally focused therapy",
+  "abbr": "EFT",
+  "line": "Couples get stuck in cycles driven by fear of losing each other, and sharing that fear openly rebuilds the bond.",
+  "idea": [
+    "Emotionally focused therapy sees adult love as an attachment bond, the same kind of bond that ties a child to a parent. Partners need to know the other is there for them and will respond when it counts. When that feels uncertain, alarm sets in, and people protest in the ways they know. One partner pushes, criticizes and pursues. The other goes quiet, defends and withdraws. Each move triggers the other, and the same fight plays out whatever the topic is.",
+    "The therapy treats this cycle as the problem, so neither partner is cast as the one at fault. Under the criticism there is usually a softer feeling, such as fear of not mattering. Under the silence there is often a sense of failing and a wish to stop making things worse. Neither partner can see this in the other, because what shows on the surface is anger or distance.",
+    "Change happens when partners reach those softer feelings and tell each other directly, and the other responds with care. Sue Johnson describes these exchanges as the moments that reshape the bond. The name is also used for Leslie Greenberg's emotion-focused therapy for individuals, a related approach that helps one person work through painful emotions. This page describes the couple therapy."
+  ],
+  "room": [
+    "Both partners attend together. The therapist usually also meets each of them once alone early on.",
+    "The therapist tracks a recent argument step by step and maps the cycle: what each person does, what the other makes of it, and what each feels underneath.",
+    "The therapist slows the conversation down and stays with one person's feeling, reflecting it back until the softer emotion under the anger or numbness comes into view.",
+    "Partners are asked to turn and speak to each other directly, in short and simple words, about what they fear and what they need.",
+    "The therapist helps the listening partner take it in and respond, and stops the old cycle when it starts up in the room.",
+    "In later sessions the couple uses their new way of talking on practical issues that used to end in a fight."
+  ],
+  "for": [
+    "Couples in distress or stuck in repeating arguments",
+    "Recovery after an affair or another breach of trust",
+    "Couples where one partner has depression or a trauma history",
+    "Couples facing serious illness",
+    "Adapted forms for families and for individuals"
+  ],
+  "evidence": [
+    "EFT is one of the better-studied couple therapies. Randomized trials and meta-analyses report that most couples improve and that gains tend to hold at follow-up, and there is process research linking the key softening moments in sessions to outcome.",
+    "The trials are mostly small, and many were run by the people who developed the therapy. It has not been clearly shown to work better than behavioral couple therapy, the other well-tested approach. Couple therapy of any kind is generally not advised while there is ongoing violence or coercion in the relationship, where safety has to be dealt with first."
+  ],
+  "length": "Usually 8 to 20 weekly sessions; longer when there is trauma or a deep breach of trust.",
+  "origins": "Sue Johnson and Leslie Greenberg developed it in Canada in the 1980s. Johnson went on to build the couple therapy on attachment theory.",
+  "struggles": ["relationships-and-attachment", "loneliness", "anger"],
+  "practices": ["name-the-feeling", "reaching-out"],
+  "areas": ["3300", "2900"],
+  "sources": [
+    "Greenberg, L. S., & Johnson, S. M. (1988). Emotionally Focused Therapy for Couples. Guilford Press.",
+    "Johnson, S. M. (2004). The Practice of Emotionally Focused Couple Therapy: Creating Connection (2nd ed.). Brunner-Routledge.",
+    "Johnson, S. M., Hunsley, J., Greenberg, L., & Schindler, D. (1999). Emotionally focused couples therapy: Status and challenges. Clinical Psychology: Science and Practice.",
+    "Wiebe, S. A., & Johnson, S. M. (2016). A review of the research in emotionally focused therapy for couples. Family Process."
+  ]
+}

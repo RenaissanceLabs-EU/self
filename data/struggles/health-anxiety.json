@@ -1,0 +1,52 @@
+{
+  "slug": "health-anxiety",
+  "title": "Health anxiety",
+  "line": "A sensation in your body catches your attention, and within minutes you are sure it is something serious.",
+  "feels": [
+    "Noticing a lump, a twinge or a skipped beat and being unable to let it go",
+    "Searching symptoms online and ending up more frightened",
+    "Checking your body many times a day by pressing, measuring or looking",
+    "Relief after a doctor's visit that fades within days or hours",
+    "Avoiding doctors, hospitals or health news because of what you might learn",
+    "Asking family whether they think it is serious",
+    "Picturing the diagnosis and what it would do to the people you love"
+  ],
+  "sense": [
+    "Paying attention to your body is useful. Noticing a change and getting it checked saves lives, and worry about health often starts after an illness, a death in the family or a frightening story close to home. Health anxiety is this protective system turned up too high. It treats ordinary sensations as probable signs of serious disease.",
+    "A healthy body is noisy. Hearts skip beats, muscles twitch, stomachs cramp, and heads ache. Paul Salkovskis and Hilary Warwick described how the trouble starts when one of these is read as dangerous. Anxiety then produces more sensations of its own, such as a faster pulse, dizziness and tight muscles. Attention locks onto the body, and the closer you look at any body part, the more you feel there.",
+    "Checking and reassurance are the natural next moves. They bring quick relief, which is why they are hard to give up. But no test can prove that you are healthy in every respect, so doubt returns, and pressing on a sore spot makes it sorer. Avoiding doctors altogether, which some people do, keeps the fear alive from the other side. The symptoms are real sensations in every case. What treatment changes is the way they are read and responded to."
+  ],
+  "loop": [
+    {"label": "Body sensation", "text": "You notice a pain, a lump, a flutter or a news story about an illness.", "practice": null},
+    {"label": "Frightening reading", "text": "Your mind jumps to the most serious explanation.", "practice": "thought-record"},
+    {"label": "Anxiety and body focus", "text": "Fear creates new sensations, and your attention narrows onto the body part.", "practice": "name-the-feeling"},
+    {"label": "Checking and reassurance", "text": "You press, measure, search online or ask someone, and feel better for a short while.", "practice": "urge-surfing"},
+    {"label": "Doubt returns", "text": "A new what-if appears, and the relief teaches you to check again next time.", "practice": "worry-time"}
+  ],
+  "helps": [
+    {"title": "Agree on a sensible plan with one doctor", "text": "See one doctor you trust, describe the pattern of worry as well as the symptom, and agree on which signs would justify a new visit. Follow that plan. One good examination tells you more than many repeated ones.", "practice": null},
+    {"title": "Delay the check", "text": "When the urge comes to press, measure or search, wait fifteen minutes and do something else with your hands. Notice the urge rise and fade. Then cut down in steps, for example from ten checks a day to five.", "practice": "urge-surfing"},
+    {"title": "Stop searching symptoms online", "text": "Search engines list rare and serious causes next to common ones and cannot examine you. Decide that for the next two weeks you will not look up symptoms, and note how your anxiety changes over that time.", "practice": null},
+    {"title": "Write down the other explanations", "text": "Put the frightening reading on paper, then list every other cause that could produce the same sensation, such as tension, poor sleep, caffeine or anxiety itself. Rate how likely each one is. Come back a week later and see what happened.", "practice": "thought-record"},
+    {"title": "Postpone the worry", "text": "When a health worry comes up, note it and move it to a fixed twenty minutes later in the day. Many of the worries have faded by then, which shows you that they did not need an answer right away.", "practice": "worry-time"},
+    {"title": "Go back to what you have been avoiding", "text": "If you have stopped exercising for fear of your heart, or avoid hospitals and health news, list these and return to them in small steps. Ask your doctor first if you are unsure whether an activity is safe for you.", "practice": "fear-ladder"}
+  ],
+  "someone": [
+    "Believe that the fear and the sensations are real, even when the feared illness is unlikely. Dismissing it as imagination makes people feel alone and more worried. At the same time, try not to answer the same question about symptoms again and again, because each answer feeds the next question.",
+    "You can say something like: \"I can see how scared you are, and I do not think my answer will help for long. Let's do something together.\" Agree on this approach in a calm moment so it does not feel like rejection."
+  ],
+  "more_help": [
+    "See a professional if worry about illness takes up much of your day, has lasted for months, sends you to doctors again and again or keeps you away from them, or continues after clear test results. A good first step is a doctor who will take both the physical symptoms and the anxiety seriously.",
+    "Cognitive behavioral therapy for health anxiety has strong evidence, including trials in medical clinics and internet-delivered programs. It works on how sensations are read, reduces checking and reassurance, and includes exposure to feared situations and thoughts. Acceptance and commitment therapy and mindfulness-based cognitive therapy have also shown benefit in trials. Medication exists and is a decision to take with a doctor."
+  ],
+  "therapies": ["cbt", "exposure-therapy", "act", "mindfulness-based-cognitive-therapy"],
+  "grow": ["courage", "body-basics", "emotional-skill"],
+  "areas": ["3200", "3300"],
+  "film": null,
+  "sources": [
+    "Salkovskis, P. M., & Warwick, H. M. C. (1986). Morbid preoccupations, health anxiety and reassurance: A cognitive-behavioural approach to hypochondriasis. Behaviour Research and Therapy.",
+    "Warwick, H. M. C., & Salkovskis, P. M. (1990). Hypochondriasis. Behaviour Research and Therapy.",
+    "Abramowitz, J. S., & Braddock, A. E. (2008). Psychological treatment of health anxiety and hypochondriasis: A biopsychosocial approach. Hogrefe.",
+    "Tyrer, P., Cooper, S., Salkovskis, P., et al. (2014). Clinical and cost-effectiveness of cognitive behaviour therapy for health anxiety in medical patients: A multicentre randomised controlled trial. The Lancet."
+  ]
+}

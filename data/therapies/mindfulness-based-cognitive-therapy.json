@@ -1,0 +1,40 @@
+{
+  "slug": "mindfulness-based-cognitive-therapy",
+  "name": "Mindfulness-based cognitive therapy",
+  "abbr": "MBCT",
+  "line": "People who have been depressed before can learn to notice the early pull of low mood and rumination and step out of it.",
+  "idea": [
+    "MBCT was designed for people who have recovered from depression and want to stay well. Its starting point is a finding about relapse. In someone who has been depressed several times, a small dip in mood can switch on the whole old pattern of thinking: harsh self-judgment, hopelessness, going over what is wrong again and again. The mood and the thinking feed each other, and an ordinary bad day can slide into a new episode.",
+    "The mind's usual response is to try to think its way out. It analyzes why the mood is there and what it says about the person. This is rumination, and it deepens the mood it is trying to fix.",
+    "MBCT trains a different response. Through meditation practice, the person learns to notice thoughts, feelings and body sensations as they arise, and to treat thoughts as passing events in the mind. They get better at spotting their own early warning signs. Then they can choose what to do next, instead of being carried along automatically."
+  ],
+  "room": [
+    "MBCT is taught as a class of roughly 8 to 15 people, usually while they are well. It feels closer to a course than to group therapy, and nobody is asked to tell their life story.",
+    "Each session includes guided meditation: the body scan, mindful movement, sitting with the breath, and later sitting with difficult thoughts and feelings.",
+    "After each practice the teacher asks what people noticed. These conversations stay close to direct experience and away from analysis.",
+    "Cognitive therapy elements cover how mood shapes the reading of events, each person's relapse signature, and which activities nourish or drain them.",
+    "A three-minute breathing space is taught as a short practice to use during the day, especially when things get hard.",
+    "Home practice is a real commitment, around 40 minutes a day with recordings. Near the end, each person writes an action plan for when warning signs appear."
+  ],
+  "for": [
+    "Preventing relapse in people with three or more past episodes of depression",
+    "Residual depressive symptoms after treatment",
+    "Rumination and worry",
+    "Adapted versions for current depression and for anxiety"
+  ],
+  "evidence": [
+    "The evidence for preventing relapse is good. An analysis pooling individual data from nine trials found that MBCT lowered the risk of relapse over about a year compared with usual care, with the largest benefit in people who had more symptoms left over at the start. The first trial, in 2000, found a benefit for people with three or more previous episodes and none for those with two. One large British trial found that MBCT with support to reduce medication did about as well as staying on antidepressants, and no better.",
+    "MBCT was not designed for people in the middle of a severe episode, and evidence for that use is thinner. Intensive meditation can be unsettling for some people, particularly those with a trauma history, so a trained teacher and an initial assessment matter."
+  ],
+  "length": "Eight weekly group sessions of about two hours, often with one full practice day, plus daily home practice.",
+  "origins": "Zindel Segal, Mark Williams and John Teasdale developed it in the 1990s, building on Jon Kabat-Zinn's mindfulness-based stress reduction program.",
+  "struggles": ["low-mood", "rumination", "anxiety-and-worry"],
+  "practices": ["body-scan", "breathing-space", "leaves-on-a-stream", "mood-check-in"],
+  "areas": ["3300"],
+  "sources": [
+    "Segal, Z. V., Williams, J. M. G., & Teasdale, J. D. (2002). Mindfulness-Based Cognitive Therapy for Depression: A New Approach to Preventing Relapse. Guilford Press.",
+    "Teasdale, J. D., Segal, Z. V., Williams, J. M. G., Ridgeway, V. A., Soulsby, J. M., & Lau, M. A. (2000). Prevention of relapse/recurrence in major depression by mindfulness-based cognitive therapy. Journal of Consulting and Clinical Psychology.",
+    "Kuyken, W., Warren, F. C., Taylor, R. S., et al. (2016). Efficacy of mindfulness-based cognitive therapy in prevention of depressive relapse: An individual patient data meta-analysis from randomized trials. JAMA Psychiatry.",
+    "Kuyken, W., Hayes, R., Barrett, B., et al. (2015). Effectiveness and cost-effectiveness of mindfulness-based cognitive therapy compared with maintenance antidepressant treatment in the prevention of depressive relapse or recurrence (PREVENT): A randomised controlled trial. The Lancet."
+  ]
+}

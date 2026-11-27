@@ -1,0 +1,78 @@
+{
+  "slug": "gratitude-and-savoring",
+  "title": "Gratitude and savoring",
+  "line": "You can train yourself to notice what is good in your life and to stay with it a little longer before moving on.",
+  "what": [
+    "Attention leans toward problems. What goes wrong demands a response, and what goes right fades into the background within days. Psychologists call the second part hedonic adaptation: you get used to the good things you have. Gratitude is noticing something good and recognizing where it came from, often another person. Savoring is deliberately staying with a pleasant experience while it happens, or returning to it in memory or looking forward to it.",
+    "Both work by correcting a tilt in attention, so that the good parts of your life register too. You can practice them and still be honest about what is hard. The benefits found in research are real and modest, and they come on top of dealing with your problems."
+  ],
+  "science": [
+    {
+      "claim": "Listing things you are grateful for raises well-being a little",
+      "detail": "In the first experiments, people who wrote down things they were grateful for each week reported more positive mood and optimism than people who listed hassles. Later meta-analyses confirm a benefit that is small, and smaller still when gratitude exercises are compared with other active tasks instead of with doing nothing.",
+      "status": "mixed",
+      "source": "Emmons, R. A., & McCullough, M. E. (2003). Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology."
+    },
+    {
+      "claim": "Writing down three good things each day lifted mood for months in one trial",
+      "detail": "In an online trial, people who wrote down three things that went well and why, every night for a week, reported more happiness and fewer depressive symptoms up to six months later. A later replication found similar gains, and also found them in a comparison group doing a neutral memory exercise, so part of the effect may come from expectation.",
+      "status": "mixed",
+      "source": "Seligman, M. E. P., Steen, T. A., Park, N., & Peterson, C. (2005). Positive psychology progress: Empirical validation of interventions. American Psychologist."
+    },
+    {
+      "claim": "People underestimate how much a thank-you means",
+      "detail": "In several experiments, people wrote a letter of thanks to someone and predicted how the recipient would feel. Recipients were more pleased and less awkward about it than the writers expected. The same pattern appeared across the studies in the paper.",
+      "status": "robust",
+      "source": "Kumar, A., & Epley, N. (2018). Undervalued gratitude: Expressers misunderstand the consequences of showing appreciation. Psychological Science."
+    },
+    {
+      "claim": "Savoring strategies go with more positive emotion",
+      "detail": "People who habitually stay present with good moments, share them with others and show their enjoyment report more positive emotion and life satisfaction. People who dampen good moments by finding fault or thinking about what could go wrong report less. Most of the evidence is correlational.",
+      "status": "mixed",
+      "source": "Quoidbach, J., Berry, E. V., Hansenne, M., & Mikolajczak, M. (2010). Positive emotion regulation and well-being: Comparing the impact of eight savoring and dampening strategies. Personality and Individual Differences."
+    }
+  ],
+  "do": [
+    {
+      "title": "Write down three good things",
+      "text": "At the end of the day, note three things that went well and why each one happened. Small things count, like a good lunch or a kind message. Try it nightly for a week or two, then keep it to once or twice a week so it stays fresh.",
+      "practice": "three-good-things"
+    },
+    {
+      "title": "Thank someone in detail",
+      "text": "Think of a person who did something for you that you never properly acknowledged. Write to them, saying what they did and what it meant for your life. Send it or read it to them.",
+      "practice": "reaching-out"
+    },
+    {
+      "title": "Stay 20 seconds longer",
+      "text": "When something pleasant happens, pause before moving on. Take in the details of what you see, hear and taste, and how it feels in your body. This short pause is the core of savoring.",
+      "practice": null
+    },
+    {
+      "title": "Share it",
+      "text": "Tell someone about a good thing that happened today, or enjoy it together while it is happening. Telling the story lets you have the moment again and brings the other person in.",
+      "practice": null
+    },
+    {
+      "title": "Look forward on purpose",
+      "text": "Put something small and enjoyable in the coming week, and let yourself think about it beforehand. Anticipation is part of the pleasure.",
+      "practice": null
+    }
+  ],
+  "watch_out": [
+    "Forced gratitude. Telling yourself you should be grateful when you are hurting tends to add guilt. Feel what you feel first.",
+    "Using gratitude to stay in a bad situation. Being thankful for what is good does not mean accepting mistreatment or giving up on change.",
+    "Doing it on autopilot. A list that repeats the same items every night stops working. Look for new and specific things, and take breaks."
+  ],
+  "struggles": ["low-mood", "envy-and-comparison", "rumination", "loneliness"],
+  "areas": ["3100", "2300"],
+  "film": null,
+  "sources": [
+    "Emmons, R. A., & McCullough, M. E. (2003). Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology.",
+    "Seligman, M. E. P., Steen, T. A., Park, N., & Peterson, C. (2005). Positive psychology progress: Empirical validation of interventions. American Psychologist.",
+    "Mongrain, M., & Anselmo-Matthews, T. (2012). Do positive psychology exercises work? A replication of Seligman et al. (2005). Journal of Clinical Psychology.",
+    "Davis, D. E., Choe, E., Meyers, J., et al. (2016). Thankful for the little things: A meta-analysis of gratitude interventions. Journal of Counseling Psychology.",
+    "Kumar, A., & Epley, N. (2018). Undervalued gratitude: Expressers misunderstand the consequences of showing appreciation. Psychological Science.",
+    "Bryant, F. B., & Veroff, J. (2007). Savoring: A New Model of Positive Experience. Lawrence Erlbaum Associates."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "urge-surfing",
+  "title": "Urge surfing",
+  "minutes": 5,
+  "kind": "attention",
+  "line": "Watch an urge rise and fall in your body for five minutes without acting on it.",
+  "why": [
+    "An urge feels like an order. It builds and gets loud, and it seems that the only way to make it stop is to give in. Giving in does make it stop, for a while. That relief teaches your brain to send the next urge sooner and louder.",
+    "Alan Marlatt introduced urge surfing as part of relapse prevention. The idea is that an urge behaves like a wave: it rises, crests and subsides if you do nothing to feed it. Fighting it or arguing with it tends to keep it going. So you watch it with curiosity, as a set of sensations in the body, and ride it out. Each time you do, you learn first-hand that an urge can pass without being obeyed, and the link between urge and action loosens."
+  ],
+  "steps": [
+    "When an urge comes, sit down and decide to watch it for five minutes before you do anything.",
+    "Find where you feel it in your body and describe the sensation in plain words.",
+    "Rate its strength from 0 to 10.",
+    "Keep your attention on your breathing and on the sensation as it changes. Label thoughts about giving in as thoughts.",
+    "Rate the strength again every minute or so until the time is up."
+  ],
+  "tips": [
+    "This is easier when the thing you crave is out of reach. Put some distance between you and it before you start.",
+    "If the urge is still strong after five minutes, do five more, or do something that keeps your hands and attention busy.",
+    "If you give in, note how long you stayed with the urge first. Next time, aim for a little longer.",
+    "If you drink heavily every day, stopping suddenly can be dangerous. Talk to a doctor before you cut down."
+  ],
+  "evidence": "In a study of college smokers, a brief urge-surfing exercise did not reduce the number of urges but was followed by less smoking over the next week. Mindfulness-based relapse prevention, the program built around this skill, led to less drug use and heavy drinking at twelve months than standard relapse prevention or usual treatment in a randomized trial. Evidence for urge surfing used alone is limited to a few small studies.",
+  "struggles": ["habits-and-cravings", "anger"],
+  "therapies": ["dbt", "act"],
+  "sources": [
+    "Marlatt, G. A., & Gordon, J. R. (Eds.). (1985). Relapse Prevention: Maintenance Strategies in the Treatment of Addictive Behaviors. Guilford Press.",
+    "Bowen, S., & Marlatt, A. (2009). Surfing the urge: Brief mindfulness-based intervention for college student smokers. Psychology of Addictive Behaviors.",
+    "Bowen, S., Witkiewitz, K., Clifasefi, S. L., Grow, J., Chawla, N., Hsu, S. H., et al. (2014). Relative efficacy of mindfulness-based relapse prevention, standard relapse prevention, and treatment as usual for substance use disorders: A randomized clinical trial. JAMA Psychiatry."
+  ],
+  "widget": {
+    "type": "guided",
+    "steps": [
+      {"text": "Sit down and bring the urge to mind. You are going to watch it for five minutes without acting on it.", "seconds": 20},
+      {"text": "Find where the urge sits in your body. It may be in your mouth, chest, stomach or hands.", "seconds": 30},
+      {"text": "Describe the sensation to yourself in plain words. Note its size, and whether it is tight or restless, warm or cold.", "seconds": 30},
+      {"text": "Rate how strong it is right now, from 0 to 10.", "seconds": 15},
+      {"text": "Bring your attention to your breathing. Let each breath be the surfboard that keeps you on top of the wave.", "seconds": 30},
+      {"text": "The urge may be rising. Let it rise. Keep describing what you feel as it changes.", "seconds": 35},
+      {"text": "Notice any thoughts telling you to give in, such as just this once. Label them as thoughts and return to the body.", "seconds": 35},
+      {"text": "Check the strength again, 0 to 10. Notice whether it has gone up or down, or moved to another place.", "seconds": 25},
+      {"text": "Stay with it. Urges build to a peak and then fall away, usually within minutes, even when it feels as if they will only grow.", "seconds": 35},
+      {"text": "Keep breathing and watching. You are neither fighting the urge nor feeding it.", "seconds": 30},
+      {"text": "Rate it one last time. Whatever the number, you have just stayed with an urge for five minutes without acting on it.", "seconds": 15}
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "procrastination",
+  "title": "Procrastination",
+  "line": "You know what you need to do, you want to have done it, and you still find yourself doing something else.",
+  "feels": [
+    "Opening the document and then checking your phone",
+    "Cleaning the kitchen to avoid the one task that matters",
+    "Telling yourself you work best under pressure",
+    "A background hum of guilt during time off",
+    "A last-minute rush and a promise that next time will be different",
+    "Avoiding the people who are waiting for the work"
+  ],
+  "sense": [
+    "Procrastination is putting off something you intend to do, even though you expect the delay to cost you. It looks like a problem with time. Research by Fuschia Sirois and Timothy Pychyl points to mood as the driver. A task brings up an unpleasant feeling, such as boredom, confusion or fear of doing it badly. Switching to something else removes that feeling at once. The brain learns from the relief.",
+    "The human mind also discounts the future. Piers Steel's review of the research found that people delay most when a task is unpleasant, when the reward is far away, and when they doubt they can do it well. A deadline three weeks off has little weight today, and the phone in your hand has a lot.",
+    "This means procrastination says little about laziness or character. People who procrastinate often care a great deal, and the caring is part of what makes the task feel heavy. Harsh self-talk after a delay adds more bad feeling to the task, which makes avoiding it more tempting the next day. One study of students found that those who forgave themselves for procrastinating before one exam procrastinated less before the next."
+  ],
+  "loop": [
+    {"label": "The task", "text": "You face something that is boring, unclear or tied to being judged.", "practice": "if-then-plans"},
+    {"label": "Unpleasant feeling", "text": "Dread, confusion or self-doubt rises as you think about starting.", "practice": "name-the-feeling"},
+    {"label": "Switching away", "text": "You turn to something easier, and the feeling lifts at once.", "practice": "urge-surfing"},
+    {"label": "Relief", "text": "The quick relief teaches your brain to do the same thing next time.", "practice": null},
+    {"label": "Guilt and pressure", "text": "The deadline is closer, you criticize yourself, and the task now feels worse than before.", "practice": "self-compassion-break"}
+  ],
+  "helps": [
+    {"title": "Make the first step very small", "text": "Define a next action that takes under five minutes and is physical and specific, such as opening the file and writing the heading. Commit only to that. Starting is the hardest part, and the feeling about the task usually improves once you are in it.", "practice": null},
+    {"title": "Decide when and where in advance", "text": "Write a plan in the form: when it is nine o'clock and I have my coffee, I will open the report and write for ten minutes. Peter Gollwitzer's research shows that plans tied to a specific cue are carried out more often than good intentions.", "practice": "if-then-plans"},
+    {"title": "Name the feeling you are avoiding", "text": "When you notice the urge to switch, pause and put a word on what the task brings up. Boredom calls for a shorter work block, confusion for a clearer first step, fear of failing for a rough draft that is allowed to be bad.", "practice": "name-the-feeling"},
+    {"title": "Ride out the urge to switch", "text": "The pull toward your phone rises, peaks and fades within a few minutes if you do not act on it. Notice where you feel it in your body and keep your hands on the task while it passes.", "practice": "urge-surfing"},
+    {"title": "Put distractions out of reach", "text": "Leave your phone in another room and close the tabs you do not need. Making the tempting thing slightly harder to get works better than relying on willpower in the moment.", "practice": null},
+    {"title": "Forgive yesterday", "text": "When you have lost a day, say to yourself what you would say to a friend, and plan the next small step. Beating yourself up makes the task heavier and the next delay more likely.", "practice": "self-compassion-break"}
+  ],
+  "someone": [
+    "Nagging and reminders about consequences usually add to the dread that drives the delay. Ask what makes the task hard to start, and help them find a first step small enough to do right away.",
+    "Working alongside them can help a lot. Sit in the same room or on a video call, each with your own task, for a set time. Many people find that it is easier to start when someone else is there."
+  ],
+  "more_help": [
+    "See a professional if procrastination is putting your studies, job, finances or health at risk, or if it comes with ongoing low mood or anxiety. If you have had trouble starting and finishing tasks in most areas of life since childhood, it is worth asking for an assessment for ADHD, since the help is different. Depression can also look like procrastination, because it drains energy and interest.",
+    "Cognitive behavioral therapy for procrastination has support from controlled trials, including internet-based programs. It works on breaking tasks down, planning, and the thoughts and feelings that drive avoidance. Acceptance and commitment therapy, which trains you to act on what matters while discomfort is present, has also shown benefit in smaller studies."
+  ],
+  "therapies": ["cbt", "act"],
+  "grow": ["goals-and-motivation", "habits", "self-compassion", "attention-and-flow"],
+  "areas": ["3200", "2300", "3500"],
+  "film": null,
+  "sources": [
+    "Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. Psychological Bulletin.",
+    "Sirois, F., & Pychyl, T. (2013). Procrastination and the priority of short-term mood regulation: Consequences for future self. Social and Personality Psychology Compass.",
+    "Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. American Psychologist.",
+    "Wohl, M. J. A., Pychyl, T. A., & Bennett, S. H. (2010). I forgive myself, now I can study: How self-forgiveness for procrastinating can reduce future procrastination. Personality and Individual Differences.",
+    "Rozental, A., & Carlbring, P. (2014). Understanding and treating procrastination: A review of a common self-regulatory failure. Psychology."
+  ]
+}

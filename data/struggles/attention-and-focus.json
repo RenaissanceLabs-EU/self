@@ -1,0 +1,53 @@
+{
+  "slug": "attention-and-focus",
+  "title": "Attention and focus",
+  "line": "You sit down to do one thing and find yourself, twenty minutes later, in the middle of four others.",
+  "feels": [
+    "Reading the same paragraph several times without taking it in",
+    "Reaching for your phone without having decided to",
+    "Starting many things and finishing few",
+    "Losing keys, missing appointments and forgetting what you came into the room for",
+    "Working well in a crisis and badly on an ordinary Tuesday",
+    "Restlessness when a task is slow or dull",
+    "Feeling behind and ashamed of how long things take you"
+  ],
+  "sense": [
+    "Attention is limited, and it was built to move. A brain that noticed sudden sounds, new faces and movement at the edge of vision kept its owner alive. That pull toward what is new has not gone away, and much of modern technology is designed to trigger it. Switching between tasks also has a cost: experiments on task switching show that each change takes time and leaves people slower and more error-prone for a while.",
+    "Focus depends on your state as well. Poor sleep, stress, worry and low mood all reduce the capacity to hold attention on something hard. So does a task that is unclear or too large. If your concentration has become worse than it used to be, the cause is often found in one of these.",
+    "For some people, difficulties with attention have been present since childhood and show up in most areas of life. This is the pattern called ADHD. It is a neurodevelopmental condition with a strong hereditary component, and it involves differences in how the brain regulates attention, activity and impulses. Russell Barkley describes it as a difficulty in doing what you know, more than in knowing what to do. People with ADHD can often focus intensely on what interests them, and struggle most with tasks that are dull or have a distant payoff."
+  ],
+  "loop": [
+    {"label": "A demanding task", "text": "You start something that is long, dull or unclear.", "practice": "if-then-plans"},
+    {"label": "Discomfort", "text": "Boredom, restlessness or doubt builds within a few minutes.", "practice": "name-the-feeling"},
+    {"label": "Switch", "text": "You check a message or open another tab, and the discomfort lifts.", "practice": "urge-surfing"},
+    {"label": "Lost thread", "text": "When you return, you have to find your place again, and part of your mind is still on the other thing.", "practice": null},
+    {"label": "Bigger and heavier", "text": "Time has passed, the task has grown, and it now feels worse to start than before.", "practice": "self-compassion-break"}
+  ],
+  "helps": [
+    {"title": "Clear the field", "text": "Put your phone in another room, close every tab and program you do not need, and turn off notifications. Keep one task visible in front of you. Changing the surroundings works better than trying to resist distractions one at a time.", "practice": null},
+    {"title": "Work in short timed blocks", "text": "Set a timer for a length you can manage, even ten or fifteen minutes, and work on one thing until it rings. Then take a short break away from screens. Lengthen the blocks as it gets easier.", "practice": null},
+    {"title": "Decide the next action before you start", "text": "Write down the task as a concrete first step and tie it to a time and place: when I sit down after lunch, I will open the spreadsheet and fill in the first row. A vague task invites the mind to wander.", "practice": "if-then-plans"},
+    {"title": "Notice the urge and wait", "text": "When the pull to switch comes, name it and watch it for a minute without acting. Keep a notepad beside you for stray thoughts and things to look up later, so they do not have to be handled now.", "practice": "urge-surfing"},
+    {"title": "Put it outside your head", "text": "Use one calendar and one task list, and write things down the moment they come up. Set alarms for appointments and for leaving the house. This is a core skill in programs for adults with ADHD, and it helps anyone with a full schedule.", "practice": null},
+    {"title": "Look after the basics", "text": "Sleep enough, move your body and eat regularly. Many people find that they concentrate better for a while after physical exercise. These basics do not replace other help, and the other steps work better when they are in place.", "practice": null}
+  ],
+  "someone": [
+    "Assume they are trying. Lateness and forgetting rarely mean that they do not care. Criticism and reminders in an irritated tone tend to add shame without adding ability. Agree on practical supports together, such as a shared calendar or a fixed place for keys.",
+    "Give instructions one at a time and in writing when it matters. Notice what goes well and say it. Working side by side on separate tasks helps many people get started."
+  ],
+  "more_help": [
+    "If your focus has dropped compared with how you used to be, see a doctor to look at sleep, stress, mood, alcohol and physical health. If you recognize a lifelong pattern, with trouble in school, at work and at home going back to childhood, ask for an ADHD assessment. A proper assessment looks at your history across your life and rules out other explanations. A page like this cannot tell you whether you have it.",
+    "For ADHD, medication is effective for many people and is a decision to take with a doctor. Cognitive behavioral therapy adapted for adult ADHD teaches planning, organizing and handling avoidance, and has support from controlled trials, especially alongside medication. Mindfulness-based programs have shown promise in smaller studies. Learning about how ADHD works, for you and for those close to you, is part of good care."
+  ],
+  "therapies": ["cbt", "mindfulness-based-cognitive-therapy"],
+  "grow": ["attention-and-flow", "habits", "body-basics", "learning-how-to-learn"],
+  "areas": ["2300", "3200", "3300"],
+  "film": null,
+  "sources": [
+    "Barkley, R. A. (1997). Behavioral inhibition, sustained attention, and executive functions: Constructing a unifying theory of ADHD. Psychological Bulletin.",
+    "Faraone, S. V., Banaschewski, T., Coghill, D., et al. (2021). The World Federation of ADHD International Consensus Statement: 208 evidence-based conclusions about the disorder. Neuroscience & Biobehavioral Reviews.",
+    "Safren, S. A., Sprich, S., Mimiaga, M. J., et al. (2010). Cognitive behavioral therapy vs relaxation with educational support for medication-treated adults with ADHD and persistent symptoms: A randomized controlled trial. JAMA.",
+    "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences.",
+    "Solanto, M. V. (2011). Cognitive-behavioral therapy for adult ADHD: Targeting executive dysfunction. Guilford Press."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "fear-ladder",
+  "title": "Fear ladder",
+  "minutes": 15,
+  "kind": "doing",
+  "line": "List the situations you avoid, rank them from easiest to hardest, and approach them one rung at a time.",
+  "why": [
+    "When something frightens you, you stay away from it, and the relief is immediate. But each time you avoid it, the fear gets confirmed. You never find out what would have happened, and the list of places and situations you avoid grows. Avoiding also takes planning and energy, and it can start to decide where you go and who you see.",
+    "A fear ladder is a plan for gradual exposure. You list situations connected to your fear and rank them from easiest to hardest, then start low and work upward. Staying in each situation, without escaping or using safety tricks, lets you find out what really happens. Usually the feared outcome does not occur, or you cope better than you predicted. That new learning competes with the old fear, and repeated practice in different settings makes it stronger."
+  ],
+  "steps": [
+    "Name the fear and write down 8 to 10 situations connected to it, from slightly uncomfortable to very hard.",
+    "Rate each one from 0 to 100 for how much fear you expect, and order them with the lowest at the bottom.",
+    "Start with a rung rated around 30 to 40. Before you do it, write down what you fear will happen.",
+    "Stay in the situation long enough to find out whether your prediction comes true. Drop safety behaviors such as looking at your phone or staying next to the exit.",
+    "Repeat the same rung on different days until it feels manageable, then move up one.",
+    "After each attempt, note what happened compared with what you predicted."
+  ],
+  "tips": [
+    "If the next rung feels impossible, the gap is too big. Add a step in between.",
+    "Your fear does not have to drop while you are in the situation. Staying and finding out what happens is what counts.",
+    "A bad day or a step back is normal. Repeat the last rung you managed and continue from there.",
+    "For trauma memories, obsessions and compulsions, or panic so strong that you can't start, exposure works best with a trained therapist. Anything that is truly dangerous does not belong on the ladder."
+  ],
+  "evidence": "Exposure is among the most effective psychological treatments known. Meta-analyses show large effects for specific phobias, and exposure-based CBT is a first-line treatment for social anxiety, panic disorder, obsessive-compulsive disorder and PTSD. Self-guided exposure can also work, though results tend to be better with a therapist's support.",
+  "struggles": ["social-anxiety", "panic", "anxiety-and-worry", "obsessions-and-compulsions"],
+  "therapies": ["exposure-therapy", "cbt"],
+  "sources": [
+    "Craske, M. G., Treanor, M., Conway, C. C., Zbozinek, T., & Vervliet, B. (2014). Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy.",
+    "Abramowitz, J. S., Deacon, B. J., & Whiteside, S. P. H. (2019). Exposure Therapy for Anxiety: Principles and Practice (2nd ed.). Guilford Press.",
+    "Wolitzky-Taylor, K. B., Horowitz, J. D., Powers, M. B., & Telch, M. J. (2008). Psychological approaches in the treatment of specific phobias: A meta-analysis. Clinical Psychology Review."
+  ],
+  "widget": {"type": "ladder"}
+}

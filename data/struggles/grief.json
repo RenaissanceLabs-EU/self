@@ -1,0 +1,54 @@
+{
+  "slug": "grief",
+  "title": "Grief",
+  "line": "Someone or something you loved is gone, and the world keeps going as if nothing happened.",
+  "feels": [
+    "Waves of pain that arrive without warning, set off by a song or a smell",
+    "Reaching for the phone to tell them something and then remembering",
+    "Numbness or a sense that it has not really happened",
+    "Guilt about what you did or did not do or say",
+    "Anger at doctors, at relatives, at the person who died, or at yourself",
+    "Exhaustion, poor sleep and trouble concentrating",
+    "Moments of feeling fine, followed by guilt about feeling fine"
+  ],
+  "sense": [
+    "Grief is what attachment looks like when the person is gone. The bond that made you seek them out, think of them and feel safe near them does not switch off at a death. For a while the mind keeps expecting them, and each time reality corrects it, it hurts again. John Bowlby described the yearning and searching of early grief as the attachment system doing what it was built to do.",
+    "Margaret Stroebe and Henk Schut's dual process model describes healthy grieving as moving back and forth between two kinds of work. One faces the loss: remembering, crying, missing. The other faces the changed life: new tasks, new roles, and moments of rest from the pain. Going back and forth is how adapting happens, so both a day of tears and a day of laughing with friends belong to grief.",
+    "The idea that grief moves through five fixed stages is widely known and is not supported by research. People grieve in different orders and at different speeds, and many, as George Bonanno has shown, keep functioning fairly well through it. Most people also keep some bond with the person they lost, through memories and inner conversations, and this is normal."
+  ],
+  "loop": [
+    {"label": "Reminder", "text": "A place, a date or an empty chair brings the loss to the front of your mind.", "practice": null},
+    {"label": "Wave of pain", "text": "Yearning and sorrow rise, sometimes with guilt or anger mixed in.", "practice": "name-the-feeling"},
+    {"label": "Getting stuck on one side", "text": "You either avoid everything that reminds you of them or stay with the loss all day and leave no room for the rest of life.", "practice": "activity-plan"},
+    {"label": "A smaller life", "text": "You see fewer people and do fewer of the things that used to give your days shape.", "practice": "reaching-out"},
+    {"label": "The loss stays raw", "text": "Without both remembering and living, the loss does not settle, and each reminder hits as hard as the first.", "practice": "expressive-writing"}
+  ],
+  "helps": [
+    {"title": "Let the waves come", "text": "When a wave arrives, give it a few minutes if you can. Name what is in it, such as sorrow, guilt or longing. Waves of grief rise and pass, and over time most people find the gaps between them grow longer.", "practice": "name-the-feeling"},
+    {"title": "Take time off from grief without guilt", "text": "Plan one ordinary thing today, such as a walk, a meal with someone or a household task. In the dual process model, breaks from the pain are part of grieving. They do not mean you loved the person less.", "practice": "activity-plan"},
+    {"title": "Write to them or about them", "text": "Spend fifteen minutes writing what you wish you had said, or what you miss most. Research on expressive writing after bereavement is mixed, so treat this as something to try. If it leaves you feeling worse for days, stop.", "practice": "expressive-writing"},
+    {"title": "Keep the basics going", "text": "Eat at regular times, go to bed at a regular hour and get outside once a day. Grief is hard on the body, and these simple routines give the day some structure when everything else is uncertain.", "practice": null},
+    {"title": "Tell people what you need", "text": "Friends often stay away because they do not know what to say. Send one person a concrete request, such as company for a walk or help with paperwork. Say whether you want to talk about the person or would like a distraction.", "practice": "reaching-out"},
+    {"title": "Go gently with guilt", "text": "Guilt is very common in grief, because hindsight shows options you could not see at the time. Speak to yourself as you would to a friend who had lost the same person.", "practice": "self-compassion-break"}
+  ],
+  "someone": [
+    "Show up and keep showing up, especially after the first weeks, when most support fades. Say the person's name and share a memory. You do not need the right words. A simple statement that you are sorry and that you are here is enough. Avoid sentences that begin with \"at least\", and avoid telling them how long it should take.",
+    "Offer specific help, such as bringing dinner on Tuesday or driving the children to school, since an open offer puts the work of asking on them. Remember anniversaries and birthdays and get in touch on those days."
+  ],
+  "more_help": [
+    "Grief is a normal response and most people come through it with the support of family and friends. It is worth seeing a professional if, many months after the loss, the yearning is as intense as at the start, if you cannot accept that the death happened, or if you are unable to take up daily life again. This pattern is called prolonged grief, and it affects a minority of bereaved people. Seek help sooner if you have thoughts of ending your life or of joining the person who died.",
+    "Treatments designed for prolonged grief have good evidence. They are built on cognitive behavioral methods, including carefully revisiting the story of the death and rebuilding goals for your own life. Interpersonal therapy treats grief as one of its main areas of focus. Bereavement support groups can help when loneliness is a large part of the pain."
+  ],
+  "therapies": ["cbt", "interpersonal-therapy", "person-centered-therapy"],
+  "grow": ["values-and-meaning", "self-compassion", "perspective-and-wisdom"],
+  "areas": ["3200", "2800"],
+  "film": null,
+  "sources": [
+    "Stroebe, M., & Schut, H. (1999). The dual process model of coping with bereavement: Rationale and description. Death Studies.",
+    "Bonanno, G. A. (2004). Loss, trauma, and human resilience: Have we underestimated the human capacity to thrive after extremely aversive events? American Psychologist.",
+    "Shear, M. K. (2015). Complicated grief. New England Journal of Medicine.",
+    "Klass, D., Silverman, P. R., & Nickman, S. L. (Eds.). (1996). Continuing bonds: New understandings of grief. Taylor & Francis.",
+    "Stroebe, M., Schut, H., & Boerner, K. (2017). Cautioning health-care professionals: Bereaved persons are misguided through the stages of grief. Omega: Journal of Death and Dying.",
+    "Bowlby, J. (1980). Attachment and loss: Vol. 3. Loss: Sadness and depression. Basic Books."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "values-compass",
+  "title": "Values compass",
+  "minutes": 10,
+  "kind": "thinking",
+  "line": "Go through the main areas of your life, rate how much each matters and how closely you are living by it, and pick one step.",
+  "why": [
+    "You can be busy every day and still feel that life is slightly off course. Often it is easier to list what you want to avoid or get done than to say what you want your life to be about. Without that, decisions get made by habit or by whatever feels least uncomfortable.",
+    "In acceptance and commitment therapy, values are chosen directions: ways you want to act as a parent, as a friend or at work. They differ from goals in that you never finish them. You can reach the goal of running a race, while caring for your health is a direction you keep heading in. The compass asks how much each area of life matters to you and how closely your recent actions match. A big gap in an area that matters is a good place to aim your next small step."
+  ],
+  "steps": [
+    "Go through the areas of life one at a time.",
+    "For each, rate from 0 to 10 how important it is to you.",
+    "Rate from 0 to 10 how closely your actions over the past two weeks matched what you want in that area.",
+    "Find the areas where importance is high and the match is low.",
+    "For one of them, write a few words about how you want to act there.",
+    "Choose one small action in that direction for this week."
+  ],
+  "tips": [
+    "Not every area has to matter to you. A low importance rating is an honest answer.",
+    "Check whether a value is yours or one you think you ought to have. Ask whether you would still care about it if nobody ever knew.",
+    "Describe values as ways of acting, such as being a patient father. Outcomes like being loved depend on other people.",
+    "A gap can sting. That tells you the area matters, and one small step is enough for this week."
+  ],
+  "evidence": "Values work is a central part of acceptance and commitment therapy, which has meta-analytic support for depression, anxiety and chronic pain. Questionnaire studies link living in line with your values to better well-being, though that link is a correlation. The compass exercise has been tested very little alone, and any benefit is likely to come from what you do next.",
+  "struggles": ["low-mood", "burnout", "procrastination", "envy-and-comparison"],
+  "therapies": ["act", "behavioral-activation"],
+  "sources": [
+    "Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (2012). Acceptance and Commitment Therapy: The Process and Practice of Mindful Change (2nd ed.). Guilford Press.",
+    "Wilson, K. G., Sandoz, E. K., Kitchens, J., & Roberts, M. (2010). The Valued Living Questionnaire: Defining and measuring valued action within a behavioral framework. The Psychological Record.",
+    "Dahl, J., & Lundgren, T. (2006). Living Beyond Your Pain: Using Acceptance and Commitment Therapy to Ease Chronic Pain. New Harbinger Publications."
+  ],
+  "widget": {
+    "type": "values",
+    "domains": [
+      "Family",
+      "Intimate relationship",
+      "Parenting",
+      "Friends and social life",
+      "Work",
+      "Learning and growth",
+      "Play and leisure",
+      "Spirituality or meaning",
+      "Community and citizenship",
+      "Health and body"
+    ]
+  }
+}

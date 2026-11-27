@@ -1,0 +1,33 @@
+{
+  "slug": "mood-check-in",
+  "title": "Mood check-in",
+  "minutes": 1,
+  "kind": "attention",
+  "line": "Rate your mood from 1 to 10 once a day with a short note, and let the chart show you patterns that memory hides.",
+  "why": [
+    "If someone asks how the last two weeks have been, your answer will mostly reflect how you feel right now. On a bad day the whole stretch looks gray. Memory for mood is colored by the present and by the most intense moments, so it is a poor record.",
+    "A daily rating fixes that with very little effort. You give your mood a number from 1 to 10 at about the same time each day and add a few words about what was going on. After a couple of weeks the chart shows things memory hides, such as that bad days end, or that your mood dips after short nights. Therapists use the same kind of record to see whether a treatment is working. It also gives you something concrete to show a doctor or psychologist."
+  ],
+  "steps": [
+    "Pick a time of day you can keep, such as after dinner.",
+    "Rate your mood for the day as a whole from 1 to 10.",
+    "Add a few words: how you slept, who you saw, what you did.",
+    "Once a week, look at the chart and your notes together and see what goes with better and worse days.",
+    "Pick one thing that goes with better days and do more of it."
+  ],
+  "tips": [
+    "Once a day is enough. Rating more often can turn into watching yourself.",
+    "A single low number means little. Look at runs of several days.",
+    "If you miss a day or a week, start again today and leave the gap empty.",
+    "If your ratings stay very low for two weeks or more, or you have thoughts of not wanting to live, show the chart to a doctor or psychologist."
+  ],
+  "evidence": "Research on memory shows that looking back on feelings is biased toward the most intense and the most recent moments, which is why daily ratings are more accurate than recall. Self-monitoring is a standard part of CBT. Tracking alone has not been shown to improve mood reliably, so its value depends on what you learn from it and change.",
+  "struggles": ["low-mood", "burnout", "anxiety-and-worry"],
+  "therapies": ["cbt", "behavioral-activation"],
+  "sources": [
+    "Fredrickson, B. L., & Kahneman, D. (1993). Duration neglect in retrospective evaluations of affective episodes. Journal of Personality and Social Psychology.",
+    "Shiffman, S., Stone, A. A., & Hufford, M. R. (2008). Ecological momentary assessment. Annual Review of Clinical Psychology.",
+    "Greenberger, D., & Padesky, C. A. (2015). Mind Over Mood: Change How You Feel by Changing the Way You Think (2nd ed.). Guilford Press."
+  ],
+  "widget": {"type": "mood"}
+}

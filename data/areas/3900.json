@@ -1,0 +1,78 @@
+{
+  "code": "3900",
+  "name": "Consumer Psychology",
+  "short": "Why people buy and choose",
+  "line": "The study of how people decide what to buy and use, how they are persuaded, and how spending relates to satisfaction.",
+  "summary": [
+    "Consumer psychology studies how people choose, buy, use and give up goods and services. A shopper who came in for milk leaves with six other things. Someone compares two phone plans for an hour and picks the one shown in the middle. The field asks what happens in those moments: how attention is caught, how prices are judged, how advertising and packaging shape preference, and how far purchases bring the satisfaction people expect from them.",
+    "The field combines the psychology of judgment and persuasion with marketing research. Laboratory experiments vary one feature of a choice, such as how a price is framed or how many options are offered. Field experiments do the same in real shops and websites, now often with very large samples. Surveys, interviews and purchase records fill in the picture. Several of the best-known results in this area have shrunk or failed when repeated, and the field has become more careful about its claims.",
+    "The area matters because buying decisions add up to a large part of how people spend their money and time. Sellers know this research well and design shops, apps and offers around it. A buyer who knows the same research is harder to steer. The field also informs public policy, where the same principles are used to make it easier to save for retirement or choose a healthier option."
+  ],
+  "questions": [
+    "How much of a buying decision is deliberate, and how much is set by context and habit?",
+    "When does more choice help people, and when does it leave them worse off?",
+    "How strong and how lasting are the effects of advertising?",
+    "Do nudges change behavior enough to matter outside the studies that tested them?",
+    "What kinds of spending leave people more satisfied with their lives?",
+    "Where is the line between persuasion and manipulation in the design of shops and apps?"
+  ],
+  "ideas": [
+    {"name": "Heuristics", "text": "A heuristic is a mental shortcut that gives a quick answer without full analysis. Shoppers use many: choose the familiar brand, assume the expensive one is better, take what most people take. Shortcuts save effort and usually work well enough. They can also be exploited by anyone who knows which shortcut a buyer is likely to use."},
+    {"name": "Framing", "text": "The same option can be described in different ways, and the description changes the choice. Meat labeled 75 percent lean is rated better than meat labeled 25 percent fat. A surcharge for paying by card feels worse than a discount for paying cash, though the prices are identical."},
+    {"name": "Loss aversion", "text": "In many situations a loss weighs more heavily than a gain of the same size. This helps explain why free trials work, since canceling feels like giving something up, and why people hold on to things they would not buy again. How large and how general loss aversion is remains under debate."},
+    {"name": "Anchoring", "text": "A number seen first pulls later estimates toward it, even when it is irrelevant. An original price crossed out next to a sale price sets the anchor. So does the first offer in a negotiation and the most expensive item at the top of a menu."},
+    {"name": "Mental accounting", "text": "Richard Thaler's term for the way people sort money into separate mental budgets, such as rent, fun or savings, and treat a dollar differently depending on its label. A tax refund gets spent more freely than salary. The habit can help with self-control and can also lead to choices that make little sense when the money is viewed as a whole."},
+    {"name": "Defaults", "text": "The option that takes effect when a person does nothing is chosen far more often than it would be if it required an active step. Pre-ticked boxes, automatic renewals and standard settings all use this. Defaults can serve the person, as with automatic enrollment in a pension, or the seller."},
+    {"name": "Principles of persuasion", "text": "Robert Cialdini described recurring levers that sellers use. They include reciprocity, where a free sample creates a wish to give something back, scarcity, where limited stock raises desire, and social proof, where the choices of others serve as a guide. Knowing them makes it easier to notice when one is being used."},
+    {"name": "Two routes to persuasion", "text": "The elaboration likelihood model says a message can persuade in two ways. When people care about the issue and have time to think, the quality of the arguments decides. When they do not, surface cues such as an attractive speaker or the sheer number of arguments carry more weight. Attitudes formed by careful thought last longer."},
+    {"name": "Hedonic adaptation", "text": "People get used to what they have. The pleasure of a new purchase fades as it becomes part of the background, often faster than the buyer expected. This is one reason that a rising standard of living does not produce a matching rise in satisfaction."},
+    {"name": "Possessions and identity", "text": "People use what they own to signal who they are and which groups they belong to. Brands sell these meanings as much as they sell products. Studies link a strongly materialistic outlook, in which possessions are central to a person's idea of success, with lower well-being, though the direction of cause is unclear."}
+  ],
+  "findings": [
+    {"claim": "People weigh losses more heavily than gains and judge outcomes against a reference point", "detail": "Kahneman and Tversky gave people choices between gambles and found patterns that standard economic theory could not explain. People avoided risk when facing gains, sought risk when facing losses, and reacted to changes from a reference point more than to final amounts.", "status": "robust", "note": "The main choice patterns were replicated across 19 countries in 2020 (Ruggeri et al.). The size and generality of loss aversion in particular are disputed.", "source": "Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica."},
+    {"claim": "Owning something raises the value a person puts on it", "detail": "Students who had been given a coffee mug demanded about twice as much to sell it as other students were willing to pay for one. The gap persisted over repeated rounds of trading.", "status": "robust", "note": "The effect is widely replicated. Its explanation is debated, and it weakens among experienced traders.", "source": "Kahneman, D., Knetsch, J. L., & Thaler, R. H. (1990). Experimental tests of the endowment effect and the Coase theorem. Journal of Political Economy."},
+    {"claim": "Arbitrary numbers pull estimates toward them", "detail": "Participants watched a wheel of fortune stop at a low or a high number and then estimated the percentage of African countries in the United Nations. Those who saw the higher number gave markedly higher estimates.", "status": "robust", "note": "Anchoring is one of the most reliably replicated effects in judgment research, though it is weaker when the anchor is plainly meaningless.", "source": "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science."},
+    {"claim": "Defaults strongly shape choices", "detail": "Johnson and Goldstein compared European countries by their organ donation rules. Where people were donors unless they opted out, registered consent was above 90 percent. Where people had to opt in, it was far lower.", "status": "robust", "note": "Default effects are among the most reliable in the field. Consent on paper does not translate fully into actual donations, which also depend on families and hospital systems.", "source": "Johnson, E. J., & Goldstein, D. (2003). Do defaults save lives? Science."},
+    {"claim": "Too many options make people less likely to choose", "detail": "At a tasting booth in a grocery store, shoppers were shown either 6 or 24 kinds of jam. The larger display drew more people, but those who saw the smaller one were about ten times as likely to buy.", "status": "mixed", "note": "A meta-analysis of 50 experiments (Scheibehenne, Greifeneder and Todd, 2010) found an average effect close to zero. Overload seems to arise under particular conditions, such as unfamiliar options and unclear preferences.", "source": "Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? Journal of Personality and Social Psychology."},
+    {"claim": "Subliminal advertising makes people buy", "detail": "In 1957 James Vicary claimed that flashing the words eat popcorn and drink Coca-Cola on a cinema screen, too briefly to be seen, raised sales. Later laboratory work found that a subliminally presented brand name could nudge the choice of a drink, and only among people who were already thirsty.", "status": "contested", "note": "Vicary later admitted that his study was invented. Laboratory effects are small, depend on an existing need and have not been shown to matter in real markets.", "source": "Karremans, J. C., Stroebe, W., & Claus, J. (2006). Beyond Vicary's fantasies: The impact of subliminal priming and brand choice. Journal of Experimental Social Psychology."},
+    {"claim": "Spending money on others brings more happiness than spending it on oneself", "detail": "In a survey, people who spent more on others reported greater happiness. In an experiment, students given a small sum and told to spend it on someone else were happier that evening than students told to spend it on themselves.", "status": "mixed", "note": "A large preregistered replication (Aknin et al., 2020) supported the effect. It is smaller than first reported and depends on the giver seeing the difference the gift makes.", "source": "Dunn, E. W., Aknin, L. B., & Norton, M. I. (2008). Spending money on others promotes happiness. Science."},
+    {"claim": "Nudges reliably change behavior", "detail": "A meta-analysis of more than 200 studies concluded that choice architecture interventions, such as changed defaults and reminders, shift behavior by a small to medium amount on average.", "status": "contested", "note": "A reanalysis in the same journal (Maier et al., 2022) found that after correcting for publication bias there was little evidence of any average effect. Some nudges, defaults above all, clearly work. Many others may not.", "source": "Mertens, S., Herberz, M., Hahnel, U. J. J., & Brosch, T. (2022). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences."}
+  ],
+  "people": [
+    {"name": "Walter Dill Scott", "years": "1869-1955", "for": "Wrote the first books applying psychology to advertising."},
+    {"name": "John B. Watson", "years": "1878-1958", "for": "Left academic behaviorism for a career in advertising and brought experimental methods with him."},
+    {"name": "George Katona", "years": "1901-1981", "for": "Founded the study of consumer sentiment and economic psychology."},
+    {"name": "Ernest Dichter", "years": "1907-1991", "for": "Pioneered motivation research and the in-depth consumer interview."},
+    {"name": "Daniel Kahneman", "years": "1934-2024", "for": "Developed prospect theory with Amos Tversky and mapped systematic biases in judgment."},
+    {"name": "Amos Tversky", "years": "1937-1996", "for": "Co-author of the work on heuristics, biases and prospect theory."},
+    {"name": "Richard Thaler", "years": "born 1945", "for": "Developed mental accounting and, with Cass Sunstein, the idea of the nudge."},
+    {"name": "Robert Cialdini", "years": "born 1945", "for": "Identified the principles of persuasion used in sales and compliance."}
+  ],
+  "methods": [
+    "Choice experiments in the laboratory",
+    "Field experiments in shops and online",
+    "Surveys and consumer panels",
+    "In-depth interviews and focus groups",
+    "Analysis of purchase records",
+    "Eye tracking",
+    "Meta-analysis with correction for publication bias"
+  ],
+  "use": [
+    {"title": "Set the price in your head first", "text": "Before looking at a price tag or hearing an offer, a buyer can decide what the item is worth to them. Crossed-out prices and premium versions placed alongside exist to set an anchor. A number chosen beforehand weakens the pull."},
+    {"title": "Add a delay", "text": "The urge to buy is strongest at the moment of seeing the thing. Leaving an item in the basket for a day, or keeping a list of wants that is reviewed once a week, lets the urge settle. What still seems worth buying after the wait usually is."},
+    {"title": "Make the defaults work for you", "text": "What happens automatically tends to keep happening. A standing transfer to savings on payday, subscriptions set to end unless renewed, and notifications from shopping apps turned off are all defaults a person can set once."},
+    {"title": "Notice the lever", "text": "Countdown timers, messages that only two are left and notices that several people are viewing an item are built to hurry a decision. Naming the lever, such as scarcity or social proof, makes it easier to ask whether the thing itself is wanted."}
+  ],
+  "related": {
+    "struggles": ["envy-and-comparison", "habits-and-cravings"],
+    "practices": ["urge-surfing", "if-then-plans", "values-compass"],
+    "therapies": [],
+    "grow": ["values-and-meaning", "habits", "gratitude-and-savoring"]
+  },
+  "reading": [
+    "Kahneman, D. (2011). Thinking, fast and slow. Farrar, Straus and Giroux.",
+    "Cialdini, R. B. (1984). Influence: The psychology of persuasion. William Morrow.",
+    "Thaler, R. H., & Sunstein, C. R. (2008). Nudge: Improving decisions about health, wealth, and happiness. Yale University Press.",
+    "Thaler, R. H. (2015). Misbehaving: The making of behavioral economics. W. W. Norton."
+  ]
+}

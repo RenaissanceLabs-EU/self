@@ -1,0 +1,50 @@
+{
+  "slug": "burnout",
+  "title": "Burnout",
+  "line": "You have been running on empty for so long that rest no longer fills you back up.",
+  "feels": [
+    "Tiredness that a weekend or a holiday does not fix",
+    "Dreading work you used to care about",
+    "Growing cold or cynical toward colleagues, clients or patients",
+    "Working longer hours and getting less done",
+    "Forgetting things and losing your thread in the middle of a task",
+    "Having nothing left for the people at home in the evening"
+  ],
+  "sense": [
+    "Burnout is what happens when demands stay higher than recovery for a long time. Stress on its own is manageable: the body gears up, the task ends, the body comes back down. The damage comes when the coming down never happens. Christina Maslach, who has studied burnout for decades, describes three parts: exhaustion, a growing distance or cynicism toward the work, and a sense that you are no longer effective.",
+    "The cynicism makes sense as protection. When you have nothing left to give, caring less is a way of spending less. Pulling back from clients, colleagues or the mission of the job lowers the emotional cost of each day. It works for a while, and it also drains the meaning that made the work bearable, so the job costs more and gives back less.",
+    "Maslach and Michael Leiter found that burnout grows from a mismatch between a person and the job in six areas: workload, control, reward, community, fairness and values. This matters because it places much of the cause in the situation. Burnout is most common among people who care and try hard, and changing the conditions often does more than trying to become tougher."
+  ],
+  "loop": [
+    {"label": "Too much for too long", "text": "Demands stay above what you can recover from, week after week.", "practice": "problem-solving"},
+    {"label": "Exhaustion", "text": "Your energy runs down and tasks that used to be easy start to take effort.", "practice": null},
+    {"label": "Cutting recovery", "text": "To keep up, you work evenings and give up exercise and time with friends.", "practice": "activity-plan"},
+    {"label": "Distance", "text": "You stop caring as a way to save energy, and the work loses its meaning.", "practice": "values-compass"},
+    {"label": "Falling behind", "text": "You get less done, feel you are failing, and push harder on an empty tank.", "practice": "self-compassion-break"}
+  ],
+  "helps": [
+    {"title": "Find the biggest mismatch", "text": "Go through the six areas: workload, control, reward, community, fairness, values. Mark the one that costs you most. Then write down one change you could ask for or make this month, however small.", "practice": "problem-solving"},
+    {"title": "Protect time that is fully off", "text": "Research by Sabine Sonnentag shows that mentally switching off from work in free time predicts recovery. Pick an hour this evening with no email and no work talk, and fill it with something that absorbs you.", "practice": "activity-plan"},
+    {"title": "Put sleep first", "text": "Keep a regular time for getting up and stop work at least an hour before bed. Sleep is where most recovery happens, and it is usually the first thing given up.", "practice": null},
+    {"title": "Tell someone how bad it is", "text": "Say it out loud to one person you trust, in plain terms. If you can, also tell your manager or occupational health service. People hide burnout for a long time, and help rarely starts before someone knows.", "practice": "reaching-out"},
+    {"title": "Check what you still care about", "text": "Burnout blurs the line between being tired of the job and being tired in the job. Spend ten minutes on what matters to you in work and outside it. The answer helps you decide whether to repair this job or plan a way out.", "practice": "values-compass"}
+  ],
+  "someone": [
+    "Take it seriously and do not suggest they just need a holiday. Ask what is weighing most and listen. Practical help counts for a lot: take over a chore, cook, handle one piece of paperwork. Encourage them to see a doctor, and offer to go with them.",
+    "Expect them to have less to give for a while, and try not to read their flatness as a lack of love. Recovery from severe burnout usually takes months, with good and bad weeks along the way."
+  ],
+  "more_help": [
+    "See a doctor if exhaustion lasts for weeks despite rest, if your memory and concentration are slipping, or if you feel hopeless. Burnout overlaps with depression and with physical conditions such as thyroid disease or anemia, and these need to be checked. Burnout is classed as an occupational phenomenon and not as a medical diagnosis in the international classification of diseases, though some countries have their own diagnoses for stress-related exhaustion.",
+    "Cognitive behavioral therapy and acceptance and commitment therapy can help with recovery habits, sleep and the pull to overwork. The research suggests that individual treatment works best when it is combined with changes at work, such as reduced load or more control, so it is worth involving your employer or occupational health service."
+  ],
+  "therapies": ["cbt", "act"],
+  "grow": ["body-basics", "values-and-meaning", "self-compassion"],
+  "areas": ["3600", "3200"],
+  "film": "burnout",
+  "sources": [
+    "Maslach, C., Schaufeli, W. B., & Leiter, M. P. (2001). Job burnout. Annual Review of Psychology.",
+    "Maslach, C., & Leiter, M. P. (2016). Understanding the burnout experience: Recent research and its implications for psychiatry. World Psychiatry.",
+    "Demerouti, E., Bakker, A. B., Nachreiner, F., & Schaufeli, W. B. (2001). The job demands-resources model of burnout. Journal of Applied Psychology.",
+    "Sonnentag, S., & Fritz, C. (2015). Recovery from job stress: The stressor-detachment model as an integrative framework. Journal of Organizational Behavior."
+  ]
+}

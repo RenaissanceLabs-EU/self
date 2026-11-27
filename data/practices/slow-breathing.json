@@ -1,0 +1,33 @@
+{
+  "slug": "slow-breathing",
+  "title": "Slow breathing",
+  "minutes": 5,
+  "kind": "body",
+  "line": "Breathe in for four counts and out for six for a few minutes, to slow your body down when it is running fast.",
+  "why": [
+    "When you are tense, your breathing gets quick and sits high in the chest. Your heart speeds up and your thoughts follow. You can't order your heart to slow down, but breathing is one part of the stress response you can steer on purpose. That makes it a good place to start when everything else feels out of reach.",
+    "Your heart rate rises a little each time you breathe in and falls each time you breathe out. A longer out-breath gives the slowing side more room. Breathing at around six breaths a minute also increases the natural swing in heart rate, which is linked to activity in the vagus nerve, the main nerve of the body's resting system. Most people feel a mild settling within a few minutes."
+  ],
+  "steps": [
+    "Sit or lie so that your belly can move. Let your shoulders drop.",
+    "Breathe in through your nose for a slow count of four. Keep the breath gentle, about the size of a normal breath.",
+    "Breathe out through your nose or lightly pursed lips for a count of six.",
+    "Keep going for five minutes. When your mind wanders, pick up the count again.",
+    "Afterwards, let your breathing find its own pace and notice how your body feels."
+  ],
+  "tips": [
+    "If you feel dizzy or tingly, you are breathing too deeply. Take smaller breaths and keep the slow pace.",
+    "If four and six feels like a strain, try three and five. The longer out-breath matters more than the exact numbers.",
+    "Watching the breath makes some people more anxious. If that happens, keep your eyes open and count on your fingers, and stop if it keeps getting worse.",
+    "Practice once a day when you are fairly calm. It is easier to use in a hard moment when your body already knows it."
+  ],
+  "evidence": "Reviews of controlled studies find that slow breathing at around six breaths a minute raises heart rate variability and lowers self-reported stress and anxiety in the short term. A 2023 meta-analysis of breathwork trials found small to medium reductions in stress, with many of the studies at some risk of bias. It is a way to calm down in the moment, and there is little evidence that it treats an anxiety disorder when used alone.",
+  "struggles": ["anxiety-and-worry", "panic", "anger", "sleep", "burnout"],
+  "therapies": ["cbt", "dbt"],
+  "sources": [
+    "Zaccaro, A., Piarulli, A., Laurino, M., Garbella, E., Menicucci, D., Neri, B., & Gemignani, A. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience.",
+    "Lehrer, P. M., & Gevirtz, R. (2014). Heart rate variability biofeedback: How and why does it work? Frontiers in Psychology.",
+    "Fincham, G. W., Strauss, C., Montero-Marin, J., & Cavanagh, K. (2023). Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials. Scientific Reports."
+  ],
+  "widget": {"type": "breath", "inhale": 4, "hold": 0, "exhale": 6, "hold2": 0, "minutes": 5}
+}

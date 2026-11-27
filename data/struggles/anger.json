@@ -1,0 +1,53 @@
+{
+  "slug": "anger",
+  "title": "Anger",
+  "line": "It rises fast, you say or do something sharp, and afterwards you wish you could take it back.",
+  "feels": [
+    "Heat in your face and chest, a tight jaw, clenched hands",
+    "A flash of certainty that the other person is wrong or did it on purpose",
+    "Words coming out before you have chosen them",
+    "Going over the incident for hours and building your case",
+    "Small things setting you off when you are tired or stretched",
+    "Guilt or shame once it has passed",
+    "People around you becoming careful about what they say"
+  ],
+  "sense": [
+    "Anger is the emotion that responds to a blocked goal, a crossed boundary or unfair treatment. It raises heart rate and tenses the muscles, and it gives you the energy to push back. Without it you would have trouble defending yourself or the people you care about. Feeling angry is healthy. The harm comes from what you do while it is at full strength, or from anger that fires too often.",
+    "Whether anger fires depends on how you read the situation. Cognitive models, such as those of Raymond Novaco and Jerry Deffenbacher, show that the reading \"they did that on purpose\" or \"they should know better\" produces far more anger than the same event read as an accident. Your state matters as well. Poor sleep, hunger, pain, alcohol and a day of built-up stress all lower the threshold.",
+    "Anger often sits on top of something more exposed, such as hurt, fear or shame. It can feel stronger and safer than those feelings, so the mind moves to it quickly. Exploding also works in the short run: people back off and the tension drops. That reward is why the pattern repeats, even as it costs you trust at home and at work."
+  ],
+  "loop": [
+    {"label": "Trigger", "text": "Someone cuts you off, criticizes you or ignores what you asked for.", "practice": null},
+    {"label": "Hot reading", "text": "Your mind decides it was deliberate, disrespectful or unfair.", "practice": "thought-record"},
+    {"label": "Body surge", "text": "Your heart speeds up and your muscles tense, and clear thinking gets harder.", "practice": "slow-breathing"},
+    {"label": "Lashing out or stewing", "text": "You snap, slam something or go silent and replay it.", "practice": "opposite-action"},
+    {"label": "Aftermath", "text": "The other person gets defensive or distant, you feel guilty, and the next spark finds you already tense.", "practice": "name-the-feeling"}
+  ],
+  "helps": [
+    {"title": "Learn your early signs", "text": "Think back to the last time and find the first signal in your body, such as heat in your face or a tight jaw. Catching anger at a three out of ten gives you choices that are gone at an eight.", "practice": "name-the-feeling"},
+    {"title": "Take a real break", "text": "When you notice the signs, say that you need twenty minutes and that you will come back to it. Then leave the room and do something that brings your body down, such as walking or slow breathing with a long out-breath. Going over your arguments during the break keeps the anger up.", "practice": "slow-breathing"},
+    {"title": "Check the reading", "text": "Write down what happened as a camera would have recorded it, then the meaning you gave it. Come up with two other explanations for the other person's behavior. You do not have to believe them. Having them weakens the certainty.", "practice": "thought-record"},
+    {"title": "Skip the venting", "text": "Hitting a pillow or ranting feels like release, but experiments by Brad Bushman and others found that venting tends to keep anger going or increase it. Things that lower arousal work better.", "practice": null},
+    {"title": "Act gently on purpose", "text": "When anger is out of proportion or acting on it would do harm, do the opposite of the urge. Lower your voice, relax your hands, step back a little. Changing the action changes the feeling over a few minutes.", "practice": "opposite-action"},
+    {"title": "Say what is under it", "text": "Once you are calm, find the hurt, fear or need below the anger and say that in one sentence starting with \"I\". For example: \"I felt brushed aside when the plan changed without me.\" People can hear this far more easily than an accusation.", "practice": "name-the-feeling"}
+  ],
+  "someone": [
+    "Do not try to reason with someone at the peak of anger, and do not match their volume. Say you want to talk when things are calmer, and step away. Bring it up later, at a quiet time, and describe the effect on you in specific terms.",
+    "Your safety comes first. If you are afraid of the person, if they threaten you, break things or hurt you, this is no longer about helping them with anger. Talk to someone you trust or contact a domestic violence service, and call emergency services if you are in danger."
+  ],
+  "more_help": [
+    "See a professional if your anger has led to violence or threats, if it is damaging your relationships or your job, if people close to you are afraid of you, or if you often feel out of control. Sudden changes in irritability can also come with depression, trauma, sleep problems, heavy alcohol use or a medical condition, so a check with a doctor is worthwhile.",
+    "Cognitive behavioral treatment for anger has good evidence. It combines calming the body, working on the hot readings and practicing new ways to handle conflict. Dialectical behavior therapy teaches skills for intense emotions and is useful when anger is part of wider emotional swings. When anger shows up mostly in one relationship, couple or family therapy can address the pattern between you."
+  ],
+  "therapies": ["cbt", "dbt", "family-and-systemic-therapy", "emotionally-focused-therapy"],
+  "grow": ["emotional-skill", "secure-relationships", "body-basics"],
+  "areas": ["3200", "3300", "2500"],
+  "film": "emotion-regulation",
+  "sources": [
+    "Novaco, R. W. (1975). Anger control: The development and evaluation of an experimental treatment. Lexington Books.",
+    "Deffenbacher, J. L. (2011). Cognitive-behavioral conceptualization and treatment of anger. Cognitive and Behavioral Practice.",
+    "Bushman, B. J. (2002). Does venting anger feed or extinguish the flame? Catharsis, rumination, distraction, anger, and aggressive responding. Personality and Social Psychology Bulletin.",
+    "Linehan, M. M. (2015). DBT skills training manual (2nd ed.). Guilford Press.",
+    "Gross, J. J. (1998). The emerging field of emotion regulation: An integrative review. Review of General Psychology."
+  ]
+}

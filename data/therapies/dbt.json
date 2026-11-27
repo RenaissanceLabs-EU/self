@@ -1,0 +1,43 @@
+{
+  "slug": "dbt",
+  "name": "Dialectical behavior therapy",
+  "abbr": "DBT",
+  "line": "People with very intense emotions need both full acceptance as they are and concrete skills for changing what they do.",
+  "idea": [
+    "DBT was built for people whose emotions come on fast, hit hard and take a long time to settle. Its theory is that some people are born more emotionally sensitive, and that many of them grew up being told their feelings were wrong, exaggerated or unwelcome. They never got taught how to name a feeling, ride it out or ask for what they need. Self-harm, suicidal behavior, binges and explosive arguments then become ways of stopping pain that feels unbearable. They work for a moment and wreck things afterward.",
+    "The word dialectical refers to holding two things at once. The person is doing the best they can, and they need to do things differently. Earlier behavior therapies pushed only for change, and many clients felt blamed and left. DBT has the therapist validate what makes sense in the person's reactions while teaching new behavior.",
+    "The stated goal is a life the person experiences as worth living. Treatment follows an order: first behavior that threatens life, then behavior that threatens the therapy, then problems that damage quality of life."
+  ],
+  "room": [
+    "Standard DBT has four parts running together: weekly individual therapy, a weekly skills group, phone coaching between sessions, and a consultation team where the therapists support each other.",
+    "The skills group runs like a class of about two hours. It covers mindfulness, getting through a crisis without making it worse, understanding and regulating emotions, and asking for things or saying no while keeping relationships and self-respect.",
+    "The client fills in a daily diary card tracking urges, emotions, and skills used. Each individual session begins by reading it.",
+    "When a harmful behavior has occurred, therapist and client go through it link by link, from the trigger to the consequences, and find the points where a skill could have changed the outcome.",
+    "Phone coaching gives brief help with using a skill in the moment, before a crisis behavior happens.",
+    "The therapist is warm and direct, and openly discusses anything that is getting in the way of the therapy, including on the therapist's side."
+  ],
+  "for": [
+    "Borderline personality disorder",
+    "Repeated self-harm and suicidal behavior",
+    "Severe difficulty regulating emotions",
+    "Binge eating and bulimia, in adapted forms",
+    "Substance use alongside emotional instability",
+    "Adolescents who self-harm, with family involved"
+  ],
+  "evidence": [
+    "DBT is the most studied treatment for borderline personality disorder. Randomized trials, beginning with Linehan's in 1991, show that it reduces self-harm, suicide attempts and hospital admissions. A 2020 Cochrane review of therapies for borderline personality disorder found benefit for DBT, while rating the overall certainty of the evidence as low to moderate.",
+    "Other structured treatments for the same problems, such as mentalization-based treatment and schema therapy, also help, and direct comparisons have not shown a clear winner. Skills groups on their own are widely offered for other problems. That use rests on fewer and smaller studies."
+  ],
+  "length": "The standard program lasts about a year; shorter programs of around six months and skills-only groups are also offered.",
+  "origins": "Marsha Linehan developed DBT at the University of Washington in the 1980s and published the treatment manual in 1993.",
+  "struggles": ["anger", "shame-and-self-criticism", "relationships-and-attachment", "habits-and-cravings", "trauma"],
+  "practices": ["opposite-action", "name-the-feeling", "urge-surfing", "slow-breathing", "grounding-54321", "breathing-space"],
+  "areas": ["3300", "3200"],
+  "sources": [
+    "Linehan, M. M. (1993). Cognitive-Behavioral Treatment of Borderline Personality Disorder. Guilford Press.",
+    "Linehan, M. M., Armstrong, H. E., Suarez, A., Allmon, D., & Heard, H. L. (1991). Cognitive-behavioral treatment of chronically parasuicidal borderline patients. Archives of General Psychiatry.",
+    "Linehan, M. M., Comtois, K. A., Murray, A. M., et al. (2006). Two-year randomized controlled trial and follow-up of dialectical behavior therapy vs therapy by experts for suicidal behaviors and borderline personality disorder. Archives of General Psychiatry.",
+    "Storebø, O. J., Stoffers-Winterling, J. M., Völlm, B. A., et al. (2020). Psychological therapies for people with borderline personality disorder. Cochrane Database of Systematic Reviews.",
+    "Linehan, M. M. (2015). DBT Skills Training Manual (2nd ed.). Guilford Press."
+  ]
+}

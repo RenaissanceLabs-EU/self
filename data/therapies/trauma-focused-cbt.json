@@ -1,0 +1,42 @@
+{
+  "slug": "trauma-focused-cbt",
+  "name": "Trauma-focused cognitive behavioral therapy",
+  "abbr": "TF-CBT",
+  "line": "Going back to the trauma memory in a safe setting, and rethinking what it has come to mean, lets it settle into the past.",
+  "idea": [
+    "After a trauma, most people have intrusive memories and feel on edge for a while, and for most this fades. Post-traumatic stress is what happens when it does not. In the cognitive model of Anke Ehlers and David Clark, the person keeps feeling a serious threat in the present even though the event is over. One reason is the memory itself. It was laid down in a state of terror and is poorly connected to its context, so a smell or a sound can set it off with the full force of the original moment.",
+    "The second reason is meaning. The person may have concluded that the world is dangerous everywhere, that they are to blame, or that their reactions show they are permanently damaged. The third is coping that backfires: pushing memories away, avoiding reminders, staying constantly on guard. These bring short-term relief and stop the memory from being updated.",
+    "Trauma-focused CBT is a family of treatments that work on all of these. The best known are prolonged exposure, cognitive processing therapy, cognitive therapy for PTSD, and a version for children that includes their caregivers. They differ in emphasis and share the core: approach the memory, revise the meanings, return to life."
+  ],
+  "room": [
+    "Early sessions explain common reactions to trauma, so that flashbacks and jumpiness are understood as symptoms and stop being read as signs of going mad.",
+    "The person goes through the memory in detail, either by describing it aloud in the present tense or by writing it down. In prolonged exposure the account is recorded and listened to between sessions.",
+    "Therapist and client find the worst moments in the memory and the beliefs attached to them, such as 'I should have stopped it', and examine those beliefs against what was known and possible at the time.",
+    "Avoided places, people and activities are approached step by step in daily life.",
+    "Some versions include a visit to the place where it happened, to take in how the present differs from then.",
+    "Work with children adds coping skills, a gradually built trauma narrative, and sessions with a parent or caregiver."
+  ],
+  "for": [
+    "Post-traumatic stress disorder in adults",
+    "Post-traumatic stress in children and adolescents",
+    "Trauma after assault, accidents, combat, disaster or abuse",
+    "Trauma-related guilt and shame",
+    "Complex PTSD, usually with a longer course of treatment"
+  ],
+  "evidence": [
+    "This is the best-supported group of treatments for post-traumatic stress disorder. Many randomized trials and a Cochrane review show large improvements compared with waiting lists and usual care, and international guidelines recommend it as a first choice alongside EMDR. Treatments that work directly with the trauma memory do better than those that do not.",
+    "The work is demanding. A meaningful minority of people stop before finishing, and some still have symptoms at the end. Results in military veterans have been more modest than in civilians. For people with long histories of repeated trauma, treatment often takes longer and may start with building stability."
+  ],
+  "length": "Usually 8 to 16 weekly sessions of 60 to 90 minutes; longer for repeated or childhood trauma.",
+  "origins": "The main forms were developed from the 1980s onward by Edna Foa (prolonged exposure), Patricia Resick (cognitive processing therapy), Anke Ehlers and David Clark (cognitive therapy for PTSD), and Judith Cohen, Anthony Mannarino and Esther Deblinger (the model for children).",
+  "struggles": ["trauma", "shame-and-self-criticism", "sleep", "anger"],
+  "practices": ["grounding-54321", "fear-ladder", "thought-record", "expressive-writing", "slow-breathing"],
+  "areas": ["3300", "3200"],
+  "sources": [
+    "Ehlers, A., & Clark, D. M. (2000). A cognitive model of posttraumatic stress disorder. Behaviour Research and Therapy.",
+    "Foa, E. B., Hembree, E. A., & Rothbaum, B. O. (2007). Prolonged Exposure Therapy for PTSD: Emotional Processing of Traumatic Experiences, Therapist Guide. Oxford University Press.",
+    "Resick, P. A., Monson, C. M., & Chard, K. M. (2017). Cognitive Processing Therapy for PTSD: A Comprehensive Manual. Guilford Press.",
+    "Cohen, J. A., Mannarino, A. P., & Deblinger, E. (2006). Treating Trauma and Traumatic Grief in Children and Adolescents. Guilford Press.",
+    "Bisson, J. I., Roberts, N. P., Andrew, M., Cooper, R., & Lewis, C. (2013). Psychological therapies for chronic post-traumatic stress disorder (PTSD) in adults. Cochrane Database of Systematic Reviews."
+  ]
+}

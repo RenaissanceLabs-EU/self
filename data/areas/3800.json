@@ -1,0 +1,77 @@
+{
+  "code": "3800",
+  "name": "Military Psychology",
+  "short": "Minds in service and war",
+  "line": "The study of people in military service: how they are selected and trained, how they function under extreme stress, and how they recover afterward.",
+  "summary": [
+    "Military psychology applies the whole of psychology to one setting. It studies how recruits are selected and assigned, how people learn to work under fear and exhaustion, what holds a unit together, and what war does to those who fight it. It also covers life around service: long separations, the strain on families and the return to civilian life once service ends.",
+    "Much of applied psychology grew out of military needs. Group ability testing began with the screening of American recruits in the First World War. Human factors research grew from the study of pilot errors in the Second. The modern understanding of trauma owes a great deal to the observation of soldiers, from shell shock to the definition of PTSD after the Vietnam War. Current methods include surveys of large cohorts before and after deployment, clinical trials of treatments, and studies of training.",
+    "The area matters beyond the armed forces. What has been learned about acute stress, resilience and recovery applies to police, firefighters, medical staff and survivors of disaster. The field also carries ethical weight. Psychologists serve both the individual and the organization, and those interests can conflict. The history includes misuse, among them biased interpretations of early test data and the involvement of psychologists in coercive interrogation, and the profession has had to draw firmer lines."
+  ],
+  "questions": [
+    "Who copes well with combat and who develops lasting problems, and can this be predicted?",
+    "Can resilience be trained before exposure to extreme stress?",
+    "What keeps a unit functioning under fire?",
+    "How should the moral pain of having done or witnessed harm be understood and treated?",
+    "Why do many service members with problems avoid seeking help, and what lowers that barrier?",
+    "How can a psychologist serve both the individual soldier and the organization without betraying either?"
+  ],
+  "ideas": [
+    {"name": "Selection and classification", "text": "Armed forces must sort very large numbers of people into roles quickly. Group-administered ability and aptitude tests were developed for this purpose and later spread to schools and employers. Modern batteries are used to estimate who is likely to complete training in which specialty."},
+    {"name": "Combat stress reaction", "text": "Under sustained danger and sleep loss, some soldiers become unable to function: frozen, shaking, confused or numb. In the First World War this was called shell shock. Armies learned to treat it close to the front with rest, food and the clear expectation of return to the unit. This approach keeps people in service, though evidence that it prevents later disorder is weak."},
+    {"name": "Post-traumatic stress disorder", "text": "PTSD entered the diagnostic manual in 1980, largely through work with Vietnam veterans. It involves intrusive memories, avoidance of reminders, negative changes in mood and beliefs, and a body that stays on alert. Most people exposed to combat do not develop it. For those who do, trauma-focused psychological therapies are the best-supported treatments."},
+    {"name": "Moral injury", "text": "Moral injury refers to lasting distress after doing, failing to prevent or witnessing acts that violate one's own deep moral beliefs. Its leading feelings are guilt, shame and a sense of betrayal, where PTSD is organized around fear. The concept is recent and its definition and measurement are still being settled."},
+    {"name": "Unit cohesion", "text": "Cohesion is the bond among members of a small unit and their shared commitment to its task. Soldiers in many wars have said they kept going for the people beside them. Researchers distinguish social cohesion, the liking among members, from task cohesion, the shared commitment to the job. Task cohesion is the more closely linked to performance."},
+    {"name": "Training under stress", "text": "Skills learned in calm conditions can fall apart under fear and noise. Military training therefore adds realistic stress in stages, so that the skill is practiced in the state in which it will be needed. The same principle, gradual exposure to pressure while performing, is used in medicine, aviation and emergency services."},
+    {"name": "Resilience", "text": "Resilience means keeping reasonably stable functioning during and after adversity. Studies that follow troops through deployment find it to be the most common outcome. Whether resilience can be raised by training programs given in advance is much less certain than is often claimed."},
+    {"name": "Stigma and barriers to care", "text": "Service members who screen positive for a mental health problem often do not seek help. They fear being seen as weak, losing the trust of their unit or harming their career. Efforts to reduce the barrier include placing mental health staff inside units and routine screening after deployment."},
+    {"name": "Reintegration", "text": "Coming home requires a second adjustment. Habits that protect a person in a war zone, such as constant vigilance and tight emotional control, can cause trouble in a family. Most veterans adjust over months. Difficulties with sleep, anger and closeness are common along the way."}
+  ],
+  "findings": [
+    {"claim": "Combat deployment raises rates of mental health problems, and most who are affected do not seek care", "detail": "US Army and Marine units were surveyed before or after deployment to Iraq or Afghanistan. Roughly one in six of those returning from Iraq screened positive for depression, anxiety or PTSD. Fewer than half of them sought help, and many cited fear of stigma.", "status": "robust", "source": "Hoge, C. W., Castro, C. A., Messer, S. C., McGurk, D., Cotting, D. I., & Koffman, R. L. (2004). Combat duty in Iraq and Afghanistan, mental health problems, and barriers to care. New England Journal of Medicine."},
+    {"claim": "Most deployed service members remain resilient", "detail": "A large cohort of US service members completed symptom measures before and after deployment. The great majority showed consistently low levels of post-traumatic stress across the whole period. Smaller groups showed worsening, recovery or chronic symptoms.", "status": "robust", "note": "Stable low symptoms are the most common course in studies of many kinds of potentially traumatic events.", "source": "Bonanno, G. A., Mancini, A. D., Horton, J. L., Powell, T. M., LeardMann, C. A., Boyko, E. J., et al. (2012). Trajectories of trauma symptoms and resilience in deployed U.S. military service members: Prospective cohort study. British Journal of Psychiatry."},
+    {"claim": "Trauma-focused therapies help military PTSD, with more modest results than in civilians", "detail": "A review of randomized trials in military and veteran populations found that cognitive processing therapy and prolonged exposure produced meaningful improvement for many patients. A majority still met the criteria for PTSD after treatment, and dropout was considerable.", "status": "robust", "source": "Steenkamp, M. M., Litz, B. T., Hoge, C. W., & Marmar, C. R. (2015). Psychotherapy for military-related PTSD: A review of randomized clinical trials. JAMA."},
+    {"claim": "Soldiers fight mainly out of loyalty to their immediate comrades", "detail": "From interviews with captured German soldiers in the Second World War, Shils and Janowitz concluded that units held together as long as the small group met the soldier's basic needs for affection, esteem and leadership. Political belief seemed to play a minor part.", "status": "mixed", "note": "Small-group bonds matter in many armies. Later historians, notably Omer Bartov, showed that ideology was far more important in the German army than this account allowed.", "source": "Shils, E. A., & Janowitz, M. (1948). Cohesion and disintegration in the Wehrmacht in World War II. Public Opinion Quarterly."},
+    {"claim": "Most infantrymen in combat do not fire their weapons", "detail": "S. L. A. Marshall claimed, on the basis of interviews with American infantry companies after action in the Second World War, that only about a quarter of riflemen at most fired at the enemy. The claim shaped military training for decades and is still widely quoted.", "status": "contested", "note": "The historian Roger Spiller (1988) found no evidence in Marshall's notes or his colleagues' recollections that the interviews gathered such data. The figure is now regarded as unsupported.", "source": "Marshall, S. L. A. (1947). Men against fire: The problem of battle command in future war. William Morrow."},
+    {"claim": "The Army mental tests of 1917-1918 measured inborn intelligence", "detail": "Psychologists led by Robert Yerkes tested about 1.75 million recruits with the Army Alpha and Beta tests. This showed that group testing on a mass scale was possible. The results were then used to rank national and racial groups by supposed native ability.", "status": "contested", "note": "Scores closely tracked schooling, familiarity with English and years lived in the United States. The hereditarian reading is discredited, and it was used to support restrictive immigration law.", "source": "Yerkes, R. M. (Ed.) (1921). Psychological examining in the United States Army. Memoirs of the National Academy of Sciences."},
+    {"claim": "Resilience training for all soldiers prevents mental health problems", "detail": "From 2009 the US Army gave more than a million soldiers resilience training based on positive psychology, under the name Comprehensive Soldier Fitness. Its designers presented it as a way to prevent PTSD and depression across the force.", "status": "contested", "note": "The program was rolled out without a prior controlled trial. Independent reviewers (Steenkamp, Nash and Litz, 2013) found no good evidence that it prevents PTSD.", "source": "Cornum, R., Matthews, M. D., & Seligman, M. E. P. (2011). Comprehensive Soldier Fitness: Building resilience in a challenging institutional context. American Psychologist."},
+    {"claim": "Acts that violate one's own moral code can cause a distinct, lasting injury", "detail": "Litz and colleagues reviewed evidence that taking part in or witnessing acts such as the killing of civilians is linked to guilt, shame, withdrawal and self-harm that standard fear-based models of PTSD do not fully explain. They proposed a working definition and a treatment approach.", "status": "mixed", "note": "The clinical picture is widely recognized. Agreement on definition, measurement and treatment is still developing.", "source": "Litz, B. T., Stein, N., Delaney, E., Lebowitz, L., Nash, W. P., Silva, C., & Maguen, S. (2009). Moral injury and moral repair in war veterans: A preliminary model and intervention strategy. Clinical Psychology Review."}
+  ],
+  "people": [
+    {"name": "W. H. R. Rivers", "years": "1864-1922", "for": "Treated shell-shocked officers at Craiglockhart with a humane talking approach."},
+    {"name": "Charles Myers", "years": "1873-1946", "for": "Brought the term shell shock into the medical literature and organized treatment near the front."},
+    {"name": "Robert Yerkes", "years": "1876-1956", "for": "Led the mass testing of US Army recruits in the First World War."},
+    {"name": "Abram Kardiner", "years": "1891-1981", "for": "Described the lasting effects of combat in The Traumatic Neuroses of War."},
+    {"name": "Samuel Stouffer", "years": "1900-1960", "for": "Directed the large survey program behind The American Soldier."},
+    {"name": "John Flanagan", "years": "1906-1996", "for": "Led aircrew selection research and devised the critical incident technique."},
+    {"name": "Charles Hoge", "years": "contemporary", "for": "Led large studies of mental health and barriers to care after deployment to Iraq and Afghanistan."},
+    {"name": "Brett Litz", "years": "contemporary", "for": "Developed the modern concept of moral injury."}
+  ],
+  "methods": [
+    "Aptitude and selection testing",
+    "Surveys of cohorts before and after deployment",
+    "Randomized trials of treatments for PTSD",
+    "Studies of performance in realistic training",
+    "Interviews with service members and veterans",
+    "Analysis of health and personnel records"
+  ],
+  "use": [
+    {"title": "Expect a reaction, and expect it to ease", "text": "After a frightening or horrifying event, poor sleep, jumpiness and intrusive memories are common in the first weeks and usually fade. Rest, routine and contact with trusted people support that process. Symptoms that persist for more than a month or disrupt daily life are a reason to seek trauma-focused help, which works for many people."},
+    {"title": "Stay close to your people", "text": "The strongest protection found in studies of people under extreme stress is the support of those around them. After a hard period, time with people who went through the same thing or who simply know you well is worth arranging on purpose."},
+    {"title": "Rehearse in realistic conditions", "text": "A skill that must work under pressure should be practiced under some pressure. Practicing with a time limit, an audience or background noise prepares the skill for the moment it is needed. This applies to first aid and public speaking as much as to soldiering."},
+    {"title": "Speak about what weighs on the conscience", "text": "Guilt and shame about something done or left undone tend to grow in silence. Telling the story to one person who can hear it without flinching, such as a trusted friend, a chaplain or a therapist, is often the first step toward living with it."}
+  ],
+  "related": {
+    "struggles": ["trauma", "sleep", "anger", "shame-and-self-criticism"],
+    "practices": ["grounding-54321", "slow-breathing", "reaching-out"],
+    "therapies": ["trauma-focused-cbt", "exposure-therapy", "emdr"],
+    "grow": ["courage"]
+  },
+  "reading": [
+    "Stouffer, S. A., Lumsdaine, A. A., Lumsdaine, M. H., Williams, R. M., Smith, M. B., Janis, I. L., Star, S. A., & Cottrell, L. S. (1949). The American soldier: Combat and its aftermath. Princeton University Press.",
+    "Shephard, B. (2001). A war of nerves: Soldiers and psychiatrists in the twentieth century. Harvard University Press.",
+    "Shay, J. (1994). Achilles in Vietnam: Combat trauma and the undoing of character. Atheneum.",
+    "Laurence, J. H., & Matthews, M. D. (Eds.) (2012). The Oxford handbook of military psychology. Oxford University Press.",
+    "Kennedy, C. H., & Zillmer, E. A. (Eds.) (2012). Military psychology: Clinical and operational applications (2nd ed.). Guilford Press."
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "code": "4200",
+  "name": "Forensic Psychology & Legal Issues",
+  "short": "Psychology in the legal system",
+  "line": "The study of psychology in the legal system: witnesses and memory, interrogation and confession, assessment for the courts, and the treatment of offenders.",
+  "summary": [
+    "Forensic psychology studies the points at which human behavior meets the law. A witness picks a face from a lineup. A suspect confesses after hours of questioning. A judge has to decide whether a defendant understands the trial, and a parole board whether a prisoner is likely to offend again. Each decision rests on assumptions about memory, judgment and behavior that psychology can test.",
+    "The research side uses experiments, often with staged events, to study how memory for a crime is formed and distorted, how lineups and interviews should be run, and how juries reach verdicts. Records of wrongful convictions later overturned by DNA evidence provide real-world checks. The clinical side involves assessing individuals for the courts and treating offenders. Long-term follow-up studies show which assessment tools and programs are linked to lower reoffending.",
+    "The area matters because mistakes in the legal system are costly, and many of them are psychological in origin. Mistaken eyewitness identification and false confession are leading contributors to convictions of innocent people. Research has led to concrete reforms, such as lineups run by someone who does not know who the suspect is, and the recording of interrogations. The field also tests cherished beliefs, for example that liars can be spotted by their manner or that frightening young offenders will set them straight."
+  ],
+  "questions": [
+    "Under what conditions can an eyewitness's memory be relied on?",
+    "Why do innocent people confess, and how can interviews be run to prevent it?",
+    "How accurately can future violence or reoffending be predicted for an individual?",
+    "Which programs reduce reoffending, and which make it worse?",
+    "How do jurors turn complicated evidence into a verdict?",
+    "How should the law treat defendants whose mental state impairs their understanding or control?"
+  ],
+  "ideas": [
+    {"name": "Reconstructive memory", "text": "Memory works by rebuilding an event each time it is recalled, and it draws on later information as well as on the original experience. Leading questions, conversations with other witnesses and news reports can all be absorbed into the memory. The person usually cannot tell which parts were added. Sincerity is therefore no assurance of accuracy."},
+    {"name": "Lineup procedure", "text": "How a lineup is run affects how often an innocent person is picked. Recommended safeguards include an administrator who does not know which person is the suspect, a warning that the culprit may not be present, fillers who match the witness's description, and a record of the witness's confidence at the first identification. These steps come from decades of experiments."},
+    {"name": "False confession", "text": "Innocent people sometimes confess. Some do it to escape an unbearable interrogation, expecting that the truth will come out later. Others come to believe, under pressure and presented with false evidence, that they may have done it. Young people and people with intellectual disability or mental illness are at higher risk. Jurors find confessions very hard to discount."},
+    {"name": "Investigative interviewing", "text": "Accusatorial interrogation presumes guilt and uses pressure to obtain a confession. Information-gathering approaches, such as the PEACE model used in the United Kingdom, rely on open questions and rapport and aim at a full account. Research suggests the second kind yields more accurate information with fewer false confessions. The cognitive interview applies similar principles to help cooperative witnesses remember more."},
+    {"name": "Detecting deception", "text": "No reliable behavioral sign of lying has been found. Gaze aversion and fidgeting, the cues most people believe in, have little or no relation to deception. The polygraph measures bodily arousal, which has many causes besides lying, and scientific reviews have judged it too error-prone for screening. Checking a statement against evidence works better than watching the speaker."},
+    {"name": "Competence and criminal responsibility", "text": "These are two separate legal questions. Competence to stand trial concerns the present: whether the defendant can understand the proceedings and assist a lawyer. The insanity defense concerns the time of the act: whether a mental disorder prevented the person from knowing what they were doing or that it was wrong. Insanity pleas are rare and seldom succeed."},
+    {"name": "Risk assessment", "text": "Courts and parole boards ask how likely a person is to reoffend or be violent. Unaided clinical judgment does poorly at this. Actuarial tools combine known risk factors by formula, and structured professional judgment guides the assessor through a checklist of factors. Both do better than intuition. Their accuracy for any single individual is still moderate, and their fairness across groups is under scrutiny."},
+    {"name": "Psychopathy", "text": "Psychopathy is a personality pattern marked by shallow emotion, lack of empathy and remorse, manipulativeness and impulsive, antisocial behavior. It is assessed with Robert Hare's Psychopathy Checklist, which is scored from an interview and from records. High scores are linked to a greater likelihood of reoffending. The label carries heavy stigma, and its use in sentencing decisions is debated."},
+    {"name": "Risk, need and responsivity", "text": "This is the leading framework for offender rehabilitation. Intensive programs should go to those at highest risk. They should target the changeable factors that drive offending, such as attitudes that support crime, substance use and antisocial peers. And they should use methods that suit how the person learns, which in practice usually means cognitive-behavioral methods."},
+    {"name": "How juries decide", "text": "The story model holds that jurors assemble the evidence into a narrative of what happened and choose the verdict that best fits their story. Evidence that fits is remembered well, and gaps are filled with assumptions. This helps explain why the order and coherence of a presentation can matter as much as the strength of individual pieces of evidence."}
+  ],
+  "findings": [
+    {"claim": "The wording of a question can alter a witness's memory", "detail": "People watched films of car accidents and were asked how fast the cars were going when they hit or smashed into each other. The word smashed produced higher speed estimates. A week later, those participants were more likely to report having seen broken glass, though there was none.", "status": "robust", "note": "The misinformation effect has been replicated in hundreds of studies.", "source": "Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior."},
+    {"claim": "Whole events that never happened can be planted in memory", "detail": "Adults were given short descriptions of childhood events supplied by relatives, along with one invented event about being lost in a shopping mall. About a quarter of the 24 participants came to remember the invented event, some with added detail.", "status": "robust", "note": "A larger preregistered replication in 2023 (Murphy et al.) found a similar or higher rate. How rich such memories are, and what the result implies for memories of abuse, is still argued over.", "source": "Loftus, E. F., & Pickrell, J. E. (1995). The formation of false memories. Psychiatric Annals."},
+    {"claim": "People detect lies only slightly better than chance", "detail": "A meta-analysis of more than 200 studies, with over 24,000 judges, found an average accuracy of about 54 percent in telling lies from truths, where guessing would give 50. Police officers and other professionals did no better than students.", "status": "robust", "source": "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of deception judgments. Personality and Social Psychology Review."},
+    {"claim": "Innocent people can be led to confess and even to believe in their guilt", "detail": "Students were falsely accused of crashing a computer by pressing a forbidden key. Most signed a confession. When the task was fast-paced and a witness falsely claimed to have seen them do it, many also came to believe they were guilty, and some invented details.", "status": "robust", "note": "The basic result has been replicated in several countries. The laboratory accusation was minor, and real cases confirm that the same processes operate when the stakes are high.", "source": "Kassin, S. M., & Kiechel, K. L. (1996). The social psychology of false confessions: Compliance, internalization, and confabulation. Psychological Science."},
+    {"claim": "An eyewitness's confidence says little about accuracy", "detail": "For decades the standard view was that confidence and accuracy are only weakly related. Wixted and Wells reviewed the evidence and concluded that confidence stated at the first identification, in a properly run lineup, is a strong indicator of accuracy. Confidence expressed later in court, after feedback and rehearsal, is not.", "status": "mixed", "note": "The older blanket claim is now seen as too strong. The revised view depends on good procedures and an immediate record of confidence.", "source": "Wixted, J. T., & Wells, G. L. (2017). The relationship between eyewitness confidence and identification accuracy: A new synthesis. Psychological Science in the Public Interest."},
+    {"claim": "Nothing works in offender rehabilitation", "detail": "Martinson summarized a review of over 200 evaluations of rehabilitation programs and concluded that, with few exceptions, they had no appreciable effect on reoffending. The phrase nothing works shaped criminal justice policy for years.", "status": "contested", "note": "Martinson partly withdrew the conclusion in 1979. Later meta-analyses (Andrews et al., 1990) found that programs matched to offenders' risk and needs do reduce reoffending.", "source": "Martinson, R. (1974). What works? Questions and answers about prison reform. The Public Interest."},
+    {"claim": "Scared Straight programs increase offending", "detail": "These programs take young people at risk into prisons to be confronted by inmates, with the aim of deterring them. A systematic review of randomized trials found that participants went on to offend more than similar young people who received no intervention.", "status": "robust", "note": "The finding is a standard example of a well-meant program that causes harm.", "source": "Petrosino, A., Turpin-Petrosino, C., & Buehler, J. (2003). Scared Straight and other juvenile awareness programs for preventing juvenile delinquency: A systematic review of the randomized experimental evidence. Annals of the American Academy of Political and Social Science."},
+    {"claim": "Ordinary people turn cruel when placed in the role of prison guard", "detail": "In 1971 students were assigned at random to play guards or prisoners in a mock prison at Stanford University. The study was ended after six days when some guards became abusive and some prisoners broke down. It was presented as evidence that the situation a person is placed in can produce cruelty in almost anyone.", "status": "contested", "note": "Archival research (Le Texier, 2019) showed that guards were coached to be harsh and that the study lacked basic controls. A later attempt to repeat it, the BBC Prison Study, produced very different results.", "source": "Haney, C., Banks, C., & Zimbardo, P. (1973). Interpersonal dynamics in a simulated prison. International Journal of Criminology and Penology."}
+  ],
+  "people": [
+    {"name": "Hugo Münsterberg", "years": "1863-1916", "for": "Argued in On the Witness Stand that psychology had much to tell the courts about testimony."},
+    {"name": "Elizabeth Loftus", "years": "born 1944", "for": "Demonstrated the misinformation effect and the creation of false memories."},
+    {"name": "Gary Wells", "years": "contemporary", "for": "Turned eyewitness research into concrete reforms of lineup procedure."},
+    {"name": "Saul Kassin", "years": "contemporary", "for": "Established the scientific study of false confessions."},
+    {"name": "Robert Hare", "years": "born 1934", "for": "Developed the Psychopathy Checklist."},
+    {"name": "John Monahan", "years": "contemporary", "for": "Led research on the assessment of violence risk."},
+    {"name": "Stephen Ceci", "years": "contemporary", "for": "Studied the suggestibility of children as witnesses."},
+    {"name": "Philip Zimbardo", "years": "1933-2024", "for": "Ran the Stanford prison experiment, influential and now heavily criticized."}
+  ],
+  "methods": [
+    "Staged-event experiments on memory",
+    "Lineup experiments with known culprits",
+    "Mock jury studies",
+    "Analysis of wrongful conviction cases",
+    "Forensic clinical assessment",
+    "Follow-up studies of reoffending",
+    "Meta-analysis of rehabilitation programs"
+  ],
+  "use": [
+    {"title": "Write it down before talking about it", "text": "Anyone who witnesses an accident or a crime does well to write down what they saw as soon as possible, before discussing it with others or reading about it. Later conversation and news coverage blend into memory without notice. The early note is the most trustworthy record."},
+    {"title": "Hold vivid memories with some humility", "text": "A memory can feel clear and certain and still be wrong in its details. When two people remember a shared event differently, both may be sincere. This is worth recalling in family disagreements about who said what."},
+    {"title": "Do not judge honesty by nervousness", "text": "Looking away, fidgeting and hesitating are signs of stress and say almost nothing about truthfulness. Honest people are often nervous when doubted. Checking what was said against facts is a better guide than studying the person's manner."},
+    {"title": "Ask open questions", "text": "To learn what someone saw or did, an open invitation such as tell me what happened draws out more accurate information than a string of specific or leading questions. This holds for parents talking with children as much as for investigators. Suggesting an answer in the question risks planting it."}
+  ],
+  "related": {
+    "struggles": ["trauma", "anger"],
+    "practices": [],
+    "therapies": ["cbt"],
+    "grow": ["perspective-and-wisdom"]
+  },
+  "reading": [
+    "Loftus, E. F. (1979). Eyewitness testimony. Harvard University Press.",
+    "Kassin, S. M., Drizin, S. A., Grisso, T., Gudjonsson, G. H., Leo, R. A., & Redlich, A. D. (2010). Police-induced confessions: Risk factors and recommendations. Law and Human Behavior.",
+    "Vrij, A. (2008). Detecting lies and deceit: Pitfalls and opportunities (2nd ed.). Wiley.",
+    "Bonta, J., & Andrews, D. A. (2017). The psychology of criminal conduct (6th ed.). Routledge.",
+    "Melton, G. B., Petrila, J., Poythress, N. G., Slobogin, C., Otto, R. K., Mossman, D., & Condie, L. O. (2018). Psychological evaluations for the courts (4th ed.). Guilford Press."
+  ]
+}

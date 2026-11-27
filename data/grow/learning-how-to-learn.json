@@ -1,0 +1,89 @@
+{
+  "slug": "learning-how-to-learn",
+  "title": "Learning how to learn",
+  "line": "You can learn more in less time by using methods that feel harder while you study and hold better afterward.",
+  "what": [
+    "Most people were never taught how to study. They reread, highlight and cram the night before. These methods feel good, because the material looks familiar on the page. Familiarity is a poor guide to whether you can recall and use something a week later. The methods that work best tend to feel slower and more effortful, which leads many people to drop them.",
+    "Learning how to learn means picking methods by their results. A few principles do most of the work: pull information out of your memory instead of putting it in again, spread practice over time, and work at the edge of what you can do with feedback. They apply to a language, an instrument, a profession or a sport."
+  ],
+  "science": [
+    {
+      "claim": "Testing yourself beats rereading",
+      "detail": "In a classic experiment, students who read a passage and then practiced recalling it remembered more a week later than students who spent the same time rereading it. The rereaders did better only on a test given minutes afterward. The benefit of retrieval practice has been replicated many times, in laboratories and classrooms.",
+      "status": "robust",
+      "source": "Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science."
+    },
+    {
+      "claim": "Spreading study over time beats cramming",
+      "detail": "A review of hundreds of experiments found that the same amount of study produces better long-term memory when it is split across separate sessions than when it is done in one block. Longer gaps suit longer retention goals. The spacing effect is among the oldest and most reliable findings in memory research.",
+      "status": "robust",
+      "source": "Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin."
+    },
+    {
+      "claim": "Teaching to your learning style does not improve learning",
+      "detail": "Many people believe they are visual or auditory learners and learn best when taught that way. A review found almost no well-designed studies showing that matching instruction to a preferred style improves results, and several that found no benefit. People do have preferences. The best format depends mainly on the material.",
+      "status": "contested",
+      "source": "Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. Psychological Science in the Public Interest."
+    },
+    {
+      "claim": "Deliberate practice matters, and the 10,000-hour rule is a popularization",
+      "detail": "Anders Ericsson's study of violinists showed that the best players had accumulated far more focused, effortful practice. The round figure of 10,000 hours came from a popular book, and Ericsson rejected it as a rule. A later meta-analysis found that practice explained about a quarter of the differences in performance in games and a fifth in music, and much less in education and professions.",
+      "status": "mixed",
+      "source": "Macnamara, B. N., Hambrick, D. Z., & Oswald, F. L. (2014). Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis. Psychological Science."
+    },
+    {
+      "claim": "Growth-mindset interventions have small effects",
+      "detail": "Believing that ability can be developed was presented as a major driver of achievement. Meta-analyses found only a weak link between mindset and achievement and small average effects of mindset programs. A large national study in the United States found a small gain in grades among lower-achieving students. The idea has some support, and far less than early claims suggested.",
+      "status": "mixed",
+      "source": "Sisk, V. F., Burgoyne, A. P., Sun, J., Butler, J. L., & Macnamara, B. N. (2018). To what extent and under which circumstances are growth mind-sets important to academic achievement? Two meta-analyses. Psychological Science."
+    }
+  ],
+  "do": [
+    {
+      "title": "Close the book and recall",
+      "text": "After reading a section, look away and write down or say everything you can remember. Then check what you missed. Flashcards, practice questions and explaining the idea to someone else all work on the same principle.",
+      "practice": null
+    },
+    {
+      "title": "Spread it out",
+      "text": "Split your study into shorter sessions across days and weeks. Come back to material when you have begun to forget it. The effort of pulling it back is what strengthens the memory.",
+      "practice": null
+    },
+    {
+      "title": "Plan when you will review",
+      "text": "Spacing fails when it depends on remembering to do it. Put short review sessions in your calendar or tie them to a daily cue, such as ten minutes of recall with your morning coffee.",
+      "practice": "if-then-plans"
+    },
+    {
+      "title": "Practice the hard part",
+      "text": "Find the specific thing you cannot yet do, work on that with full attention, and get feedback quickly from a teacher, a recording or an answer key. Running through what you already know is pleasant and teaches little.",
+      "practice": null
+    },
+    {
+      "title": "Mix related problems",
+      "text": "Once you know the basics, shuffle different types of problems or skills within a session instead of doing one type in a block. You have to work out which approach applies, which is what a real test or situation will ask of you.",
+      "practice": null
+    },
+    {
+      "title": "Sleep on it",
+      "text": "Memories are stabilized during sleep. A late night of cramming trades tomorrow's recall and concentration for a few extra pages tonight.",
+      "practice": "sleep-window"
+    }
+  ],
+  "watch_out": [
+    "Trusting the feeling of knowing. Material that looks familiar when you reread it can be impossible to recall with the page closed. Test yourself to find out.",
+    "Reading effort as failure. Struggling to recall something is a sign that the method is working.",
+    "Collecting study methods and courses in place of doing the practice."
+  ],
+  "struggles": ["procrastination", "attention-and-focus", "perfectionism"],
+  "areas": ["3500", "2300"],
+  "film": null,
+  "sources": [
+    "Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science.",
+    "Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin.",
+    "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology. Psychological Science in the Public Interest.",
+    "Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. Psychological Science in the Public Interest.",
+    "Ericsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. Psychological Review.",
+    "Yeager, D. S., Hanselman, P., Walton, G. M., et al. (2019). A national experiment reveals where a growth mindset improves achievement. Nature."
+  ]
+}
