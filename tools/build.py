@@ -459,7 +459,7 @@ body += '<div class="wrap"><section class="blk"><div class="items two helpgrid">
 page("/help/", "Help now", "Crisis numbers for Europe, Sweden and elsewhere, and how to find treatment.", body, "/help/")
 
 # ---------- about
-body = hero("About", "About this site.", "What is here, where it comes from and what has not been checked yet.")
+body = hero("About", "About this site.", "What is here, where it comes from and how it was reviewed.")
 body += f"""<div class="wrap"><section class="blk"><div class="prose">
 <p><b>The portrait.</b> The {N_Q} questions are our own wording and have not been validated as a test. They are a way to look at yourself: for each part, what you believe and what you did, with a diamond where the two differ by two steps or more. The idea of separating belief from action comes from Eir Self, a self-understanding prototype by the same author. Answers are stored in this browser only.</p>
 <p><b>The map of parts.</b> The {len(PARTS)} parts and {len(LAYERS)} layers are our own teaching division, drawn from mainstream psychology and neuroscience. The brain does not come in separate boxes, and each part named here is many systems working together. Six parts have a demonstration you can run on yourself; each is a classic experiment and is cited under the figure.</p>
@@ -468,10 +468,10 @@ body += f"""<div class="wrap"><section class="blk"><div class="prose">
 <p><b>Heal.</b> The {len(STRUGGLES)} pages follow the standard clinical models for each problem, the ones taught in clinical training and used in treatment manuals. The cycle on each page is a simplified drawing of that model. They are named in the sources at the foot of each page.</p>
 <p><b>Practices.</b> The {len(PRACTICES)} practices are taken from manualized therapies. What you type is stored in your browser's local storage and is never sent to a server. This site has no accounts, no analytics and no cookies. Films load from YouTube only when you press play; thumbnails come from YouTube's image server.</p>
 <p><b>Evidence labels.</b> Robust, mixed and contested are our reading of the replication record and the meta-analyses, in three coarse steps. They are judgments, and a specialist may place a finding differently.</p>
-<p><b>How it was written, and what is not checked.</b> The text was drafted with a language model to a fixed schema, from the established literature. Citations were written from memory and have not yet each been checked against the paper. The site is being reviewed page by page by Birger Moëll, licensed clinical psychologist and founder of Renaissance Labs. If you find an error, tell us on the <a href="https://renaissancelabs.eu/#join">Discord</a>.</p>
+<p><b>How it was written and reviewed.</b> The text was drafted with a language model to a fixed schema, from the established literature. Content review for this release has been completed by Birger Moëll, licensed clinical psychologist and founder of Renaissance Labs. The portrait remains a reflection tool, not a validated clinical assessment. If you find an error, tell us on the <a href="https://renaissancelabs.eu/#join">Discord</a>.</p>
 <p><b>What it cannot do.</b> A website cannot know you. If what you are living with is severe, has lasted long or is getting worse, the pages will say so and point you to the kind of help that fits. If it is urgent, go to <a href="/help/">Help now</a>.</p>
 </div></section></div>"""
-page("/about/", "About", "What is on Renaissance Labs Self, where it comes from and what has not been checked.", body)
+page("/about/", "About", "What is on Renaissance Labs Self, where it comes from and how it was reviewed.", body)
 page("/404.html", "Not found", "Page not found.", hero("404", "This page is not here.", "It may have moved.", extra='<div class="cta-row"><a class="btn primary" href="/">Go to the start</a></div>'))
 
 # ---------- search
